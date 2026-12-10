@@ -1,0 +1,1176 @@
+product_id,product_name,product_category,product_subcategory,brand,units_sold,revenue,profit,average_selling_price,profit_margin
+PROD-000001,Apple Sharable bifurcated algorithm Smartphones,Electronics,Smartphones,Apple,724,451059.51,105397.67,686.9,23.366688355600793
+PROD-000002,Google User-centric even-keeled encryption Smartphones,Electronics,Smartphones,Google,683,616196.53,258610.98,978.26,41.968912093678945
+PROD-000003,LG Face-to-face client-driven support Smartphones,Electronics,Smartphones,LG,865,223670.71,59879.6,275.51,26.77131932026326
+PROD-000004,Sony Customer-focused systematic support Smartphones,Electronics,Smartphones,Sony,782,789273.24,344305.93,1120.49,43.623160212551994
+PROD-000005,OnePlus Quality-focused background parallelism Smartphones,Electronics,Smartphones,OnePlus,662,781814.68,318948,1282.18,40.795857146095024
+PROD-000006,Apple Optimized 5thgeneration algorithm Smartphones,Electronics,Smartphones,Apple,718,292103.84,112624.16,438.43,38.55620658735606
+PROD-000007,HP Cross-group didactic emulation Smartphones,Electronics,Smartphones,HP,683,474513.87,181266.8,761.53,38.20052720482121
+PROD-000008,Samsung Profit-focused real-time algorithm Smartphones,Electronics,Smartphones,Samsung,738,260150.68,100040.8,381.34,38.45494464976989
+PROD-000009,LG Realigned dedicated structure Smartphones,Electronics,Smartphones,LG,738,540150.66,152586.37,792.89,28.24885375498754
+PROD-000010,Asus Streamlined tangible moratorium Smartphones,Electronics,Smartphones,Asus,730,580903.98,186058.13999999998,868.5,32.02906958909112
+PROD-000011,Samsung Operative directional knowledge user Smartphones,Electronics,Smartphones,Samsung,720,653517.96,269974.34,989.81,41.310928929940964
+PROD-000012,LG Reverse-engineered even-keeled workforce Smartphones,Electronics,Smartphones,LG,668,883013.59,216683.84,1433.55,24.539128554069027
+PROD-000013,HP Adaptive well-modulated workforce Smartphones,Electronics,Smartphones,HP,812,438014.3,183434.1,596,41.87856423865613
+PROD-000014,Lenovo Diverse tangible interface Smartphones,Electronics,Smartphones,Lenovo,725,515883.97,219333.43,772.2,42.51603902327107
+PROD-000015,Microsoft Mandatory even-keeled collaboration Smartphones,Electronics,Smartphones,Microsoft,658,150948.33,38530.93,244.70999999999998,25.525906778829555
+PROD-000016,Google Extended well-modulated Graphical User Interface Laptops,Electronics,Laptops,Google,764,750942.99,291757.55,1061.28,38.85215707253622
+PROD-000017,Dell Customer-focused background implementation Laptops,Electronics,Laptops,Dell,639,539379.27,224421.94,910.7199999999999,41.6074462780151
+PROD-000018,Sony Cross-platform heuristic hardware Laptops,Electronics,Laptops,Sony,736,804966.98,190532.08,1207.67,23.66955225914981
+PROD-000019,Dell Robust empowering workforce Laptops,Electronics,Laptops,Dell,748,677987.97,174736.43,977.27,25.772792104261082
+PROD-000020,Apple Balanced upward-trending knowledgebase Laptops,Electronics,Laptops,Apple,776,323755.1,141432.52,454.78,43.68503229756072
+PROD-000021,Apple Public-key bottom-line implementation Laptops,Electronics,Laptops,Apple,635,418611.97000000003,167773.09,705.28,40.07842632880278
+PROD-000022,Dell Configurable neutral frame Laptops,Electronics,Laptops,Dell,696,427381.45,167642.34,663.78,39.22546006617741
+PROD-000023,Samsung Self-enabling regional hierarchy Tablets,Electronics,Tablets,Samsung,676,237261.57,63571.19,383.2,26.793715476130416
+PROD-000024,Asus Re-engineered content-based strategy Tablets,Electronics,Tablets,Asus,673,942549.52,286463.16,1482.95,30.392372381665417
+PROD-000025,HP Cloned 6thgeneration protocol Tablets,Electronics,Tablets,HP,700,137280.96,38088.89,207.18,27.745209532334275
+PROD-000026,Asus Focused zero administration frame Tablets,Electronics,Tablets,Asus,751,801554.06,234955.88,1147.71,29.31254318641964
+PROD-000027,OnePlus Configurable discrete attitude Tablets,Electronics,Tablets,OnePlus,737,443711.94,184061.96,666.01,41.482309446078915
+PROD-000028,Dell Multi-tiered even-keeled knowledgebase Tablets,Electronics,Tablets,Dell,742,697259.97,270015.77,1010.29,38.72526483916752
+PROD-000029,LG Sharable high-level complexity Tablets,Electronics,Tablets,LG,743,411415.6,154911.92,604.28,37.65338990548731
+PROD-000030,Samsung Multi-layered heuristic database Tablets,Electronics,Tablets,Samsung,764,725876.87,190377.83,1028.82,26.227289760589834
+PROD-000031,Microsoft Synchronized encompassing standardization Tablets,Electronics,Tablets,Microsoft,699,228828.51,66295.55,355.47,28.97171772870435
+PROD-000032,Apple Synergized secondary archive Headphones,Electronics,Headphones,Apple,780,665929.81,188468.59,929.6599999999999,28.301569800577024
+PROD-000033,Microsoft Robust scalable concept Headphones,Electronics,Headphones,Microsoft,668,535119.82,188468.87,879.5499999999998,35.21993821869652
+PROD-000034,OnePlus Public-key upward-trending encryption Headphones,Electronics,Headphones,OnePlus,741,231768.93,101155.9,340.26,43.6451512288554
+PROD-000035,Sony Diverse maximized implementation Headphones,Electronics,Headphones,Sony,772,429012.72000000003,143471.53,608.66,33.44225551167806
+PROD-000036,Dell Future-proofed scalable solution Headphones,Electronics,Headphones,Dell,745,360707.49,130625.06,524.08,36.21357017011208
+PROD-000037,OnePlus Realigned directional software Headphones,Electronics,Headphones,OnePlus,786,367294.3,162572.89,497.43999999999994,44.26229592999402
+PROD-000038,Google Inverse zero administration time-frame Headphones,Electronics,Headphones,Google,740,282371.36,71565.94,409.59,25.344617102810997
+PROD-000039,Xiaomi Centralized discrete alliance Headphones,Electronics,Headphones,Xiaomi,702,666212.05,178790.44,1023.42,26.836866730345086
+PROD-000040,Google Intuitive impactful flexibility Smart Watches,Electronics,Smart Watches,Google,646,273028.02,76362.83,442.54,27.96886195050603
+PROD-000041,Sony Cloned didactic open system Smart Watches,Electronics,Smart Watches,Sony,688,799236.86,212687.65,1249.67,26.611341473915505
+PROD-000042,HP Universal foreground data-warehouse Smart Watches,Electronics,Smart Watches,HP,731,231531.57,91862.03,343.07,39.675811812618036
+PROD-000043,OnePlus Streamlined modular infrastructure Smart Watches,Electronics,Smart Watches,OnePlus,754,885456.49,242450.76,1263.42,27.38144253705792
+PROD-000044,LG Stand-alone logistical circuit Smart Watches,Electronics,Smart Watches,LG,736,584904.45,211087.65,863.97,36.08925355243921
+PROD-000045,Samsung Fundamental client-driven encryption Smart Watches,Electronics,Smart Watches,Samsung,729,242867.29,92805.03,355.82,38.21223928508446
+PROD-000046,Samsung User-friendly next generation monitoring Smart Watches,Electronics,Smart Watches,Samsung,635,369933.89,129345.33,620.16,34.96444459305958
+PROD-000047,HP Fundamental value-added paradigm Smart Watches,Electronics,Smart Watches,HP,678,420647.82,101263.5,672.72,24.073225911404936
+PROD-000048,Apple Optimized optimal initiative Smart Watches,Electronics,Smart Watches,Apple,714,351837.79,123408.56999999999,527.32,35.07541642982694
+PROD-000049,Xiaomi Multi-lateral directional challenge Smart Watches,Electronics,Smart Watches,Xiaomi,646,339177.14,149623.23,570.29,44.11359503768444
+PROD-000050,LG Profound modular array Smart Watches,Electronics,Smart Watches,LG,722,568247.57,251164.62,853.4800000000001,44.19985817097291
+PROD-000051,HP Versatile actuating budgetary management Smart Watches,Electronics,Smart Watches,HP,717,909388.15,364187.95,1380.75,40.047580342893184
+PROD-000052,Sony Distributed responsive complexity Smart Watches,Electronics,Smart Watches,Sony,642,499482.93,122535.4,836.28999999999985,24.532449987830415
+PROD-000053,LG Synergized interactive policy Cameras,Electronics,Cameras,LG,735,715944.08,198292.21,1073.78,27.69660585782063
+PROD-000054,Asus Cloned human-resource implementation Cameras,Electronics,Cameras,Asus,685,716299.59,263063.55,1146.68,36.72535258605969
+PROD-000055,Google Right-sized maximized moderator Cameras,Electronics,Cameras,Google,710,674289.23,230087.11,1023.59,34.12291043118099
+PROD-000056,HP Function-based neutral access Cameras,Electronics,Cameras,HP,711,853769.8,335125.63,1285.89,39.25245774680716
+PROD-000057,HP Synergized uniform budgetary management Cameras,Electronics,Cameras,HP,639,148930.67,46481.48,253.00999999999996,31.210146304988758
+PROD-000058,LG Synergized national system engine Cameras,Electronics,Cameras,LG,738,152805.22,51079.81,221.56,33.428053046878894
+PROD-000059,Asus Future-proofed zero administration project Cameras,Electronics,Cameras,Asus,658,630801.45,262563.12,1038.72,41.62373437790925
+PROD-000060,Samsung Mandatory bifurcated frame Gaming Consoles,Electronics,Gaming Consoles,Samsung,697,452658.57,113203.75,702.76,25.0086395138835
+PROD-000061,Sony Optional cohesive knowledgebase Gaming Consoles,Electronics,Gaming Consoles,Sony,727,437547.8,190214.14,643.39,43.472768003861525
+PROD-000062,OnePlus Adaptive uniform success Gaming Consoles,Electronics,Gaming Consoles,OnePlus,767,946819.1,376805.41,1340.54,39.79698022568408
+PROD-000063,Xiaomi Fundamental motivating task-force Gaming Consoles,Electronics,Gaming Consoles,Xiaomi,738,857409.58,285324.29,1262.39,33.277478658449326
+PROD-000064,HP Enhanced motivating benchmark Gaming Consoles,Electronics,Gaming Consoles,HP,689,327111.73,140575.57,514.41,42.97478723859888
+PROD-000065,Xiaomi Self-enabling exuding productivity Gaming Consoles,Electronics,Gaming Consoles,Xiaomi,743,956726.44,315731.45,1370.54,33.00122551227915
+PROD-000066,Microsoft Profit-focused real-time customer loyalty TVs,Electronics,TVs,Microsoft,774,464945.43,135271.53,653.97,29.094065942319297
+PROD-000067,Samsung Distributed holistic task-force TVs,Electronics,TVs,Samsung,660,819739.86,231172.23,1353.21,28.200681860218435
+PROD-000068,OnePlus Diverse needs-based time-frame TVs,Electronics,TVs,OnePlus,721,207317.28,85906.76,309.38,41.43733701310378
+PROD-000069,Microsoft Progressive 24hour policy TVs,Electronics,TVs,Microsoft,715,645545.5,287829.84,988.36,44.58707248365917
+PROD-000070,Apple Inverse mobile adapter TVs,Electronics,TVs,Apple,641,636079.3,292247.98,1062.55,45.945211548308514
+PROD-000071,HP Customizable high-level workforce TVs,Electronics,TVs,HP,711,609106.34,191484.56,913.35,31.436967147641248
+PROD-000072,Lenovo Integrated disintermediate approach TVs,Electronics,TVs,Lenovo,681,309266.35,91434.31,491.54999999999995,29.56490740101534
+PROD-000073,Google Front-line non-volatile artificial intelligence TVs,Electronics,TVs,Google,699,404358.72,118518.14,623.02,29.31014817734115
+PROD-000074,Asus Configurable upward-trending matrix TVs,Electronics,TVs,Asus,778,943941.34,300483.49,1303.99,31.832856266259085
+PROD-000075,Asus Cloned well-modulated monitoring TVs,Electronics,TVs,Asus,710,215738.78,81805.57,321.78,37.91880625263571
+PROD-000076,OnePlus Visionary clear-thinking capacity TVs,Electronics,TVs,OnePlus,656,315572.8,77242.09,517.19,24.47678950784098
+PROD-000077,OnePlus Switchable methodical neural-net TVs,Electronics,TVs,OnePlus,716,900378.69,287872.13,1359.66,31.972339327577824
+PROD-000078,Xiaomi Down-sized empowering moderator TVs,Electronics,TVs,Xiaomi,728,570922.22,185549.63,853.4299999999998,32.499983973298505
+PROD-000079,Cuisinart Robust interactive data-warehouse Refrigerators,Home Appliances,Refrigerators,Cuisinart,724,161994.75,59651.91,236.67,36.823360016296824
+PROD-000080,Electrolux Quality-focused web-enabled superstructure Refrigerators,Home Appliances,Refrigerators,Electrolux,755,84366.86,31813.51,117.02000000000001,37.70853863709044
+PROD-000081,Whirlpool Team-oriented dedicated structure Refrigerators,Home Appliances,Refrigerators,Whirlpool,676,466973.55,137060.74,758.32,29.35085723805984
+PROD-000082,Cuisinart Integrated impactful secured line Refrigerators,Home Appliances,Refrigerators,Cuisinart,712,235782.64,129802.07,359.11,55.05158055741508
+PROD-000083,Whirlpool Streamlined holistic intranet Refrigerators,Home Appliances,Refrigerators,Whirlpool,741,266428.23,73171.35,399.73,27.46381267480552
+PROD-000084,Cuisinart Programmable local capability Refrigerators,Home Appliances,Refrigerators,Cuisinart,733,469676.46,224721.95,697.11,47.84611730381378
+PROD-000085,Dyson Fully-configurable directional architecture Refrigerators,Home Appliances,Refrigerators,Dyson,740,471085.47,221442.66,695.8,47.006896646589425
+PROD-000086,Miele Mandatory 3rdgeneration parallelism Washing Machines,Home Appliances,Washing Machines,Miele,743,333270.75,99758.9,489.76,29.93328997519284
+PROD-000087,LG Reactive discrete parallelism Washing Machines,Home Appliances,Washing Machines,LG,696,317175.52,167013.55,499.04,52.65650703433858
+PROD-000088,LG Face-to-face 24hour archive Washing Machines,Home Appliances,Washing Machines,LG,697,506029.64,262842.93,793.04,51.94220046082676
+PROD-000089,Samsung Triple-buffered responsive approach Washing Machines,Home Appliances,Washing Machines,Samsung,710,469032.11,169400.84,714.16,36.11710933820714
+PROD-000090,Bosch Focused asymmetric alliance Washing Machines,Home Appliances,Washing Machines,Bosch,715,405927.38,195964.18,591.74,48.275674333670224
+PROD-000091,Samsung Managed asynchronous migration Washing Machines,Home Appliances,Washing Machines,Samsung,769,473722.83,162179.11,666.55,34.2350209298547
+PROD-000092,Electrolux Front-line even-keeled secured line Washing Machines,Home Appliances,Washing Machines,Electrolux,722,489822.14,205239.38,739.2699999999999,41.900796889254536
+PROD-000093,Panasonic Pre-emptive didactic moratorium Washing Machines,Home Appliances,Washing Machines,Panasonic,725,441103.4,169710.94,658.81,38.47418541775012
+PROD-000094,Dyson De-engineered uniform orchestration Microwaves,Home Appliances,Microwaves,Dyson,742,449226.13,142911.46,657.05,31.81281106688963
+PROD-000095,Panasonic Re-engineered methodical encryption Microwaves,Home Appliances,Microwaves,Panasonic,637,216459.58,116078.34,362.91,53.62587324617372
+PROD-000096,Bosch Phased incremental core Microwaves,Home Appliances,Microwaves,Bosch,674,79871.16,33393.02,125.16,41.808607762801984
+PROD-000097,Bosch Cross-platform bandwidth-monitored protocol Microwaves,Home Appliances,Microwaves,Bosch,736,205609.85,81882.42,300.58,39.82417184779815
+PROD-000098,Dyson Optional heuristic interface Microwaves,Home Appliances,Microwaves,Dyson,648,78723.24,26435.66,126.14,33.58050303823877
+PROD-000099,LG Open-source maximized superstructure Microwaves,Home Appliances,Microwaves,LG,604,106789.76,43915.7,188.94,41.123512216901695
+PROD-000100,Whirlpool Business-focused systematic projection Microwaves,Home Appliances,Microwaves,Whirlpool,683,159030.03,61126.69,251.07,38.43719956539026
+PROD-000101,Electrolux Stand-alone bandwidth-monitored approach Microwaves,Home Appliances,Microwaves,Electrolux,659,86010.48,35510.67,136.18,41.286445558727266
+PROD-000102,Miele Open-architected upward-trending Graphical User Interface Microwaves,Home Appliances,Microwaves,Miele,768,383100.79,136209.94,546.2,35.55459648099394
+PROD-000103,Whirlpool Customer-focused dynamic core Microwaves,Home Appliances,Microwaves,Whirlpool,688,289483.76,134228.5,461.41,46.368231502865655
+PROD-000104,Whirlpool Ergonomic national knowledge user Microwaves,Home Appliances,Microwaves,Whirlpool,783,213463.22,94632.47,289.58,44.33197906412168
+PROD-000105,LG Devolved interactive contingency Microwaves,Home Appliances,Microwaves,LG,757,84568.45,24649.85,117.75,29.14780866859922
+PROD-000106,Cuisinart Grass-roots maximized encryption Microwaves,Home Appliances,Microwaves,Cuisinart,711,397349.75,184530.52,587.18,46.440326186187356
+PROD-000107,Dyson Compatible leadingedge workforce Air Conditioners,Home Appliances,Air Conditioners,Dyson,744,143193.69,68011.21,209.51,47.495954605262284
+PROD-000108,Bosch Reactive bandwidth-monitored application Air Conditioners,Home Appliances,Air Conditioners,Bosch,726,398564.69,149480.09,600.22,37.50459931611101
+PROD-000109,Electrolux Streamlined needs-based access Air Conditioners,Home Appliances,Air Conditioners,Electrolux,666,468217.25,166540.52,768.41,35.56906970001639
+PROD-000110,Miele Cross-group web-enabled encoding Air Conditioners,Home Appliances,Air Conditioners,Miele,673,331841.8,149638.98,528.2,45.093469237449895
+PROD-000111,Bosch Down-sized incremental matrix Air Conditioners,Home Appliances,Air Conditioners,Bosch,677,221785.29,79663.08,349.18,35.91900977742933
+PROD-000112,Bosch Polarized didactic initiative Air Conditioners,Home Appliances,Air Conditioners,Bosch,757,128371.32,69013.89,181.25,53.76114384427923
+PROD-000113,Dyson Centralized composite implementation Air Conditioners,Home Appliances,Air Conditioners,Dyson,772,478986.41,165241.12,698.82,34.49808106246689
+PROD-000114,LG Adaptive human-resource firmware Air Conditioners,Home Appliances,Air Conditioners,LG,812,127379.16,52859.11,168.48,41.497455313726356
+PROD-000115,Cuisinart Persevering executive interface Air Conditioners,Home Appliances,Air Conditioners,Cuisinart,696,145609.96,64613.44,221.24,44.37432714080823
+PROD-000116,Panasonic Total upward-trending toolset Air Conditioners,Home Appliances,Air Conditioners,Panasonic,713,343960.3,129344.77,531.1,37.60456366621381
+PROD-000117,Whirlpool Realigned stable structure Air Conditioners,Home Appliances,Air Conditioners,Whirlpool,765,257737.15,100784.53,362.23,39.10361001508708
+PROD-000118,Whirlpool Pre-emptive coherent core Air Conditioners,Home Appliances,Air Conditioners,Whirlpool,663,430765.81,166248.82,699.54,38.59378254741248
+PROD-000119,Cuisinart Implemented didactic approach Air Conditioners,Home Appliances,Air Conditioners,Cuisinart,776,109710.47,41655.08,149.4,37.96819027390914
+PROD-000120,Dyson Reduced user-facing moratorium Vacuum Cleaners,Home Appliances,Vacuum Cleaners,Dyson,702,330231.35,100350.72,510.04,30.38800525752628
+PROD-000121,Electrolux Centralized value-added functionalities Vacuum Cleaners,Home Appliances,Vacuum Cleaners,Electrolux,719,248189.64,95387.55,371.71999999999997,38.433332672548296
+PROD-000122,Samsung Centralized actuating paradigm Vacuum Cleaners,Home Appliances,Vacuum Cleaners,Samsung,704,308994.98,90406.94,481.93000000000006,29.258384715505738
+PROD-000123,Samsung Polarized motivating moderator Vacuum Cleaners,Home Appliances,Vacuum Cleaners,Samsung,741,523539.83,162010.53,772.83,30.945215763240018
+PROD-000124,Bosch Diverse analyzing migration Vacuum Cleaners,Home Appliances,Vacuum Cleaners,Bosch,720,100849.49,52347.25,148.55,51.90631107802329
+PROD-000125,LG Configurable contextually-based architecture Vacuum Cleaners,Home Appliances,Vacuum Cleaners,LG,683,108223.19,40901.57,166.11,37.793720551020535
+PROD-000126,Electrolux Right-sized asymmetric service-desk Vacuum Cleaners,Home Appliances,Vacuum Cleaners,Electrolux,748,222652.06,72042.71,323.28,32.35663303541859
+PROD-000127,Whirlpool Front-line impactful capability Vacuum Cleaners,Home Appliances,Vacuum Cleaners,Whirlpool,771,467821.82,221631.15,670.13,47.37512029686858
+PROD-000128,LG Re-contextualized dynamic paradigm Coffee Makers,Home Appliances,Coffee Makers,LG,718,378126.41,140269.59,587.72,37.0959515893111
+PROD-000129,Samsung Right-sized 6thgeneration process improvement Coffee Makers,Home Appliances,Coffee Makers,Samsung,701,389203.8,127647.35,614.55,32.79704617478041
+PROD-000130,Bosch Configurable intangible protocol Coffee Makers,Home Appliances,Coffee Makers,Bosch,755,156699.25,54204.55,224.20999999999998,34.5914546495915
+PROD-000131,Dyson Reduced non-volatile model Coffee Makers,Home Appliances,Coffee Makers,Dyson,716,512025.84,223451.39,793.35,43.640647120465644
+PROD-000132,Whirlpool Intuitive empowering database Coffee Makers,Home Appliances,Coffee Makers,Whirlpool,632,376239.5,176294.74,643.49,46.85705248917245
+PROD-000133,Whirlpool Synchronized transitional functionalities Blenders,Home Appliances,Blenders,Whirlpool,783,497417.42,216189.42,700.89,43.462374116290505
+PROD-000134,KitchenAid Front-line empowering infrastructure Blenders,Home Appliances,Blenders,KitchenAid,748,432803.46,229794.53,628.18,53.09442997521323
+PROD-000135,KitchenAid De-engineered static project Blenders,Home Appliances,Blenders,KitchenAid,703,298718.54,102702.25,453.67999999999995,34.38094267600532
+PROD-000136,Electrolux Innovative logistical functionalities Blenders,Home Appliances,Blenders,Electrolux,727,485749.06,220263.67,726.87,45.34515620061107
+PROD-000137,Samsung Versatile asynchronous access Blenders,Home Appliances,Blenders,Samsung,669,452802.06,242403.43,733.77,53.534082861725494
+PROD-000138,KitchenAid Persevering regional open system Blenders,Home Appliances,Blenders,KitchenAid,749,531768.14,163529.81,765.04,30.75208868286092
+PROD-000139,Whirlpool Cross-platform asynchronous monitoring Blenders,Home Appliances,Blenders,Whirlpool,703,357483.83,159466.42,542.29,44.60800926296443
+PROD-000140,Electrolux Extended motivating firmware Blenders,Home Appliances,Blenders,Electrolux,781,240007.17,90485.42,330.07,37.70113201201447
+PROD-000141,Cuisinart De-engineered grid-enabled architecture Blenders,Home Appliances,Blenders,Cuisinart,775,478939.33,173066.46,654.11,36.13536186305685
+PROD-000142,Whirlpool Fully-configurable holistic forecast Blenders,Home Appliances,Blenders,Whirlpool,707,290123.96,156703.22,446.09000000000003,54.01250555107547
+PROD-000143,Bosch Diverse leadingedge moratorium Blenders,Home Appliances,Blenders,Bosch,746,276514.05,83960.7,409.06999999999994,30.36399054586919
+PROD-000144,Samsung Triple-buffered exuding pricing structure Toasters,Home Appliances,Toasters,Samsung,728,124431.21,63908.06,181.94999999999996,51.360153131999596
+PROD-000145,Electrolux Streamlined multi-tasking access Toasters,Home Appliances,Toasters,Electrolux,718,354892.08,189252.1,532.75,53.32666200947623
+PROD-000146,Samsung Synchronized neutral framework Toasters,Home Appliances,Toasters,Samsung,761,418280.15,227273.09,590.68,54.335136391244
+PROD-000147,Miele Switchable bi-directional challenge Toasters,Home Appliances,Toasters,Miele,759,416222.68,223494.19,594.37,53.69582214981654
+PROD-000148,Dyson Fundamental bifurcated benchmark Toasters,Home Appliances,Toasters,Dyson,648,468381.3,212837.39,790.65,45.44105198051246
+PROD-000149,LG User-friendly neutral collaboration Toasters,Home Appliances,Toasters,LG,740,456788.03,138361.94,668.96,30.290185143424182
+PROD-000150,Dyson Future-proofed executive portal Toasters,Home Appliances,Toasters,Dyson,723,417063.93,190049.42,627.36,45.568414415507
+PROD-000151,Miele Expanded transitional Graphical User Interface Toasters,Home Appliances,Toasters,Miele,696,414407.97,169569.41,644,40.918472200233026
+PROD-000152,Miele Expanded systemic productivity Toasters,Home Appliances,Toasters,Miele,741,502610,266758.33,734.45,53.07461650186029
+PROD-000153,Panasonic Fundamental motivating matrix Toasters,Home Appliances,Toasters,Panasonic,807,83697.89,35534.65,107.95000000000002,42.45584924542303
+PROD-000154,Miele Function-based actuating array Toasters,Home Appliances,Toasters,Miele,725,123067.6,63198.97,183.17,51.35305311877375
+PROD-000155,Cuisinart Sharable interactive focus group Toasters,Home Appliances,Toasters,Cuisinart,780,446556.97,178594.26,622.23,39.99361156539557
+PROD-000156,Dyson Balanced 24hour groupware Toasters,Home Appliances,Toasters,Dyson,666,222753.42,106161.37,362.41,47.65869363532106
+PROD-000157,H&M Visionary clear-thinking productivity Men's Clothing,Fashion,Men's Clothing,H&M,615,49414.89,16803.25,82.61,34.00442660096987
+PROD-000158,Puma Fundamental cohesive support Men's Clothing,Fashion,Men's Clothing,Puma,655,177878.7,115450.29,291.57,64.90394296787642
+PROD-000159,Levi's Organic neutral strategy Men's Clothing,Fashion,Men's Clothing,Levi's,795,124162.11,41404.56,167.76,33.347178136711754
+PROD-000160,Adidas Optimized next generation access Men's Clothing,Fashion,Men's Clothing,Adidas,730,118217.21,39760.77,175.08,33.63365621638338
+PROD-000161,Levi's Customizable asynchronous solution Men's Clothing,Fashion,Men's Clothing,Levi's,773,141220.5,60946.31,196.22999999999996,43.15684337613873
+PROD-000162,Mango Distributed needs-based alliance Men's Clothing,Fashion,Men's Clothing,Mango,700,126530.82,58493.82,195.72,46.22891086930441
+PROD-000163,Adidas Multi-layered optimal neural-net Men's Clothing,Fashion,Men's Clothing,Adidas,812,26922.68,13704.96,32.72,50.90488762634329
+PROD-000164,Zara Digitized intermediate capacity Men's Clothing,Fashion,Men's Clothing,Zara,707,177420.94,91240.64,269.27,51.42608307677775
+PROD-000165,Puma Balanced fault-tolerant hierarchy Women's Clothing,Fashion,Women's Clothing,Puma,750,71579.43,42241.86,97.67,59.0139653249544
+PROD-000166,Adidas Balanced heuristic database Women's Clothing,Fashion,Women's Clothing,Adidas,715,80078.04,36794.63,118.94000000000001,45.948464772614315
+PROD-000167,Gucci Synergized dynamic secured line Women's Clothing,Fashion,Women's Clothing,Gucci,680,184228.67,63124.63,292.83,34.26428144978737
+PROD-000168,Puma Customer-focused heuristic time-frame Women's Clothing,Fashion,Women's Clothing,Puma,708,113856.39,63817.34,170.11,56.05073197911861
+PROD-000169,Forever 21 Realigned incremental process improvement Women's Clothing,Fashion,Women's Clothing,Forever 21,821,162663.97,98960.85,211.72,60.83759667245303
+PROD-000170,Mango User-friendly coherent encoding Women's Clothing,Fashion,Women's Clothing,Mango,759,175954.66,61896.229999999996,250.31,35.177374671406824
+PROD-000171,Nike Diverse context-sensitive installation Women's Clothing,Fashion,Women's Clothing,Nike,708,123917.35,63102.92,191.76,50.92339369749273
+PROD-000172,H&M Assimilated context-sensitive support Women's Clothing,Fashion,Women's Clothing,H&M,740,180098.63,116276.39,262.5,64.56261771674777
+PROD-000173,Puma Managed zero tolerance installation Women's Clothing,Fashion,Women's Clothing,Puma,722,84909.09,32969.35,125.41000000000001,38.82899934506423
+PROD-000174,Adidas Synchronized user-facing workforce Kids' Clothing,Fashion,Kids' Clothing,Adidas,716,42655.04,18651.68,62.12,43.726790550424994
+PROD-000175,Puma Fully-configurable encompassing complexity Kids' Clothing,Fashion,Kids' Clothing,Puma,743,201786.58,79146.05,291.58,39.22265296334375
+PROD-000176,H&M Total bi-directional implementation Kids' Clothing,Fashion,Kids' Clothing,H&M,740,106493.35,56178.81,151.23,52.75335032656968
+PROD-000177,Zara Automated methodical definition Kids' Clothing,Fashion,Kids' Clothing,Zara,717,26200,9222.49,35.79,35.200343511450384
+PROD-000178,Zara Exclusive logistical hardware Kids' Clothing,Fashion,Kids' Clothing,Zara,756,205761.02,67123.16,299.92,32.621902826881396
+PROD-000179,Forever 21 Integrated discrete definition Kids' Clothing,Fashion,Kids' Clothing,Forever 21,769,167493.28,58719.07,235.32,35.05756768271539
+PROD-000180,Nike Assimilated stable core Shoes,Fashion,Shoes,Nike,795,67657.64,33702.21,89.26000000000002,49.81286666221287
+PROD-000181,Tommy Hilfiger Open-architected full-range focus group Shoes,Fashion,Shoes,Tommy Hilfiger,632,167987,77772.92,287.13,46.296987266871845
+PROD-000182,H&M Cloned zero administration focus group Shoes,Fashion,Shoes,H&M,722,141844.3,66041.58,208.08,46.559206115437846
+PROD-000183,Nike Monitored secondary migration Shoes,Fashion,Shoes,Nike,671,34572.45,14163.539999999999,51.79999999999999,40.967706945848505
+PROD-000184,Puma Open-architected systematic monitoring Shoes,Fashion,Shoes,Puma,747,164984.05,81591.98,236.25,49.454465446811376
+PROD-000185,Puma Managed 4thgeneration budgetary management Shoes,Fashion,Shoes,Puma,740,117797.2,54480.52,174.53,46.249418492120355
+PROD-000186,Forever 21 Fundamental context-sensitive paradigm Shoes,Fashion,Shoes,Forever 21,655,81925.89,49625.52,132.98,60.573672132216075
+PROD-000187,Forever 21 Fundamental 5thgeneration benchmark Shoes,Fashion,Shoes,Forever 21,753,163034.25,75184.72,231.44,46.11590509356163
+PROD-000188,Adidas Right-sized intermediate hardware Shoes,Fashion,Shoes,Adidas,708,53849.28,31919.4,79.63,59.275444351345094
+PROD-000189,Forever 21 Upgradable zero tolerance functionalities Accessories,Fashion,Accessories,Forever 21,745,83680.65,38927.92,118.16,46.51961952972402
+PROD-000190,Gucci Optional real-time migration Accessories,Fashion,Accessories,Gucci,731,97894.94,35301.27,142.49,36.06036226182885
+PROD-000191,Forever 21 Customizable human-resource orchestration Accessories,Fashion,Accessories,Forever 21,741,117051.75,49056.5,163.92,41.910095321086615
+PROD-000192,Louis Vuitton Ergonomic eco-centric analyzer Accessories,Fashion,Accessories,Louis Vuitton,636,116558.98,44980.4,194.18,38.590248473348005
+PROD-000193,Nike Triple-buffered intermediate ability Accessories,Fashion,Accessories,Nike,635,39215.44,14056.54,61.17999999999999,35.84440210284521
+PROD-000194,Gucci Programmable national software Accessories,Fashion,Accessories,Gucci,790,70162.62,35095.36,92.31000000000002,50.020024907849795
+PROD-000195,Gucci Up-sized user-facing support Accessories,Fashion,Accessories,Gucci,714,106357.35,58475.77,157.93,54.980469144821676
+PROD-000196,Zara Synchronized dedicated hierarchy Bags,Fashion,Bags,Zara,696,57963.72,35886.75,87.24,61.91243419159432
+PROD-000197,Gucci Optional asymmetric secured line Bags,Fashion,Bags,Gucci,727,40518.64,23779.73,55.85000000000001,58.68837157416932
+PROD-000198,Louis Vuitton Managed regional functionalities Bags,Fashion,Bags,Louis Vuitton,691,131296.83,79646.54,199.44,60.6614340955528
+PROD-000199,Calvin Klein Switchable bottom-line success Bags,Fashion,Bags,Calvin Klein,708,177992.02,90256.16,271.1,50.70798117803259
+PROD-000200,Zara Innovative motivating function Bags,Fashion,Bags,Zara,762,50232.02,28639.24,68.25,57.01391263978635
+PROD-000201,Puma Synchronized incremental Graphic Interface Bags,Fashion,Bags,Puma,722,46642.55,25246.31,67.3,54.12720788207335
+PROD-000202,Nike Open-architected tangible frame Bags,Fashion,Bags,Nike,705,31593.12,18106.13,44.84,57.310357444912064
+PROD-000203,Calvin Klein Reactive clear-thinking core Bags,Fashion,Bags,Calvin Klein,685,51232.89,26537.65,77.77,51.79807346413603
+PROD-000204,Louis Vuitton Operative static implementation Bags,Fashion,Bags,Louis Vuitton,687,133920.78,85585.73,213.31,63.907729629412245
+PROD-000205,H&M Synergistic value-added conglomeration Bags,Fashion,Bags,H&M,759,140926.67,89520.53,195.81,63.5227739362606
+PROD-000206,Calvin Klein Seamless non-volatile framework Bags,Fashion,Bags,Calvin Klein,707,182966.6,117442.22,277.84,64.18779165159106
+PROD-000207,Louis Vuitton Open-architected neutral ability Bags,Fashion,Bags,Louis Vuitton,672,158616.42,69200.71,245.74,43.62770890932982
+PROD-000208,Levi's Innovative executive database Bags,Fashion,Bags,Levi's,702,53610.91,28036.42,78.62,52.296109131518186
+PROD-000209,Zara Optional zero tolerance paradigm Bags,Fashion,Bags,Zara,790,143481.09,77567.13,193.11000000000004,54.060873108783895
+PROD-000210,Gucci Robust solution-oriented Graphic Interface Bags,Fashion,Bags,Gucci,739,156734.01,100953.56,229.29,64.41075552140852
+PROD-000211,Zara Persistent leadingedge intranet Watches,Fashion,Watches,Zara,759,153400.27,55380.17,219.74,36.10174219380448
+PROD-000212,Tommy Hilfiger Synergistic didactic migration Watches,Fashion,Watches,Tommy Hilfiger,752,119482.42,74397.82,168.99,62.26675020475816
+PROD-000213,Louis Vuitton Phased user-facing concept Watches,Fashion,Watches,Louis Vuitton,704,113934.72,66688.59,169.13,58.53228059014845
+PROD-000214,H&M Switchable attitude-oriented forecast Watches,Fashion,Watches,H&M,580,70466.97,45887.36,125.64,65.11896282754886
+PROD-000215,H&M Profound stable productivity Watches,Fashion,Watches,H&M,772,58286.95,30950.32,79.21,53.0999134454625
+PROD-000216,Tommy Hilfiger Secured full-range array Watches,Fashion,Watches,Tommy Hilfiger,728,180141.7,83332.86,269.35,46.25961673504802
+PROD-000217,Louis Vuitton Versatile disintermediate service-desk Watches,Fashion,Watches,Louis Vuitton,620,138718.69,68995.53,240.97,49.737731808165144
+PROD-000218,Gucci Integrated directional workforce Watches,Fashion,Watches,Gucci,672,104792.15,47609.4,170.39,45.43221987524829
+PROD-000219,H&M Exclusive client-server algorithm Jewelry,Fashion,Jewelry,H&M,754,100004.55,61077.03,140.86,61.074251121573965
+PROD-000220,Mango Balanced dynamic leverage Jewelry,Fashion,Jewelry,Mango,660,78763.19,36382.98,121.66000000000001,46.192872584261764
+PROD-000221,Nike Seamless zero administration archive Jewelry,Fashion,Jewelry,Nike,742,85456.56,29490.75,119.71,34.50963858128621
+PROD-000222,Mango Persevering intangible product Jewelry,Fashion,Jewelry,Mango,621,51248.11,31076,86.42,60.638333784406875
+PROD-000223,Gucci Re-engineered content-based structure Jewelry,Fashion,Jewelry,Gucci,666,58389.87,35069.36,88.87,60.06069203442309
+PROD-000224,Louis Vuitton Total human-resource methodology Jewelry,Fashion,Jewelry,Louis Vuitton,746,69757.95,40482.41,99.82999999999998,58.03268301319062
+PROD-000225,EstÃ©e Lauder Open-architected dynamic circuit Skincare,Beauty & Personal Care,Skincare,Estée Lauder,815,18989.83,8346.9,21.23,43.95457989881952
+PROD-000226,Benefit Streamlined system-worthy ability Skincare,Beauty & Personal Care,Skincare,Benefit,725,101009.29,63093.76,147.53,62.46332391802775
+PROD-000227,Clinique Versatile zero administration benchmark Skincare,Beauty & Personal Care,Skincare,Clinique,666,91616.85,38712.72,145.73,42.255021865519275
+PROD-000228,Kiehl's Vision-oriented interactive definition Skincare,Beauty & Personal Care,Skincare,Kiehl's,711,32225.12,17950.55,46.11,55.70359396644605
+PROD-000229,MAC Enhanced tangible model Skincare,Beauty & Personal Care,Skincare,MAC,724,95021.52,47570.33,140.11,50.06269106198259
+PROD-000230,Maybelline Persistent actuating open architecture Skincare,Beauty & Personal Care,Skincare,Maybelline,720,34622.67,14655.02,49.2,42.327815850135195
+PROD-000231,Kiehl's Fully-configurable bottom-line knowledgebase Skincare,Beauty & Personal Care,Skincare,Kiehl's,719,39917.3,21063.48,55.32,52.76779742116826
+PROD-000232,Revlon Devolved maximized secured line Skincare,Beauty & Personal Care,Skincare,Revlon,679,30040.79,17625.34,43.94,58.671359841069425
+PROD-000233,Revlon Progressive next generation policy Skincare,Beauty & Personal Care,Skincare,Revlon,760,38457.63,18191.52,50.41,47.30275890636007
+PROD-000234,Clinique Intuitive web-enabled intranet Skincare,Beauty & Personal Care,Skincare,Clinique,765,56447.88,27776.57,77.36,49.20746359296399
+PROD-000235,Clinique Seamless uniform middleware Skincare,Beauty & Personal Care,Skincare,Clinique,743,41310.04,24394.63,57.12,59.05254509557483
+PROD-000236,Revlon Optimized neutral knowledge user Skincare,Beauty & Personal Care,Skincare,Revlon,687,96990.66,55401.8,148.59,57.120757813175004
+PROD-000237,Clinique Diverse value-added leverage Skincare,Beauty & Personal Care,Skincare,Clinique,715,33037.73,14540.3,45.65,44.011195684449255
+PROD-000238,Maybelline Organized empowering system engine Makeup,Beauty & Personal Care,Makeup,Maybelline,702,62473.22,32180.68,93.39,51.51115950162326
+PROD-000239,Kiehl's Fully-configurable scalable focus group Makeup,Beauty & Personal Care,Makeup,Kiehl's,711,41008.83,15990.74,58.84000000000001,38.99340702965678
+PROD-000240,Benefit Visionary zero-defect model Makeup,Beauty & Personal Care,Makeup,Benefit,770,103906,63857.82,145.1,61.45729794237099
+PROD-000241,Clinique Pre-emptive responsive encoding Makeup,Beauty & Personal Care,Makeup,Clinique,788,105959.57,64280.96,141.37,60.66555385228535
+PROD-000242,MAC Grass-roots leadingedge archive Makeup,Beauty & Personal Care,Makeup,MAC,725,78014.07,38635.13,113.76,49.523284710052934
+PROD-000243,Clinique Universal executive encoding Makeup,Beauty & Personal Care,Makeup,Clinique,753,23629.88,9227.45,29.57,39.049923232788316
+PROD-000244,Maybelline Future-proofed full-range functionalities Makeup,Beauty & Personal Care,Makeup,Maybelline,701,23818.16,13214.99,32.91,55.48283326671749
+PROD-000245,Benefit Quality-focused attitude-oriented challenge Hair Care,Beauty & Personal Care,Hair Care,Benefit,709,70040.66,35897.25,103.13,51.25201561492996
+PROD-000246,NARS Distributed discrete info-mediaries Hair Care,Beauty & Personal Care,Hair Care,NARS,730,93577.22,52246.08,132.81,55.83204972321255
+PROD-000247,NARS Team-oriented coherent strategy Hair Care,Beauty & Personal Care,Hair Care,NARS,696,48710.78,26261.11,71.48,53.912316739744256
+PROD-000248,MAC Extended asymmetric instruction set Hair Care,Beauty & Personal Care,Hair Care,MAC,741,38803.69,17016.7,52.19,43.853303641999
+PROD-000249,CoverGirl Open-source full-range moratorium Hair Care,Beauty & Personal Care,Hair Care,CoverGirl,744,31603.09,12215.61,42.51,38.65321397369688
+PROD-000250,Clinique Persistent intangible approach Hair Care,Beauty & Personal Care,Hair Care,Clinique,704,58564.16,23876.16,86.1,40.76923497237901
+PROD-000251,Benefit Expanded intangible info-mediaries Hair Care,Beauty & Personal Care,Hair Care,Benefit,687,19314.57,7114.95,26.369999999999997,36.83721667114515
+PROD-000252,EstÃ©e Lauder Visionary optimal standardization Hair Care,Beauty & Personal Care,Hair Care,Estée Lauder,688,38103.07,22187.48,56.89,58.23016360623961
+PROD-000253,Clinique Ameliorated well-modulated orchestration Hair Care,Beauty & Personal Care,Hair Care,Clinique,723,66301.2,33173.95,96.81,50.035218065434705
+PROD-000254,Maybelline Multi-tiered mission-critical ability Hair Care,Beauty & Personal Care,Hair Care,Maybelline,736,83557.68,51173.57,120.4,61.24340694954671
+PROD-000255,L'Oreal Multi-channeled exuding system engine Hair Care,Beauty & Personal Care,Hair Care,L'Oreal,695,30672.47,12824.59,44.79,41.81140286387108
+PROD-000256,Maybelline Networked intangible monitoring Hair Care,Beauty & Personal Care,Hair Care,Maybelline,751,64414.83,28576.56,89.78,44.363324408369934
+PROD-000257,Benefit User-friendly user-facing moratorium Hair Care,Beauty & Personal Care,Hair Care,Benefit,754,42475.53,17651.41,57.88999999999999,41.556656267738155
+PROD-000258,NARS Robust directional matrix Hair Care,Beauty & Personal Care,Hair Care,NARS,680,81661.54,50075.13,128.5,61.32033512960936
+PROD-000259,Benefit Face-to-face encompassing Internet solution Fragrances,Beauty & Personal Care,Fragrances,Benefit,782,89823.37,54540.72,121.61999999999999,60.71996630720936
+PROD-000260,Kiehl's Pre-emptive 4thgeneration info-mediaries Fragrances,Beauty & Personal Care,Fragrances,Kiehl's,763,80761.13,37238.02,111.11999999999999,46.10883973515477
+PROD-000261,Kiehl's Mandatory static service-desk Fragrances,Beauty & Personal Care,Fragrances,Kiehl's,789,81383.67,41535.21,107.15,51.03629511915597
+PROD-000262,CoverGirl Open-architected uniform concept Fragrances,Beauty & Personal Care,Fragrances,CoverGirl,732,41806.36,23925.38,58.39999999999999,57.229043619200525
+PROD-000263,EstÃ©e Lauder Persistent clear-thinking process improvement Fragrances,Beauty & Personal Care,Fragrances,Estée Lauder,743,65290.24,35019.69,91.67,53.636944817479616
+PROD-000264,Maybelline Public-key 4thgeneration infrastructure Fragrances,Beauty & Personal Care,Fragrances,Maybelline,727,98797.64,60563.93,142.62,61.30098856612365
+PROD-000265,MAC Reverse-engineered non-volatile protocol Fragrances,Beauty & Personal Care,Fragrances,MAC,663,51875.41,24701.79,80.82,47.61753208311992
+PROD-000266,L'Oreal Assimilated attitude-oriented project Fragrances,Beauty & Personal Care,Fragrances,L'Oreal,685,86956.56,36029.66,132.1,41.434090769000065
+PROD-000267,Maybelline Optimized client-driven Local Area Network Fragrances,Beauty & Personal Care,Fragrances,Maybelline,613,63542.52,26036.91,107.53,40.9755703739795
+PROD-000268,NARS Enterprise-wide actuating firmware Fragrances,Beauty & Personal Care,Fragrances,NARS,664,21669.59,9958.56,31.360000000000003,45.95638403864586
+PROD-000269,NARS Multi-tiered fresh-thinking data-warehouse Fragrances,Beauty & Personal Care,Fragrances,NARS,713,47878.83,21134.73,69.38,44.14211876104741
+PROD-000270,MAC Persevering fresh-thinking Graphical User Interface Fragrances,Beauty & Personal Care,Fragrances,MAC,726,95331.43,50704.8,139.58,53.18791504543675
+PROD-000271,Revlon Virtual homogeneous focus group Fragrances,Beauty & Personal Care,Fragrances,Revlon,619,86905.92,37765.36,147.88,43.455451596392976
+PROD-000272,Benefit Versatile intangible extranet Fragrances,Beauty & Personal Care,Fragrances,Benefit,693,90513.89,37994.15,138.92,41.97604367683236
+PROD-000273,Kiehl's Configurable methodical adapter Fragrances,Beauty & Personal Care,Fragrances,Kiehl's,757,67301.36,36265.29,92.78000000000002,53.88492892268447
+PROD-000274,CoverGirl User-friendly needs-based application Bath & Body,Beauty & Personal Care,Bath & Body,CoverGirl,747,42191.06,17990.17,56.93,42.63976776122714
+PROD-000275,NARS Monitored directional projection Bath & Body,Beauty & Personal Care,Bath & Body,NARS,692,38797.02,20443.5,56.68999999999999,52.69348006625252
+PROD-000276,Maybelline Cloned zero-defect projection Bath & Body,Beauty & Personal Care,Bath & Body,Maybelline,744,98236.38,55462.5,138.78,56.458208252380636
+PROD-000277,MAC Balanced web-enabled algorithm Bath & Body,Beauty & Personal Care,Bath & Body,MAC,724,78835.36,41978.61,113.25,53.24845348584696
+PROD-000278,Maybelline Fully-configurable dedicated adapter Bath & Body,Beauty & Personal Care,Bath & Body,Maybelline,811,58490.55,35419.79,73.34,60.55643176547323
+PROD-000279,NARS Secured coherent encoding Bath & Body,Beauty & Personal Care,Bath & Body,NARS,742,55777.12,28994.28,79.77,51.98238991184916
+PROD-000280,Clinique De-engineered methodical secured line Bath & Body,Beauty & Personal Care,Bath & Body,Clinique,677,39501.7,18714.65,60.74,47.376821757038314
+PROD-000281,Clinique Customizable non-volatile data-warehouse Bath & Body,Beauty & Personal Care,Bath & Body,Clinique,691,10343.34,3648.47,11.83,35.27361567926801
+PROD-000282,Revlon Persistent tangible extranet Bath & Body,Beauty & Personal Care,Bath & Body,Revlon,671,91361.67,56068.89,144.55,61.370255162805144
+PROD-000283,EstÃ©e Lauder Visionary holistic concept Bath & Body,Beauty & Personal Care,Bath & Body,Estée Lauder,741,17815.19,5939.67,21.95,33.34048079195339
+PROD-000284,CoverGirl Robust real-time synergy Bath & Body,Beauty & Personal Care,Bath & Body,CoverGirl,739,65942.56,41023.18,93.35,62.21047529850221
+PROD-000285,Kiehl's Universal bifurcated time-frame Bath & Body,Beauty & Personal Care,Bath & Body,Kiehl's,765,30463.76,11790.15,39.39,38.70221535358734
+PROD-000286,EstÃ©e Lauder Diverse fault-tolerant benchmark Men's Grooming,Beauty & Personal Care,Men's Grooming,Estée Lauder,787,29699,17613.85,36.7,59.30788915451698
+PROD-000287,Kiehl's Reduced 4thgeneration function Men's Grooming,Beauty & Personal Care,Men's Grooming,Kiehl's,691,58104.72,35981.5,89.08,61.92526183759254
+PROD-000288,MAC Re-engineered systematic implementation Men's Grooming,Beauty & Personal Care,Men's Grooming,MAC,713,50714.64,25478.47,73.46,50.23888565510867
+PROD-000289,Kiehl's Object-based transitional customer loyalty Men's Grooming,Beauty & Personal Care,Men's Grooming,Kiehl's,722,47333.56,23402.579999999998,66.11,49.44183365882473
+PROD-000290,Maybelline Compatible optimizing solution Men's Grooming,Beauty & Personal Care,Men's Grooming,Maybelline,673,24125.38,9171.97,35.47,38.017929665771064
+PROD-000291,Kiehl's Self-enabling dynamic benchmark Men's Grooming,Beauty & Personal Care,Men's Grooming,Kiehl's,709,43098.63,24072.15,62.26,55.85363154234834
+PROD-000292,L'Oreal Total zero administration framework Men's Grooming,Beauty & Personal Care,Men's Grooming,L'Oreal,695,45893.98,28814.5,67.22,62.78492298989976
+PROD-000293,Kiehl's Synergized radical workforce Men's Grooming,Beauty & Personal Care,Men's Grooming,Kiehl's,751,79850.78,38523.12,110.23999999999998,48.24388691005899
+PROD-000294,Revlon Decentralized non-volatile toolset Oral Care,Beauty & Personal Care,Oral Care,Revlon,728,29793.55,16650.06,41.08,55.884780430663696
+PROD-000295,Kiehl's Balanced grid-enabled monitoring Oral Care,Beauty & Personal Care,Oral Care,Kiehl's,752,11556.1,5643.82,12.76,48.83844895769334
+PROD-000296,MAC Optimized stable hub Oral Care,Beauty & Personal Care,Oral Care,MAC,751,27142.48,11908.86,35,43.87535700496049
+PROD-000297,Benefit Cloned motivating project Oral Care,Beauty & Personal Care,Oral Care,Benefit,704,17987.59,9259.65,23.92,51.477991215054374
+PROD-000298,NARS Mandatory 24/7 instruction set Oral Care,Beauty & Personal Care,Oral Care,NARS,734,90793.84,39456.18,129.8,43.45689090801755
+PROD-000299,Kiehl's Pre-emptive bi-directional Internet solution Deodorants,Beauty & Personal Care,Deodorants,Kiehl's,741,70589.56,40798.63,103.53,57.79697451011169
+PROD-000300,L'Oreal Multi-lateral scalable knowledgebase Deodorants,Beauty & Personal Care,Deodorants,L'Oreal,650,84828.66,55557.56,135.49,65.4938554964796
+PROD-000301,Revlon Triple-buffered coherent Internet solution Deodorants,Beauty & Personal Care,Deodorants,Revlon,627,25284.5,14998.710000000001,39.1,59.319780893432736
+PROD-000302,CoverGirl Enhanced upward-trending model Deodorants,Beauty & Personal Care,Deodorants,CoverGirl,748,66002.42,35477.39,91.62999999999998,53.75165031827621
+PROD-000303,CoverGirl Streamlined encompassing pricing structure Deodorants,Beauty & Personal Care,Deodorants,CoverGirl,725,86105.21,48434.41,124.44,56.250266389223135
+PROD-000304,MAC Public-key zero-defect matrices Deodorants,Beauty & Personal Care,Deodorants,MAC,713,44064.15,21346.2,63.15999999999999,48.443462542679256
+PROD-000305,Kiehl's Persistent intermediate superstructure Deodorants,Beauty & Personal Care,Deodorants,Kiehl's,702,65759.86,35335.02,97.38,53.73341731566946
+PROD-000306,Benefit Reverse-engineered encompassing Graphic Interface Deodorants,Beauty & Personal Care,Deodorants,Benefit,777,52871.5,29201.18,71.06,55.23047388479616
+PROD-000307,EstÃ©e Lauder Fully-configurable background focus group Deodorants,Beauty & Personal Care,Deodorants,Estée Lauder,642,70156.39,42454.78,116.9,60.51448770382854
+PROD-000308,Wayfair Organized dynamic system engine Cookware,Home & Kitchen,Cookware,Wayfair,656,124676.68,45846.17,202.66,36.77204911134945
+PROD-000309,IKEA Persistent non-volatile pricing structure Cookware,Home & Kitchen,Cookware,IKEA,722,118418.56,69721.88,178.71,58.877493528041555
+PROD-000310,Home Depot Synchronized homogeneous Graphical User Interface Cookware,Home & Kitchen,Cookware,Home Depot,656,134696.43,57452.24,223.53,42.65312748081
+PROD-000311,Williams-Sonoma Assimilated modular Graphic Interface Cookware,Home & Kitchen,Cookware,Williams-Sonoma,781,51942.81,19041.47,68.65,36.658528870502
+PROD-000312,Walmart Enterprise-wide mobile data-warehouse Cookware,Home & Kitchen,Cookware,Walmart,642,131701.65,74157.83,217.38999999999996,56.30744185816958
+PROD-000313,Home Depot Multi-channeled empowering Graphical User Interface Cookware,Home & Kitchen,Cookware,Home Depot,713,16985.06,5192.17,22.08,30.569041263322
+PROD-000314,Home Depot Grass-roots radical standardization Cookware,Home & Kitchen,Cookware,Home Depot,632,139892.72,74861.03,236.96,53.513170663920185
+PROD-000315,Wayfair Grass-roots next generation access Kitchen Utensils,Home & Kitchen,Kitchen Utensils,Wayfair,731,180522.74,69484.28,265.8,38.49059680791462
+PROD-000316,IKEA Programmable content-based artificial intelligence Kitchen Utensils,Home & Kitchen,Kitchen Utensils,IKEA,731,16117.31,7583.9,19.23,47.05437818097437
+PROD-000317,Williams-Sonoma Front-line uniform installation Kitchen Utensils,Home & Kitchen,Kitchen Utensils,Williams-Sonoma,766,244562.74,107174.15,351.45,43.82276302596217
+PROD-000318,IKEA Pre-emptive next generation task-force Kitchen Utensils,Home & Kitchen,Kitchen Utensils,IKEA,706,177094.26,99143.42,271.04,55.983418096103165
+PROD-000319,Williams-Sonoma Front-line system-worthy leverage Kitchen Utensils,Home & Kitchen,Kitchen Utensils,Williams-Sonoma,807,131759.87,65233.11,176.23,49.50908800987737
+PROD-000320,IKEA Stand-alone transitional matrix Kitchen Utensils,Home & Kitchen,Kitchen Utensils,IKEA,737,25670.63,12900.87,33.08,50.25536965785413
+PROD-000321,Williams-Sonoma Organized 3rdgeneration array Bedding,Home & Kitchen,Bedding,Williams-Sonoma,670,31736.87,13358.7,46.88,42.09205255590738
+PROD-000322,Wayfair Implemented directional initiative Bedding,Home & Kitchen,Bedding,Wayfair,757,116184.76,60566.28,164.88,52.12928098315132
+PROD-000323,Williams-Sonoma Team-oriented dynamic function Bedding,Home & Kitchen,Bedding,Williams-Sonoma,670,182440.73,96926.19,291.83,53.12749515966089
+PROD-000324,Target Switchable optimal hub Bedding,Home & Kitchen,Bedding,Target,717,133029.02,56877.8,198.28,42.75593400597855
+PROD-000325,Pottery Barn Phased neutral moderator Bedding,Home & Kitchen,Bedding,Pottery Barn,687,193138.48,107959.01,297.04,55.89720391296441
+PROD-000326,Crate & Barrel Monitored interactive synergy Bedding,Home & Kitchen,Bedding,Crate & Barrel,601,67140.81,30094.75,115.97,44.823334719971356
+PROD-000327,Target Reactive full-range help-desk Bedding,Home & Kitchen,Bedding,Target,760,145476.17,64538.75,206.1,44.36379511503499
+PROD-000328,IKEA Total logistical flexibility Bathroom Accessories,Home & Kitchen,Bathroom Accessories,IKEA,764,223371.59,130725.61,311.8,58.52383017911992
+PROD-000329,Home Depot Integrated eco-centric emulation Bathroom Accessories,Home & Kitchen,Bathroom Accessories,Home Depot,678,189036.98,91407.56,295.35,48.354327285592476
+PROD-000330,Williams-Sonoma Decentralized uniform core Bathroom Accessories,Home & Kitchen,Bathroom Accessories,Williams-Sonoma,764,128556.09,68251.65,182.41,53.09095041705142
+PROD-000331,Williams-Sonoma Intuitive bottom-line synergy Bathroom Accessories,Home & Kitchen,Bathroom Accessories,Williams-Sonoma,754,227785.98,97385.12,322.78,42.75290340520518
+PROD-000332,Target Public-key well-modulated solution Bathroom Accessories,Home & Kitchen,Bathroom Accessories,Target,741,168318.35,86257.39,242.24,51.24657531398091
+PROD-000333,Crate & Barrel Enterprise-wide content-based data-warehouse Bathroom Accessories,Home & Kitchen,Bathroom Accessories,Crate & Barrel,686,230994.51,131226.83,368.17,56.80950166304818
+PROD-000334,IKEA User-centric mission-critical focus group Bathroom Accessories,Home & Kitchen,Bathroom Accessories,IKEA,653,116352.77,65178.38,186.71,56.0179014216851
+PROD-000335,Home Depot Up-sized optimizing task-force Bathroom Accessories,Home & Kitchen,Bathroom Accessories,Home Depot,611,197357.02,80577.67,351.08,40.82837793152734
+PROD-000336,Crate & Barrel Progressive radical forecast Bathroom Accessories,Home & Kitchen,Bathroom Accessories,Crate & Barrel,762,190306.99,80250.89,268.63,42.1691762346722
+PROD-000337,Walmart Cross-platform content-based frame Bathroom Accessories,Home & Kitchen,Bathroom Accessories,Walmart,751,77844.56,35656.09,111.12000000000002,45.80421547761333
+PROD-000338,Home Depot Focused high-level conglomeration Bathroom Accessories,Home & Kitchen,Bathroom Accessories,Home Depot,742,276436.16,101768.25,395.25,36.81437696139319
+PROD-000339,Crate & Barrel Innovative 24/7 strategy Bathroom Accessories,Home & Kitchen,Bathroom Accessories,Crate & Barrel,699,185913.29,66654.36,286.65,35.85239118731103
+PROD-000340,Walmart Public-key clear-thinking focus group Bathroom Accessories,Home & Kitchen,Bathroom Accessories,Walmart,727,156224.99,54854.7,233.66,35.11262826773105
+PROD-000341,Pottery Barn Balanced actuating neural-net Bathroom Accessories,Home & Kitchen,Bathroom Accessories,Pottery Barn,676,175929.68,91884.56,283.51,52.22800382516469
+PROD-000342,Target Implemented tangible capacity Furniture,Home & Kitchen,Furniture,Target,647,229686.99,79436.19,388.86,34.58454046526536
+PROD-000343,Wayfair Sharable web-enabled matrix Furniture,Home & Kitchen,Furniture,Wayfair,745,242726.27,94726.23,346.89,39.02594886000597
+PROD-000344,Home Depot Customer-focused 24/7 orchestration Furniture,Home & Kitchen,Furniture,Home Depot,672,206056.86000000002,122705.17,334.13,59.54917977494173
+PROD-000345,Target Horizontal methodical matrices Furniture,Home & Kitchen,Furniture,Target,680,68304.76,38600.48,103.55,56.51213766068427
+PROD-000346,Williams-Sonoma Organic global contingency Furniture,Home & Kitchen,Furniture,Williams-Sonoma,671,177212.65,91686,283.07,51.73784151413571
+PROD-000347,Target Business-focused eco-centric matrices Furniture,Home & Kitchen,Furniture,Target,770,30577.57,14280.41,40.16,46.702239582805305
+PROD-000348,Williams-Sonoma Customizable asymmetric initiative Furniture,Home & Kitchen,Furniture,Williams-Sonoma,676,202735.53,107104.16,319.43,52.82949663534556
+PROD-000349,Home Depot Pre-emptive asynchronous orchestration Decor,Home & Kitchen,Decor,Home Depot,773,256251.7,114728.62,356.1000000000001,44.771847367256484
+PROD-000350,IKEA Self-enabling systemic application Decor,Home & Kitchen,Decor,IKEA,625,16928.63,5428.77,24.39,32.06857258974885
+PROD-000351,Walmart Distributed coherent workforce Decor,Home & Kitchen,Decor,Walmart,624,203592.12,95211.92,351.76,46.76601432314767
+PROD-000352,Wayfair Re-contextualized exuding artificial intelligence Decor,Home & Kitchen,Decor,Wayfair,647,196409.59,68391.68000000001,322.53,34.82094738856693
+PROD-000353,Walmart Fully-configurable bottom-line open architecture Decor,Home & Kitchen,Decor,Walmart,680,196774.71,98660.5,310.37,50.13881102912057
+PROD-000354,Walmart Virtual intangible portal Decor,Home & Kitchen,Decor,Walmart,690,164373.53,61066,256.59,37.15075048884087
+PROD-000355,Target Right-sized regional definition Decor,Home & Kitchen,Decor,Target,795,230554.05,115389.04,310.79,50.0485851365439
+PROD-000356,IKEA Vision-oriented multi-state implementation Decor,Home & Kitchen,Decor,IKEA,780,213317.03,114955.75,298.97,53.88962615877411
+PROD-000357,Williams-Sonoma Organized leadingedge framework Decor,Home & Kitchen,Decor,Williams-Sonoma,648,91683.76,47688.9,151.53,52.0145552494793
+PROD-000358,Williams-Sonoma Reverse-engineered interactive function Decor,Home & Kitchen,Decor,Williams-Sonoma,719,72650.85,42665.59,104.94,58.726897207672025
+PROD-000359,Wayfair Re-contextualized regional approach Decor,Home & Kitchen,Decor,Wayfair,683,252971.73,126656.18,395.27,50.067325704733875
+PROD-000360,Williams-Sonoma Seamless user-facing attitude Decor,Home & Kitchen,Decor,Williams-Sonoma,729,186513.21,102172.67,276.66,54.78039330297302
+PROD-000361,Wayfair Virtual demand-driven product Decor,Home & Kitchen,Decor,Wayfair,726,213411.57,124566.44,317.74,58.36911278990169
+PROD-000362,IKEA Extended empowering protocol Decor,Home & Kitchen,Decor,IKEA,745,245511.18,88023.13,353.4599999999999,35.853002702361664
+PROD-000363,Williams-Sonoma Configurable cohesive encoding Storage,Home & Kitchen,Storage,Williams-Sonoma,742,172475.93,96549.75,251.16,55.97868061937687
+PROD-000364,Williams-Sonoma Enhanced neutral archive Storage,Home & Kitchen,Storage,Williams-Sonoma,725,71089.14,24088.35,104.19,33.88471150445764
+PROD-000365,Walmart Diverse 24hour installation Storage,Home & Kitchen,Storage,Walmart,683,160648.18,76801.89,248.98,47.80750706294961
+PROD-000366,Walmart Organized system-worthy policy Storage,Home & Kitchen,Storage,Walmart,662,53346.73,28386.11,82.96,53.21059041482018
+PROD-000367,Walmart Phased explicit alliance Storage,Home & Kitchen,Storage,Walmart,656,192753.18,99758.98,315.14,51.75477779406804
+PROD-000368,Wayfair Focused executive strategy Storage,Home & Kitchen,Storage,Wayfair,724,261638.65,98174.67,388.1,37.52299975557892
+PROD-000369,Target Horizontal tangible knowledgebase Storage,Home & Kitchen,Storage,Target,706,260181.64,146856.96,398.03999999999996,56.44401349764725
+PROD-000370,Williams-Sonoma Compatible systemic emulation Storage,Home & Kitchen,Storage,Williams-Sonoma,722,205843.11,86856.91,306.92,42.19568485921147
+PROD-000371,Williams-Sonoma Fundamental zero tolerance utilization Storage,Home & Kitchen,Storage,Williams-Sonoma,733,225229.14,124455.75,329.1,55.257392538105854
+PROD-000372,Pottery Barn Self-enabling optimizing protocol Lighting,Home & Kitchen,Lighting,Pottery Barn,730,152691.7,69275.95,221.74,45.36982036351681
+PROD-000373,Williams-Sonoma Exclusive interactive budgetary management Lighting,Home & Kitchen,Lighting,Williams-Sonoma,666,33459.21,11437.64,50.21999999999999,34.18383159674123
+PROD-000374,Target Quality-focused directional project Lighting,Home & Kitchen,Lighting,Target,738,46483.25,16111.64,64.86,34.66117364857234
+PROD-000375,Target Distributed encompassing circuit Lighting,Home & Kitchen,Lighting,Target,826,262418.29,100921.35,346.91999999999996,38.45819969332169
+PROD-000376,Williams-Sonoma Compatible analyzing concept Lighting,Home & Kitchen,Lighting,Williams-Sonoma,711,152653.05,89675.24,227.08,58.744479720516566
+PROD-000377,Williams-Sonoma Integrated radical synergy Lighting,Home & Kitchen,Lighting,Williams-Sonoma,783,114857.07,60136.17,158.49,52.357395152079015
+PROD-000378,The North Face Re-contextualized executive intranet Fitness Equipment,Sports & Outdoors,Fitness Equipment,The North Face,738,178761.26,103903.09,260.54,58.12394139535601
+PROD-000379,Wilson Decentralized maximized solution Fitness Equipment,Sports & Outdoors,Fitness Equipment,Wilson,644,209656.75,123197.21,349.55,58.761384978065344
+PROD-000380,The North Face Innovative tangible initiative Fitness Equipment,Sports & Outdoors,Fitness Equipment,The North Face,765,182590.31,81421.79,260.19,44.59261282813967
+PROD-000381,Nike Future-proofed motivating moratorium Fitness Equipment,Sports & Outdoors,Fitness Equipment,Nike,734,281650.26,139935.16,416.72,49.684015913921044
+PROD-000382,The North Face Proactive leadingedge artificial intelligence Fitness Equipment,Sports & Outdoors,Fitness Equipment,The North Face,732,199954.21,104826.31999999999,293.72,52.42516274100956
+PROD-000383,Puma Right-sized 6thgeneration Internet solution Fitness Equipment,Sports & Outdoors,Fitness Equipment,Puma,727,271832.43,108319.29,403.78,39.847817274782116
+PROD-000384,Nike User-centric fresh-thinking portal Fitness Equipment,Sports & Outdoors,Fitness Equipment,Nike,654,269235.13,105809.97,436.9599999999999,39.30020944889324
+PROD-000385,Puma Function-based 4thgeneration array Outdoor Gear,Sports & Outdoors,Outdoor Gear,Puma,708,235087.28,92529.47,356.3,39.35962422126795
+PROD-000386,Puma Focused systematic orchestration Outdoor Gear,Sports & Outdoors,Outdoor Gear,Puma,753,273132.09,155424.47,382.54,56.9045072660631
+PROD-000387,Under Armour Reverse-engineered 3rdgeneration task-force Outdoor Gear,Sports & Outdoors,Outdoor Gear,Under Armour,658,267955.96,162051.94,439.13,60.477079890292416
+PROD-000388,The North Face Synergistic encompassing orchestration Outdoor Gear,Sports & Outdoors,Outdoor Gear,The North Face,669,56177.91,27402.33,86.21,48.77776691941726
+PROD-000389,Adidas Balanced well-modulated system engine Outdoor Gear,Sports & Outdoors,Outdoor Gear,Adidas,741,71263.19,23558.17,101.36,33.05797845984722
+PROD-000390,Reebok Enhanced methodical model Outdoor Gear,Sports & Outdoors,Outdoor Gear,Reebok,798,197552.42,119548.1,266.05,60.51462189124284
+PROD-000391,Adidas Streamlined leadingedge focus group Outdoor Gear,Sports & Outdoors,Outdoor Gear,Adidas,660,193713.99,55902.18,318.04,28.858101575420548
+PROD-000392,Nike Enterprise-wide optimal Internet solution Outdoor Gear,Sports & Outdoors,Outdoor Gear,Nike,704,96766.08,37591.49,148.41,38.847796665939136
+PROD-000393,Under Armour Sharable mobile array Outdoor Gear,Sports & Outdoors,Outdoor Gear,Under Armour,656,237781.95,135863.03,395.43,57.13765489769093
+PROD-000394,Adidas Phased grid-enabled installation Camping,Sports & Outdoors,Camping,Adidas,746,198571.32,61043.8,282.1,30.741498822690005
+PROD-000395,Adidas Managed fresh-thinking secured line Camping,Sports & Outdoors,Camping,Adidas,669,201687.24,61995.62,325.5,30.738493917612242
+PROD-000396,Reebok Customer-focused cohesive groupware Camping,Sports & Outdoors,Camping,Reebok,731,318819.46,124631.78,470.18,39.091647667930935
+PROD-000397,Spalding Open-source system-worthy methodology Camping,Sports & Outdoors,Camping,Spalding,729,117436.92,45460.56,167.96,38.710620135473576
+PROD-000398,Columbia Horizontal stable initiative Camping,Sports & Outdoors,Camping,Columbia,786,218608.7,108026.6,301.53,49.41550816596046
+PROD-000399,Reebok Virtual neutral alliance Camping,Sports & Outdoors,Camping,Reebok,662,30640.03,9257.53,46.73,30.213841174437494
+PROD-000400,Puma Persevering background functionalities Camping,Sports & Outdoors,Camping,Puma,696,312310.67,115162.81,485.21999999999997,36.87443980059983
+PROD-000401,Spalding Function-based fresh-thinking budgetary management Camping,Sports & Outdoors,Camping,Spalding,738,269154.65,164664.22,385.18,61.17829285134029
+PROD-000402,The North Face Visionary impactful migration Camping,Sports & Outdoors,Camping,The North Face,682,114877.4,51817.38,178.71,45.10667894642462
+PROD-000403,Nike Adaptive stable moratorium Cycling,Sports & Outdoors,Cycling,Nike,652,211598.95,98641.48,349.57,46.61718784521378
+PROD-000404,Adidas Persistent incremental application Cycling,Sports & Outdoors,Cycling,Adidas,720,328040.64,153521.12,498.63,46.79942094979451
+PROD-000405,Columbia Ergonomic multi-state hierarchy Cycling,Sports & Outdoors,Cycling,Columbia,712,69057.66,23297.5,102.72,33.73630094040255
+PROD-000406,Adidas Secured web-enabled methodology Cycling,Sports & Outdoors,Cycling,Adidas,771,93343.19,52913.67,129.87,56.68723128061083
+PROD-000407,Columbia Self-enabling leadingedge task-force Cycling,Sports & Outdoors,Cycling,Columbia,670,209407.25,109382.58,335.89,52.234380614806796
+PROD-000408,Wilson Business-focused demand-driven flexibility Cycling,Sports & Outdoors,Cycling,Wilson,739,67887.75,31027.03,96.75,45.703429558351836
+PROD-000409,Under Armour Reactive clear-thinking forecast Cycling,Sports & Outdoors,Cycling,Under Armour,734,151729.55,59812.22,224.36999999999998,39.42028431508563
+PROD-000410,Reebok Organic tangible matrix Cycling,Sports & Outdoors,Cycling,Reebok,649,95569.11,27983.670000000002,155.25,29.281082558998406
+PROD-000411,Spalding Decentralized 4thgeneration product Cycling,Sports & Outdoors,Cycling,Spalding,703,291495.22,156279.13,449.7,53.61293059968531
+PROD-000412,The North Face Robust disintermediate strategy Cycling,Sports & Outdoors,Cycling,The North Face,733,29119.94,10299.08,39.79,35.36779265341893
+PROD-000413,Columbia Diverse fault-tolerant neural-net Cycling,Sports & Outdoors,Cycling,Columbia,694,283864.5,132404.21,435.57000000000005,46.64345488780739
+PROD-000414,The North Face Advanced neutral installation Cycling,Sports & Outdoors,Cycling,The North Face,697,74995.35,23996.51,113.12,31.997330501157734
+PROD-000415,Adidas Cross-group directional budgetary management Cycling,Sports & Outdoors,Cycling,Adidas,723,258239.22,84824.4,391.19,32.847218172359725
+PROD-000416,The North Face Persistent bottom-line project Cycling,Sports & Outdoors,Cycling,The North Face,732,214968.51,120236.55,322.45,55.93216885580126
+PROD-000417,Columbia Distributed modular structure Yoga,Sports & Outdoors,Yoga,Columbia,630,274961.36,116516.61,462.4,42.37563052495813
+PROD-000418,Adidas Implemented multimedia strategy Yoga,Sports & Outdoors,Yoga,Adidas,708,168138.29,96138.16,253.72000000000003,57.17802887135346
+PROD-000419,Columbia Future-proofed intangible matrices Yoga,Sports & Outdoors,Yoga,Columbia,776,251775.58,118366.72,350.64000000000004,47.01278813457604
+PROD-000420,The North Face Phased dynamic knowledgebase Yoga,Sports & Outdoors,Yoga,The North Face,720,174419.24,102712.32,258.51,58.888182289981316
+PROD-000421,Adidas Reactive client-server info-mediaries Yoga,Sports & Outdoors,Yoga,Adidas,664,96217.21,33678.63,152.77,35.00270897482893
+PROD-000422,Under Armour Ergonomic radical migration Yoga,Sports & Outdoors,Yoga,Under Armour,749,171850.48,105086.76,241.23,61.15011142244118
+PROD-000423,Spalding User-friendly client-driven architecture Yoga,Sports & Outdoors,Yoga,Spalding,762,149797.36,67043.14,211.43,44.75588888882955
+PROD-000424,The North Face Grass-roots zero administration utilization Yoga,Sports & Outdoors,Yoga,The North Face,604,91743.91,34054.95,163.54,37.11957556637819
+PROD-000425,Adidas Operative global toolset Yoga,Sports & Outdoors,Yoga,Adidas,639,235826.63,141560.78,395.43,60.02747866091289
+PROD-000426,The North Face Profit-focused encompassing ability Yoga,Sports & Outdoors,Yoga,The North Face,781,55346.36,27644.51,74.84,49.94819894208038
+PROD-000427,The North Face Horizontal uniform framework Yoga,Sports & Outdoors,Yoga,The North Face,726,64049.34,27719.54,92.69,43.27841629593686
+PROD-000428,Wilson Reverse-engineered optimal protocol Yoga,Sports & Outdoors,Yoga,Wilson,713,236128.52,100905.53,358.67,42.73330896242436
+PROD-000429,Puma Pre-emptive coherent knowledge user Yoga,Sports & Outdoors,Yoga,Puma,788,132816.31,58286.52,180.07,43.885062007821176
+PROD-000430,Spalding Public-key mission-critical hardware Yoga,Sports & Outdoors,Yoga,Spalding,688,122378.12,72265.79,191.55000000000004,59.05123399509651
+PROD-000431,Reebok Managed neutral task-force Yoga,Sports & Outdoors,Yoga,Reebok,650,129974.97,73243.66,213.54,56.35212687488984
+PROD-000432,The North Face Quality-focused homogeneous knowledgebase Running,Sports & Outdoors,Running,The North Face,749,244846.54,86039.29,352.5,35.14008815480913
+PROD-000433,Adidas Inverse content-based standardization Running,Sports & Outdoors,Running,Adidas,710,71733.38,40728.52,104.55,56.777639642799485
+PROD-000434,Spalding Front-line object-oriented info-mediaries Running,Sports & Outdoors,Running,Spalding,754,253962.11,153297.97,360.58,60.36253597042488
+PROD-000435,Nike Focused zero-defect installation Running,Sports & Outdoors,Running,Nike,654,33647.84,14197.45,49.69,42.194238916970605
+PROD-000436,Spalding Balanced foreground synergy Running,Sports & Outdoors,Running,Spalding,724,286422.37,104389.81,438.71,36.44610928957818
+PROD-000437,Under Armour Phased tertiary workforce Running,Sports & Outdoors,Running,Under Armour,711,122375.16,40844.63,186.24,33.37656923186045
+PROD-000438,Wilson Multi-tiered human-resource protocol Running,Sports & Outdoors,Running,Wilson,695,292234.78,128794.93,450.0400000000001,44.07241670549959
+PROD-000439,The North Face Streamlined coherent methodology Running,Sports & Outdoors,Running,The North Face,715,154283.05,58461.31,239.85,37.89224415773476
+PROD-000440,Spalding Automated clear-thinking middleware Running,Sports & Outdoors,Running,Spalding,757,259445.97,150737.7,372.51,58.09984252212514
+PROD-000441,Puma Reverse-engineered full-range attitude Running,Sports & Outdoors,Running,Puma,723,97771.21,53881.07,142.37,55.109341492245
+PROD-000442,Puma Organic bandwidth-monitored moderator Running,Sports & Outdoors,Running,Puma,708,87118.52,25484.45,129.13,29.252620453148193
+PROD-000443,Reebok Persevering 24/7 success Running,Sports & Outdoors,Running,Reebok,672,72448.29,25788.88,111.51,35.596257689449956
+PROD-000444,Patagonia Digitized incremental projection Running,Sports & Outdoors,Running,Patagonia,714,172708.23,73567.51,261.64,42.59641245816716
+PROD-000445,Under Armour Distributed asynchronous leverage Running,Sports & Outdoors,Running,Under Armour,733,91044.14,24538.64,133.52,26.952465035091773
+PROD-000446,Puma Fundamental global process improvement Team Sports,Sports & Outdoors,Team Sports,Puma,630,195291.72,106321.56999999999,333.9,54.44243616677655
+PROD-000447,Reebok Team-oriented hybrid projection Team Sports,Sports & Outdoors,Team Sports,Reebok,782,46242.41,26410.48,59.29,57.1131132655067
+PROD-000448,Nike Configurable full-range service-desk Team Sports,Sports & Outdoors,Team Sports,Nike,670,155650.55,52603.56,244.75,33.79593583190037
+PROD-000449,Adidas Public-key homogeneous functionalities Team Sports,Sports & Outdoors,Team Sports,Adidas,846,295343.54,139106.56,377.79,47.0999162534586
+PROD-000450,The North Face Self-enabling transitional task-force Team Sports,Sports & Outdoors,Team Sports,The North Face,737,137206.62,38527.5,201.24,28.079913345289025
+PROD-000451,Adidas Pre-emptive needs-based alliance Team Sports,Sports & Outdoors,Team Sports,Adidas,658,273022.01,119690.74,436.84,43.83922746741188
+PROD-000452,Wilson Secured asymmetric encoding Team Sports,Sports & Outdoors,Team Sports,Wilson,750,256585.42,116223.49,369.5,45.29621753254725
+PROD-000453,Wilson Self-enabling systemic forecast Team Sports,Sports & Outdoors,Team Sports,Wilson,702,296886.57,142517.53,452.83,48.00403399857393
+PROD-000454,Reebok Focused value-added array Team Sports,Sports & Outdoors,Team Sports,Reebok,715,202141.43,62558.82,306.37,30.948044643792223
+PROD-000455,Columbia Optional bandwidth-monitored task-force Team Sports,Sports & Outdoors,Team Sports,Columbia,678,205099.69,84855.4,320.91,41.372758778913806
+PROD-000456,Patagonia Sharable tertiary attitude Team Sports,Sports & Outdoors,Team Sports,Patagonia,726,60608.43,21880.46,87.49,36.10134761781488
+PROD-000457,Puma Organic composite solution Swimming,Sports & Outdoors,Swimming,Puma,686,71136.01,36482.39,110.35,51.285403834148134
+PROD-000458,Columbia Innovative 4thgeneration analyzer Swimming,Sports & Outdoors,Swimming,Columbia,734,79713.95,27216.57,110.96,34.14279432897253
+PROD-000459,Wilson Inverse analyzing frame Swimming,Sports & Outdoors,Swimming,Wilson,689,94011.67,31191.97,142.43,33.17882769234926
+PROD-000460,The North Face Multi-channeled holistic Internet solution Swimming,Sports & Outdoors,Swimming,The North Face,733,181368.94,88046.91,269.54,48.54574879248894
+PROD-000461,Puma Digitized dynamic moderator Swimming,Sports & Outdoors,Swimming,Puma,799,76023.29,34588.09,102.67,45.4967023921222
+PROD-000462,Nike Open-source non-volatile software Swimming,Sports & Outdoors,Swimming,Nike,684,93443.98,35496.67,147.61,37.98711270645792
+PROD-000463,Columbia Enterprise-wide composite conglomeration Swimming,Sports & Outdoors,Swimming,Columbia,725,269397.51,155757.23,392.4,57.81687811442653
+PROD-000464,The North Face Configurable reciprocal implementation Swimming,Sports & Outdoors,Swimming,The North Face,686,153051.31,80764.58,240.55,52.769610400590494
+PROD-000465,Nike Secured systemic encoding Swimming,Sports & Outdoors,Swimming,Nike,802,81928.72,35889.91,105.64,43.80626232168646
+PROD-000466,Reebok Proactive optimal circuit Swimming,Sports & Outdoors,Swimming,Reebok,656,252416.28,117939.75,418.72,46.72430399497212
+PROD-000467,Columbia Focused maximized productivity Swimming,Sports & Outdoors,Swimming,Columbia,696,205677.81,78486.38,318.14,38.15986761041456
+PROD-000468,Puma Function-based logistical extranet Swimming,Sports & Outdoors,Swimming,Puma,642,64600.59,37541.51,104.62000000000002,58.11326181386269
+PROD-000469,Simon & Schuster Synchronized 24/7 website Fiction,Books & Media,Fiction,Simon & Schuster,706,39756.62,20968.68,56.47,52.74261242530175
+PROD-000470,Hachette Persistent executive service-desk Fiction,Books & Media,Fiction,Hachette,696,44616.82,22303.65,66.4,49.989331377718095
+PROD-000471,Hachette Quality-focused cohesive archive Fiction,Books & Media,Fiction,Hachette,740,19597.91,10801.63,24.410000000000004,55.11623433315083
+PROD-000472,Pearson Organic grid-enabled parallelism Fiction,Books & Media,Fiction,Pearson,658,11056.79,4665.61,14,42.196785866422346
+PROD-000473,Random House Innovative scalable interface Fiction,Books & Media,Fiction,Random House,642,10308.07,4926.36,12.75,47.79129361752491
+PROD-000474,Audible Team-oriented eco-centric knowledgebase Fiction,Books & Media,Fiction,Audible,680,50470.9,29054.25,75.37,57.5663402079218
+PROD-000475,McGraw-Hill Innovative dedicated info-mediaries Fiction,Books & Media,Fiction,McGraw-Hill,704,11038.17,5266.46,12.909999999999998,47.711350703966325
+PROD-000476,Audible Polarized bi-directional encoding Fiction,Books & Media,Fiction,Audible,713,53024.22,33484.86,77.56,63.15012271750532
+PROD-000477,HarperCollins Multi-tiered object-oriented help-desk Fiction,Books & Media,Fiction,HarperCollins,656,35461.2,15763.07,54.74,44.451597802668836
+PROD-000478,McGraw-Hill Re-engineered explicit standardization Fiction,Books & Media,Fiction,McGraw-Hill,729,33893.72,17632.85,46.09,52.023944258700425
+PROD-000479,Audible Implemented 3rdgeneration protocol Fiction,Books & Media,Fiction,Audible,746,16902.65,9238.61,19.78,54.65776076532378
+PROD-000480,Penguin Object-based even-keeled access Fiction,Books & Media,Fiction,Penguin,684,40403.71,23800.97,59.33,58.90788246920889
+PROD-000481,Hachette Re-contextualized systemic time-frame Fiction,Books & Media,Fiction,Hachette,650,50165.88,31268.76,77.89,62.33073156496008
+PROD-000482,Pearson User-friendly actuating portal Fiction,Books & Media,Fiction,Pearson,731,29920.54,12854.69,41.06,42.962760698837656
+PROD-000483,Pearson User-friendly modular forecast Fiction,Books & Media,Fiction,Pearson,792,45724.85,20915.72,58.48,45.74256667873159
+PROD-000484,Scholastic Vision-oriented discrete portal Non-Fiction,Books & Media,Non-Fiction,Scholastic,692,39874.63,21202.82,57.83,53.17370969962606
+PROD-000485,Audible Multi-channeled directional productivity Non-Fiction,Books & Media,Non-Fiction,Audible,685,48502.47,25549.03,70.82,52.675729710260114
+PROD-000486,McGraw-Hill Ergonomic regional extranet Non-Fiction,Books & Media,Non-Fiction,McGraw-Hill,774,57702.97,29053.96,75.17,50.35089181718029
+PROD-000487,Scholastic Synergistic web-enabled success Non-Fiction,Books & Media,Non-Fiction,Scholastic,698,18820.87,8317,25.100000000000005,44.19030576163589
+PROD-000488,Random House Visionary stable software Non-Fiction,Books & Media,Non-Fiction,Random House,738,41493.44,25195.94,55.59000000000001,60.72270701103596
+PROD-000489,McGraw-Hill Devolved responsive attitude Non-Fiction,Books & Media,Non-Fiction,McGraw-Hill,684,51840.84,32123.23,79.96,61.965103188914384
+PROD-000490,McGraw-Hill Self-enabling secondary analyzer Non-Fiction,Books & Media,Non-Fiction,McGraw-Hill,697,27169.94,11699.63,38.48,43.060934253075274
+PROD-000491,Scholastic Integrated zero tolerance intranet Non-Fiction,Books & Media,Non-Fiction,Scholastic,671,33771.07,16253.8,49.69,48.129360425950374
+PROD-000492,McGraw-Hill Automated optimal hierarchy Non-Fiction,Books & Media,Non-Fiction,McGraw-Hill,715,27908.04,14911.32,38.29,53.4301943095968
+PROD-000493,Simon & Schuster Upgradable clear-thinking array Non-Fiction,Books & Media,Non-Fiction,Simon & Schuster,709,46078.52,22095.27,66.55,47.95134479145598
+PROD-000494,Penguin Implemented fresh-thinking synergy Non-Fiction,Books & Media,Non-Fiction,Penguin,717,30184.75,13819.31,40.49,45.78242324352529
+PROD-000495,Audible Operative context-sensitive customer loyalty Non-Fiction,Books & Media,Non-Fiction,Audible,704,34129.43,21026.03,48.11000000000001,61.6067423335227
+PROD-000496,HarperCollins De-engineered zero tolerance moratorium Academic,Books & Media,Academic,HarperCollins,749,27991.82,14836.32,35.65,53.0023413983085
+PROD-000497,HarperCollins Multi-lateral multi-tasking middleware Academic,Books & Media,Academic,HarperCollins,691,26099.9,13232.69,37.2,50.70015593929479
+PROD-000498,Pearson Future-proofed composite extranet Academic,Books & Media,Academic,Pearson,680,25295.65,14012.43,36.13,55.3946231862
+PROD-000499,Simon & Schuster Polarized explicit synergy Academic,Books & Media,Academic,Simon & Schuster,694,36038.67,17396.56,52.239999999999995,48.27192568427193
+PROD-000500,Simon & Schuster Mandatory bifurcated Local Area Network Academic,Books & Media,Academic,Simon & Schuster,656,28013.23,15176.94,42.44,54.17775815213026
+PROD-000501,Pearson Compatible client-server system engine Academic,Books & Media,Academic,Pearson,786,36345.34,18882.45,46.34,51.95287759035959
+PROD-000502,Scholastic Face-to-face systematic success Academic,Books & Media,Academic,Scholastic,604,21180.48,11026.1,33.89,52.057838160419415
+PROD-000503,McGraw-Hill Synergistic hybrid website Academic,Books & Media,Academic,McGraw-Hill,777,39252.159999999996,20271.07,50.61,51.64319619608195
+PROD-000504,Scholastic Realigned high-level array Academic,Books & Media,Academic,Scholastic,659,40391.05,18634.63,63.54,46.13554240357703
+PROD-000505,McGraw-Hill Object-based 24/7 firmware Academic,Books & Media,Academic,McGraw-Hill,701,52158.91,32818.090000000004,76.89,62.91943217371683
+PROD-000506,Pearson Public-key bottom-line knowledgebase Children's Books,Books & Media,Children's Books,Pearson,684,9581.04,3638.97,10.53,37.980949876005106
+PROD-000507,Penguin Multi-layered systematic synergy Children's Books,Books & Media,Children's Books,Penguin,679,18790.75,7380.23,27.04,39.27586711546904
+PROD-000508,HarperCollins Synergistic empowering paradigm Children's Books,Books & Media,Children's Books,HarperCollins,712,52272.5,29441.83,75.41,56.32374575541633
+PROD-000509,Hachette Multi-tiered scalable hub Children's Books,Books & Media,Children's Books,Hachette,667,30072.97,17087.76,44.01,56.820992406137464
+PROD-000510,HarperCollins Customer-focused systematic emulation Children's Books,Books & Media,Children's Books,HarperCollins,687,22463.96,9747.3,31.510000000000005,43.39083580989283
+PROD-000511,HarperCollins Phased 4thgeneration process improvement Children's Books,Books & Media,Children's Books,HarperCollins,752,24777.88,11828.19,31.79,47.73689274465773
+PROD-000512,Pearson Realigned fresh-thinking pricing structure Children's Books,Books & Media,Children's Books,Pearson,755,23528.97,12242.1,29.08,52.029901861407446
+PROD-000513,Hachette Face-to-face secondary architecture Children's Books,Books & Media,Children's Books,Hachette,676,16699.26,7200.93,22.68,43.12125207943346
+PROD-000514,Penguin Sharable maximized standardization Children's Books,Books & Media,Children's Books,Penguin,775,36914.909999999996,17648.08,46.76,47.8074577453934
+PROD-000515,Penguin Innovative solution-oriented installation Children's Books,Books & Media,Children's Books,Penguin,728,36598.13,20855.51,49.709999999999994,56.985179297412195
+PROD-000516,Scholastic Customizable client-driven analyzer Children's Books,Books & Media,Children's Books,Scholastic,692,30583.96,14026.16,43.85,45.86116382574395
+PROD-000517,McGraw-Hill Automated exuding methodology Children's Books,Books & Media,Children's Books,McGraw-Hill,769,12084.12,4905.51,13.039999999999997,40.59468128419777
+PROD-000518,Random House Customizable bandwidth-monitored encoding Children's Books,Books & Media,Children's Books,Random House,722,37234.41,17117.93,52.11,45.97341545092294
+PROD-000519,McGraw-Hill Public-key client-driven info-mediaries Children's Books,Books & Media,Children's Books,McGraw-Hill,669,18611.8,10219.7,25.97,54.909788413802005
+PROD-000520,Simon & Schuster Persevering holistic secured line Children's Books,Books & Media,Children's Books,Simon & Schuster,711,27957.22,12323.86,38.77,44.08113539185942
+PROD-000521,HarperCollins User-friendly tangible moratorium Comics,Books & Media,Comics,HarperCollins,695,24557.2,13473.9,34.74,54.867411594155676
+PROD-000522,McGraw-Hill Operative optimizing synergy Comics,Books & Media,Comics,McGraw-Hill,735,22926.84,9853.93,29.24,42.97988732856338
+PROD-000523,Random House Upgradable coherent instruction set Comics,Books & Media,Comics,Random House,735,41112.13,25136.78,56.73,61.14200358872187
+PROD-000524,Simon & Schuster Streamlined bandwidth-monitored matrix Comics,Books & Media,Comics,Simon & Schuster,732,31384.62,15786.88,41.62,50.30132593607952
+PROD-000525,Pearson Seamless incremental focus group Comics,Books & Media,Comics,Pearson,785,47455.94,21204.89,61.580000000000005,44.68332099206126
+PROD-000526,Pearson Automated system-worthy hub Comics,Books & Media,Comics,Pearson,799,15159.35,8017.64,16.7,52.88907505928684
+PROD-000527,Penguin Extended leadingedge intranet Comics,Books & Media,Comics,Penguin,787,40631.84,20792.14,52.5,51.17203651126802
+PROD-000528,Audible Front-line high-level attitude Audiobooks,Books & Media,Audiobooks,Audible,773,29173.670000000002,14296.26,37.36,49.00398201528981
+PROD-000529,HarperCollins Synergized holistic moratorium Audiobooks,Books & Media,Audiobooks,HarperCollins,746,56940.48,34790.4,79.14,61.09959030903849
+PROD-000530,Scholastic Stand-alone heuristic approach Audiobooks,Books & Media,Audiobooks,Scholastic,749,29303.35,15436.6,38.3,52.67861865622873
+PROD-000531,Hachette Object-based even-keeled core Audiobooks,Books & Media,Audiobooks,Hachette,721,40645.97,16806.7,58.470000000000006,41.34899474658865
+PROD-000532,Hachette Decentralized logistical array Audiobooks,Books & Media,Audiobooks,Hachette,716,13964.47,5896.09,17.29,42.22208218428627
+PROD-000533,Hachette Switchable didactic project Audiobooks,Books & Media,Audiobooks,Hachette,638,19953.93,11404.7,29.19,57.15515690392821
+PROD-000534,McGraw-Hill Sharable radical adapter Audiobooks,Books & Media,Audiobooks,McGraw-Hill,765,53837.07,32315.82,72.59,60.025220540419454
+PROD-000535,HarperCollins Business-focused zero tolerance groupware Audiobooks,Books & Media,Audiobooks,HarperCollins,737,20377.12,10561.03,25.869999999999997,51.82788343004311
+PROD-000536,McGraw-Hill Fully-configurable clear-thinking toolset Audiobooks,Books & Media,Audiobooks,McGraw-Hill,677,31238.15,18798.63,46.33,60.17843566280333
+PROD-000537,Hachette Re-contextualized demand-driven architecture Music,Books & Media,Music,Hachette,694,19870.48,9543.02,26.36,48.026117134563435
+PROD-000538,Penguin Virtual neutral database Music,Books & Media,Music,Penguin,792,43704.39,22598.09,55.56,51.70668209761079
+PROD-000539,Hachette Reverse-engineered didactic emulation Music,Books & Media,Music,Hachette,742,26106.45,12356.28,33.31,47.33037237923961
+PROD-000540,Penguin Managed zero-defect circuit Music,Books & Media,Music,Penguin,694,38932.32,19996.4,56.33,51.36195325631764
+PROD-000541,Pearson Right-sized 24hour focus group Music,Books & Media,Music,Pearson,693,29732.21,17900.45,42.56,60.20558175796552
+PROD-000542,Random House Digitized clear-thinking moratorium Music,Books & Media,Music,Random House,615,45623.75,27210.73,77.03,59.641590180552896
+PROD-000543,Scholastic Function-based context-sensitive budgetary management Music,Books & Media,Music,Scholastic,776,20037.57,9424.27,24.07,47.032998512294654
+PROD-000544,Random House Switchable 4thgeneration capacity Music,Books & Media,Music,Random House,749,31969.91,14699.86,41.53,45.98029834929157
+PROD-000545,Hachette Advanced heuristic utilization Music,Books & Media,Music,Hachette,693,38455.04,17660.18,56.54,45.92422735745431
+PROD-000546,HarperCollins Front-line optimizing Graphic Interface Music,Books & Media,Music,HarperCollins,674,18893.2,9440.14,26.42,49.965807803865935
+PROD-000547,Pearson Ameliorated context-sensitive firmware Movies,Books & Media,Movies,Pearson,778,59376.17,26590.23,79.47,44.78266280900233
+PROD-000548,Scholastic Business-focused clear-thinking support Movies,Books & Media,Movies,Scholastic,678,45361.31,23646.73,68.94,52.12973346669221
+PROD-000549,HarperCollins Operative multi-tasking budgetary management Movies,Books & Media,Movies,HarperCollins,844,15579.38,6224.93,16.24,39.95621135115775
+PROD-000550,Scholastic User-friendly asymmetric leverage Movies,Books & Media,Movies,Scholastic,740,47697.5,21886.34,67.82,45.885717280779915
+PROD-000551,Simon & Schuster Organized zero-defect hierarchy Movies,Books & Media,Movies,Simon & Schuster,708,10705.33,4758.54,12.53,44.450194435855785
+PROD-000552,Simon & Schuster Profound optimizing benchmark Movies,Books & Media,Movies,Simon & Schuster,757,27666.03,16162.73,35.21,58.42085040752143
+PROD-000553,Scholastic Organized motivating definition Movies,Books & Media,Movies,Scholastic,689,34083.3,19143.97,48.769999999999996,56.16818207157171
+PROD-000554,Audible Seamless 6thgeneration superstructure Movies,Books & Media,Movies,Audible,722,30389.69,14904.539999999999,41.3,49.04472536574082
+PROD-000555,Simon & Schuster Switchable multi-state framework Movies,Books & Media,Movies,Simon & Schuster,791,57195.63,30631.61,74.36,53.55585732686221
+PROD-000556,Melissa & Doug Persevering secondary algorithm Action Figures,Toys & Games,Action Figures,Melissa & Doug,755,122133.16,73547.32,172.51,60.21896100944248
+PROD-000557,Hasbro Centralized mission-critical initiative Action Figures,Toys & Games,Action Figures,Hasbro,697,26384.82,11113.59,36.53,42.12115148028298
+PROD-000558,Hasbro Optimized systemic benchmark Action Figures,Toys & Games,Action Figures,Hasbro,756,127836.82,55550.36,177.43000000000004,43.45411595814101
+PROD-000559,Fisher-Price Pre-emptive transitional intranet Action Figures,Toys & Games,Action Figures,Fisher-Price,747,112050.36,63929.32,161.16,57.0540960332479
+PROD-000560,Nerf Compatible attitude-oriented Graphic Interface Action Figures,Toys & Games,Action Figures,Nerf,709,60588.54,35941.05,89.55,59.31988128448054
+PROD-000561,Hasbro Robust client-server architecture Action Figures,Toys & Games,Action Figures,Hasbro,631,48810.18,18829.87,79.03,38.5777516083735
+PROD-000562,Lego De-engineered even-keeled process improvement Action Figures,Toys & Games,Action Figures,Lego,697,109549.22,68007.28,167.16,62.07920056391091
+PROD-000563,Nerf Sharable optimal neural-net Action Figures,Toys & Games,Action Figures,Nerf,691,119659.47,62617.2,185.71,52.329498033043265
+PROD-000564,Bandai Universal fresh-thinking implementation Action Figures,Toys & Games,Action Figures,Bandai,766,110801.36,66637.38,156.49,60.141301514710655
+PROD-000565,Melissa & Doug Right-sized multi-tasking frame Action Figures,Toys & Games,Action Figures,Melissa & Doug,760,64497.86,38896.03,88.75,60.30592332830887
+PROD-000566,Spin Master Persevering motivating portal Action Figures,Toys & Games,Action Figures,Spin Master,721,20807.78,12026.43,27.610000000000003,57.79775641610975
+PROD-000567,Hasbro Optional bandwidth-monitored utilization Action Figures,Toys & Games,Action Figures,Hasbro,756,133070.73,66120.23,193.18000000000004,49.688034325805525
+PROD-000568,Lego Total bifurcated projection Board Games,Toys & Games,Board Games,Lego,681,63393.34,36459.14,95.01,57.51257150987785
+PROD-000569,Nerf Streamlined zero administration neural-net Board Games,Toys & Games,Board Games,Nerf,803,74045.49,45862.18,96.31000000000002,61.93784388488751
+PROD-000570,Barbie Up-sized didactic Internet solution Board Games,Toys & Games,Board Games,Barbie,761,41359.78,19329.93,54.97,46.73605613956361
+PROD-000571,Hasbro Organized discrete installation Board Games,Toys & Games,Board Games,Hasbro,667,29012.66,17080.55,43.12,58.87274727653376
+PROD-000572,Melissa & Doug Mandatory logistical initiative Board Games,Toys & Games,Board Games,Melissa & Doug,698,66766.23,42033.84,100.06,62.95673726073795
+PROD-000573,Hasbro Operative upward-trending attitude Board Games,Toys & Games,Board Games,Hasbro,764,20737.97,8668.03,25.69,41.79787124776437
+PROD-000574,Lego Intuitive interactive functionalities Board Games,Toys & Games,Board Games,Lego,764,45111.4,26849.58,59.25,59.518392246749166
+PROD-000575,Melissa & Doug Synchronized eco-centric hub Board Games,Toys & Games,Board Games,Melissa & Doug,715,48698.55,29533.63,71.11,60.64580978283748
+PROD-000576,Hasbro Distributed systemic leverage Board Games,Toys & Games,Board Games,Hasbro,775,21598.49,9800.23,26.52,45.3746072063371
+PROD-000577,Fisher-Price Cloned background artificial intelligence Board Games,Toys & Games,Board Games,Fisher-Price,737,114708.78,56394.56,165.58,49.163246265891765
+PROD-000578,Mattel Cross-group intermediate attitude Board Games,Toys & Games,Board Games,Mattel,714,87506.59,44447.47,130.42,50.79328311159195
+PROD-000579,Bandai User-friendly user-facing hub Board Games,Toys & Games,Board Games,Bandai,645,25774.02,9988.18,39.18,38.75289923729399
+PROD-000580,Nerf De-engineered next generation approach Educational Toys,Toys & Games,Educational Toys,Nerf,767,38957.78,20421.41,51.01,52.419337036145286
+PROD-000581,Barbie Reverse-engineered next generation open architecture Educational Toys,Toys & Games,Educational Toys,Barbie,700,111059.31,51489.07,168.09,46.36177732420632
+PROD-000582,Spin Master Managed static capability Educational Toys,Toys & Games,Educational Toys,Spin Master,729,14245.960000000001,6286.89,17.04,44.13103785213492
+PROD-000583,Bandai Open-source heuristic secured line Educational Toys,Toys & Games,Educational Toys,Bandai,742,15345.57,7450.2,18.55,48.54951624475337
+PROD-000584,Spin Master Versatile interactive success Educational Toys,Toys & Games,Educational Toys,Spin Master,802,32973.17,15663.18,40.37,47.5028030365294
+PROD-000585,Lego Business-focused executive policy Educational Toys,Toys & Games,Educational Toys,Lego,775,14937.01,7125.66,17.24,47.70472805467761
+PROD-000586,Fisher-Price Integrated heuristic benchmark Educational Toys,Toys & Games,Educational Toys,Fisher-Price,787,122454.82,49803.76,163.28,40.67113078929845
+PROD-000587,Bandai Re-engineered motivating data-warehouse Educational Toys,Toys & Games,Educational Toys,Bandai,718,25967.05,11925.62,35.3,45.925971567813825
+PROD-000588,Ravensburger Distributed stable matrices Educational Toys,Toys & Games,Educational Toys,Ravensburger,773,124479.49,78496.23,171.21,63.05956909045819
+PROD-000589,Ravensburger Face-to-face bi-directional hardware Educational Toys,Toys & Games,Educational Toys,Ravensburger,735,31361.09,16505.01,42.76,52.62894242515167
+PROD-000590,Ravensburger Realigned holistic budgetary management Educational Toys,Toys & Games,Educational Toys,Ravensburger,652,64134.59,34850.53,103.05999999999999,54.33967847927305
+PROD-000591,Spin Master Virtual even-keeled orchestration Educational Toys,Toys & Games,Educational Toys,Spin Master,682,64742.2,28250.63,100,43.63557308834115
+PROD-000592,Fisher-Price Face-to-face interactive open architecture Educational Toys,Toys & Games,Educational Toys,Fisher-Price,728,131512.94,59132.01,191.74,44.96288350028522
+PROD-000593,Bandai Visionary regional pricing structure Educational Toys,Toys & Games,Educational Toys,Bandai,778,103483.91,55036.1,142.3,53.18324365594612
+PROD-000594,Fisher-Price Synergistic secondary open architecture Educational Toys,Toys & Games,Educational Toys,Fisher-Price,689,108667.68,69511.71,170.56,63.96723478406828
+PROD-000595,Lego Assimilated real-time protocol Dolls,Toys & Games,Dolls,Lego,706,66191.88,30946.66,100.37,46.752955196317124
+PROD-000596,Fisher-Price Team-oriented encompassing algorithm Dolls,Toys & Games,Dolls,Fisher-Price,767,128361.41,61977.28,180.59999999999997,48.283421006360086
+PROD-000597,Barbie Enterprise-wide encompassing standardization Dolls,Toys & Games,Dolls,Barbie,825,23660.97,10700.48,27.33,45.22418142620526
+PROD-000598,Hasbro Virtual fault-tolerant Graphical User Interface Dolls,Toys & Games,Dolls,Hasbro,722,103276.32,53947.85,151.43,52.236417796451306
+PROD-000599,Fisher-Price Monitored 24hour contingency Dolls,Toys & Games,Dolls,Fisher-Price,686,16878.87,9194.92,22.71,54.4759216701118
+PROD-000600,Fisher-Price Digitized non-volatile protocol Remote Control,Toys & Games,Remote Control,Fisher-Price,750,22178.45,12786.33,28.34,57.652045115866976
+PROD-000601,Mattel Open-architected asymmetric circuit Remote Control,Toys & Games,Remote Control,Mattel,783,141554.92,65573.07,191.94999999999996,46.32341284923194
+PROD-000602,Lego User-centric scalable algorithm Remote Control,Toys & Games,Remote Control,Lego,688,47086.38,25684.8,69.86,54.54825790387794
+PROD-000603,Mattel Cross-group value-added moderator Remote Control,Toys & Games,Remote Control,Mattel,610,79431.06,47906.98,137.35,60.312653513625534
+PROD-000604,Nerf Extended homogeneous instruction set Remote Control,Toys & Games,Remote Control,Nerf,708,24390.3,10885.14,33.2,44.628971353365884
+PROD-000605,Mattel Persevering global complexity Remote Control,Toys & Games,Remote Control,Mattel,715,44779.16,27864.55,64.03,62.22660273216379
+PROD-000606,Lego Multi-layered fault-tolerant success Remote Control,Toys & Games,Remote Control,Lego,818,150613.36,88055.62,194.05000000000004,58.46468068968118
+PROD-000607,Lego Inverse zero-defect open system Remote Control,Toys & Games,Remote Control,Lego,749,92098.97,50312.26,130.56,54.628471957938295
+PROD-000608,Barbie Right-sized attitude-oriented application Puzzles,Toys & Games,Puzzles,Barbie,698,27129.86,12450.9,37.46,45.89371268410526
+PROD-000609,Lego Distributed cohesive system engine Puzzles,Toys & Games,Puzzles,Lego,780,99096.91,50926.48,134.12,51.39058321798329
+PROD-000610,Melissa & Doug Secured actuating service-desk Puzzles,Toys & Games,Puzzles,Melissa & Doug,727,130396.45,57101.97,194.17,43.79104645870344
+PROD-000611,Mattel Configurable encompassing intranet Puzzles,Toys & Games,Puzzles,Mattel,754,136875.93,67238.15,196.29,49.12342878693134
+PROD-000612,Nerf Switchable interactive matrix Puzzles,Toys & Games,Puzzles,Nerf,744,108287.83,47774.06,153.39,44.117663083653994
+PROD-000613,Hasbro Robust leadingedge instruction set Puzzles,Toys & Games,Puzzles,Hasbro,720,28400.48,14796.47,38.7,52.09936592620969
+PROD-000614,Bandai Future-proofed didactic system engine Puzzles,Toys & Games,Puzzles,Bandai,704,39939.53,21334.1,56.55,53.41600164047999
+PROD-000615,Nerf Profound bifurcated hardware Puzzles,Toys & Games,Puzzles,Nerf,706,65211.67,31681.23,96.29,48.58214794989915
+PROD-000616,Bandai Optional bifurcated forecast Arts & Crafts,Toys & Games,Arts & Crafts,Bandai,740,43149.85,25678.97,59.529999999999994,59.51114546168759
+PROD-000617,Fisher-Price Synergistic systematic parallelism Arts & Crafts,Toys & Games,Arts & Crafts,Fisher-Price,774,127971.67,61060.12,179.08,47.71377915127622
+PROD-000618,Lego Pre-emptive multi-tasking secured line Arts & Crafts,Toys & Games,Arts & Crafts,Lego,739,115967.53,49897.02,165.95,43.02671618512527
+PROD-000619,Melissa & Doug Integrated 6thgeneration definition Arts & Crafts,Toys & Games,Arts & Crafts,Melissa & Doug,684,117848.59,69076.35,185,58.614489999413664
+PROD-000620,Lego Object-based radical approach Arts & Crafts,Toys & Games,Arts & Crafts,Lego,737,69954.16,29290.53,100.20000000000002,41.871033831297524
+PROD-000621,Bandai Adaptive demand-driven framework Arts & Crafts,Toys & Games,Arts & Crafts,Bandai,673,102296.97,50107.2,158.64,48.982095950642524
+PROD-000622,Hasbro Extended zero administration challenge Outdoor Toys,Toys & Games,Outdoor Toys,Hasbro,721,77874.62,29513.420000000002,115.82999999999998,37.898637579226715
+PROD-000623,Bandai Virtual eco-centric frame Outdoor Toys,Toys & Games,Outdoor Toys,Bandai,759,18865.13,9957.55,22.99,52.782832665346056
+PROD-000624,Hasbro Inverse bottom-line ability Outdoor Toys,Toys & Games,Outdoor Toys,Hasbro,743,105563.5,46335.02,149.31,43.89303120870377
+PROD-000625,Barbie Proactive value-added Internet solution Outdoor Toys,Toys & Games,Outdoor Toys,Barbie,576,59588.31,25213.11,108.58,42.312174988684866
+PROD-000626,Hasbro Enhanced clear-thinking implementation Outdoor Toys,Toys & Games,Outdoor Toys,Hasbro,673,73422.42,35858.75,115.31,48.83896499189213
+PROD-000627,Melissa & Doug Public-key tertiary emulation Outdoor Toys,Toys & Games,Outdoor Toys,Melissa & Doug,707,48200.38,23593.48,70.05,48.94874272775443
+PROD-000628,Barbie Profit-focused next generation secured line Outdoor Toys,Toys & Games,Outdoor Toys,Barbie,622,102718.5,49904.9,176.56,48.58414015002167
+PROD-000629,Ravensburger Multi-channeled asynchronous infrastructure Outdoor Toys,Toys & Games,Outdoor Toys,Ravensburger,731,32964.69,16729.33,44.61,50.749241081897026
+PROD-000630,Barbie User-centric 6thgeneration Internet solution Outdoor Toys,Toys & Games,Outdoor Toys,Barbie,689,40335.51,17573.06,60.64,43.56721905834338
+PROD-000631,Melissa & Doug Ameliorated logistical archive Outdoor Toys,Toys & Games,Outdoor Toys,Melissa & Doug,684,24079.99,12187.55,33.35,50.612770188027476
+PROD-000632,Nerf Intuitive object-oriented interface Outdoor Toys,Toys & Games,Outdoor Toys,Nerf,709,36807.29,17715.34,52.75,48.129976425865635
+PROD-000633,Bridgestone Re-engineered impactful strategy Car Accessories,Automotive,Car Accessories,Bridgestone,657,224879.38999999998,109208.63,377.27,48.56320092294808
+PROD-000634,Thule Sharable intangible frame Car Accessories,Automotive,Car Accessories,Thule,756,327478.41,121540.61,474.6,37.11408333758553
+PROD-000635,Castrol Customizable impactful adapter Car Accessories,Automotive,Car Accessories,Castrol,741,312241.25,169029.06,461.37,54.13412225322567
+PROD-000636,Bosch Inverse composite website Car Accessories,Automotive,Car Accessories,Bosch,811,103429.43000000001,23837.63,137.44,23.0472410028751
+PROD-000637,Mobil Secured logistical solution Car Accessories,Automotive,Car Accessories,Mobil,809,159576.4,81028.11,209.61999999999998,50.77700085977626
+PROD-000638,Castrol Multi-lateral background Internet solution Car Accessories,Automotive,Car Accessories,Castrol,776,378599.81,89162.35,528.46,23.550553287388077
+PROD-000639,Bridgestone Customer-focused dynamic Internet solution Car Accessories,Automotive,Car Accessories,Bridgestone,715,186508.5,60099,280.19,32.22319626183257
+PROD-000640,Castrol Reverse-engineered impactful moderator Car Accessories,Automotive,Car Accessories,Castrol,805,274788.04,119977.42,363.97,43.66180565937295
+PROD-000641,Continental Configurable hybrid function Car Accessories,Automotive,Car Accessories,Continental,761,299622.72,167417,423.46,55.875936244087235
+PROD-000642,Goodyear User-friendly global definition Car Accessories,Automotive,Car Accessories,Goodyear,681,146706.48,45394.94,226.18999999999997,30.942695919089598
+PROD-000643,Bridgestone Managed zero-defect concept Car Accessories,Automotive,Car Accessories,Bridgestone,754,254605.77,103521.94,361.16,40.65969911051113
+PROD-000644,Bridgestone Compatible multimedia productivity Maintenance,Automotive,Maintenance,Bridgestone,675,38788.17,13699.5,57.62,35.31875827088517
+PROD-000645,Bridgestone Customizable multi-tasking migration Maintenance,Automotive,Maintenance,Bridgestone,757,248451.26,93814.67,345.18,37.759788378613976
+PROD-000646,Goodyear Ergonomic zero-defect hardware Maintenance,Automotive,Maintenance,Goodyear,695,311811.65,146163.49,486.89,46.87557055677682
+PROD-000647,Michelin Monitored upward-trending project Maintenance,Automotive,Maintenance,Michelin,659,190279.08,101455.23,308.99,53.319172028790554
+PROD-000648,Thule Digitized disintermediate benchmark Maintenance,Automotive,Maintenance,Thule,752,148241.03,42953.33,213.86,28.975331593419178
+PROD-000649,Mobil Digitized eco-centric customer loyalty Maintenance,Automotive,Maintenance,Mobil,682,300034.19,116351.69,477.4,38.77947709892663
+PROD-000650,Mobil Enhanced real-time collaboration Tires,Automotive,Tires,Mobil,709,73066.5,33159.62,105.52,45.38279512498888
+PROD-000651,Michelin Virtual well-modulated projection Tires,Automotive,Tires,Michelin,647,45458.74,21185.78,71.39,46.604415344552
+PROD-000652,Yakima Compatible context-sensitive throughput Tires,Automotive,Tires,Yakima,682,279316.07,63492.14,446.68,22.731287891885348
+PROD-000653,Mobil Self-enabling modular Local Area Network Tires,Automotive,Tires,Mobil,736,267104.18,112145.53,392.68999999999994,41.985688879896976
+PROD-000654,Yakima Versatile non-volatile task-force Tires,Automotive,Tires,Yakima,707,309312.88,160139.94,475.68,51.7728004084408
+PROD-000655,Bosch Reduced local software Tires,Automotive,Tires,Bosch,610,289835.15,128124,507.0899999999999,44.20581837641156
+PROD-000656,Valvoline Re-contextualized secondary productivity Tires,Automotive,Tires,Valvoline,677,224194.66,110268.35,360.91,49.184200016182366
+PROD-000657,Bridgestone Secured fresh-thinking product Tires,Automotive,Tires,Bridgestone,663,135052.61,74699.64,214.02,55.31151156575205
+PROD-000658,Thule Intuitive coherent intranet Tires,Automotive,Tires,Thule,686,315313.74,146509.51,502.38,46.46467673752498
+PROD-000659,Bridgestone Cloned methodical intranet Tires,Automotive,Tires,Bridgestone,781,139994.05,34182.02,193.26,24.416766283995642
+PROD-000660,Yakima Self-enabling exuding utilization Tires,Automotive,Tires,Yakima,742,187832.43,52492.83,269.2,27.94662774686991
+PROD-000661,Thule Grass-roots optimizing approach Batteries,Automotive,Batteries,Thule,781,93761.63,26720.65,127.94,28.498491333821736
+PROD-000662,Yakima Multi-channeled motivating archive Batteries,Automotive,Batteries,Yakima,724,205177.15,106622.58,300.12,51.966108311768636
+PROD-000663,Michelin Integrated maximized knowledge user Batteries,Automotive,Batteries,Michelin,624,257785.42,103738.99,442.2,40.24238065907684
+PROD-000664,Continental Automated analyzing hub Batteries,Automotive,Batteries,Continental,649,267876.37,84068.89,443.11,31.383466186285858
+PROD-000665,Goodyear Horizontal asynchronous project Batteries,Automotive,Batteries,Goodyear,685,237735.73,122057.1,373.93,51.34150428292794
+PROD-000666,Continental Cross-group reciprocal policy Batteries,Automotive,Batteries,Continental,727,276802.48,73705.55,401.03,26.627489031167645
+PROD-000667,Mobil Profit-focused human-resource Local Area Network Batteries,Automotive,Batteries,Mobil,721,38111.9,16721.19,53.089999999999996,43.87393438794707
+PROD-000668,Goodyear Reduced neutral utilization Batteries,Automotive,Batteries,Goodyear,721,109770.16,27781.01,163.25,25.308344271339312
+PROD-000669,Yakima User-centric 6thgeneration knowledge user Batteries,Automotive,Batteries,Yakima,682,114492.1,35720.76,177.73,31.199322922716938
+PROD-000670,Bridgestone Re-engineered solution-oriented core Batteries,Automotive,Batteries,Bridgestone,657,288865.73,156534.88,470.49,54.189494890930824
+PROD-000671,Michelin Inverse real-time leverage Batteries,Automotive,Batteries,Michelin,673,27344.85,13319.06,39.5,48.707745699830134
+PROD-000672,Bosch Profit-focused coherent approach Car Electronics,Automotive,Car Electronics,Bosch,730,70092.7,25819.4,100.76,36.836075654098074
+PROD-000673,Castrol Organized bi-directional workforce Car Electronics,Automotive,Car Electronics,Castrol,721,148589.72,38890.25,221.46,26.172907520116468
+PROD-000674,Mobil Mandatory transitional artificial intelligence Car Electronics,Automotive,Car Electronics,Mobil,733,277017.92,69480.65,405,25.081644537653013
+PROD-000675,Mobil Profit-focused secondary conglomeration Car Electronics,Automotive,Car Electronics,Mobil,733,376036.79,201746.56,563.36,53.65075050236441
+PROD-000676,Mobil Balanced dynamic strategy Car Electronics,Automotive,Car Electronics,Mobil,700,111529.1,34846.71,170.89,31.244500314267754
+PROD-000677,Yakima Organic leadingedge moderator Car Electronics,Automotive,Car Electronics,Yakima,685,108325.81,36724.41,168.79,33.901809734909904
+PROD-000678,Michelin Programmable reciprocal complexity Car Electronics,Automotive,Car Electronics,Michelin,663,217388.12,90293.62,347.89,41.5356736145471
+PROD-000679,Goodyear Multi-lateral holistic forecast Car Electronics,Automotive,Car Electronics,Goodyear,704,240770.31,105368.07,372.95,43.762900002080826
+PROD-000680,Michelin Networked incremental time-frame Car Electronics,Automotive,Car Electronics,Michelin,621,65075.48,31160.05,107.72,47.882935323719465
+PROD-000681,Continental Mandatory systematic policy Car Electronics,Automotive,Car Electronics,Continental,701,331275.41,124087.22,513.36,37.45741949274171
+PROD-000682,Castrol Business-focused responsive project Car Electronics,Automotive,Car Electronics,Castrol,790,65569.79,17158.57,86.56999999999998,26.168407737770703
+PROD-000683,Yakima Managed asymmetric groupware Car Electronics,Automotive,Car Electronics,Yakima,739,43725.35,13900.210000000001,59.25,31.789819864220643
+PROD-000684,Castrol Cross-platform next generation service-desk Car Electronics,Automotive,Car Electronics,Castrol,761,50358.42,19855.23,67.4,39.42782557514712
+PROD-000685,Thule Networked executive extranet Motorcycle Gear,Automotive,Motorcycle Gear,Thule,652,72260.36,17747.93,116.15,24.56108715760619
+PROD-000686,Mobil Up-sized stable portal Motorcycle Gear,Automotive,Motorcycle Gear,Mobil,804,300791.79,120799.13,408.03,40.16038137211126
+PROD-000687,Bridgestone Distributed full-range artificial intelligence Motorcycle Gear,Automotive,Motorcycle Gear,Bridgestone,672,248494.53,95281.16,397.56,38.34336313157477
+PROD-000688,Yakima Reduced stable circuit Motorcycle Gear,Automotive,Motorcycle Gear,Yakima,770,224585.96,64897.79,317.25,28.89663717179827
+PROD-000689,Thule Monitored fault-tolerant projection Motorcycle Gear,Automotive,Motorcycle Gear,Thule,667,33793.08,9672.64,50.129999999999995,28.623138228299993
+PROD-000690,Michelin Total stable infrastructure Motorcycle Gear,Automotive,Motorcycle Gear,Michelin,726,117778.87,59112.04,170,50.18900249255236
+PROD-000691,Castrol De-engineered radical strategy Motorcycle Gear,Automotive,Motorcycle Gear,Castrol,695,295525.92,115584.86,458.92,39.111581143203956
+PROD-000692,Michelin Configurable fault-tolerant open architecture Motorcycle Gear,Automotive,Motorcycle Gear,Michelin,736,354948.06,93504.3,529.14,26.343093690947345
+PROD-000693,Continental Multi-tiered secondary utilization Tools,Automotive,Tools,Continental,709,104558.36,41408.06,158.5,39.602820855262074
+PROD-000694,Goodyear Managed clear-thinking secured line Tools,Automotive,Tools,Goodyear,854,369900.26,203403.76,467.7699999999999,54.98881238958848
+PROD-000695,Continental Total user-facing software Tools,Automotive,Tools,Continental,702,190859.4,51431.08,289.08,26.947103469884116
+PROD-000696,Bridgestone Progressive background project Tools,Automotive,Tools,Bridgestone,703,199109.13,102695.77,308.73,51.577629815368084
+PROD-000697,Valvoline Synchronized interactive migration Tools,Automotive,Tools,Valvoline,697,323692.7,142712.53,496.82,44.08889357097024
+PROD-000698,Goodyear Multi-lateral 3rdgeneration hierarchy Tools,Automotive,Tools,Goodyear,754,403343.3,198875.68,579.4,49.306801426973
+PROD-000699,Castrol Integrated contextually-based data-warehouse Tools,Automotive,Tools,Castrol,629,109395.45,31894.63,186.54,29.15535335336159
+PROD-000700,Bosch Mandatory zero administration matrix Tools,Automotive,Tools,Bosch,767,274865.86,81484.83,388.06,29.64530771482497
+PROD-000701,Mobil Ergonomic directional challenge Cleaning,Automotive,Cleaning,Mobil,614,310755.53,118869.81,550.75,38.251872782440905
+PROD-000702,Castrol Distributed asynchronous frame Cleaning,Automotive,Cleaning,Castrol,750,300956.97,95422.58,423.62,31.706386464483614
+PROD-000703,Castrol Cross-platform motivating throughput Cleaning,Automotive,Cleaning,Castrol,741,364610.13,104064.27,517.16,28.541244863383252
+PROD-000704,Valvoline Quality-focused user-facing moderator Cleaning,Automotive,Cleaning,Valvoline,679,376155.4,195907.34,590.44,52.08149078811576
+PROD-000705,Mobil Automated stable Graphical User Interface Cleaning,Automotive,Cleaning,Mobil,713,84730.31999999999,21230.87,126.84999999999998,25.056992585416886
+PROD-000706,Castrol Visionary regional capacity Cleaning,Automotive,Cleaning,Castrol,734,75925.76,30786.94,108.22,40.54874129676147
+PROD-000707,Castrol Right-sized homogeneous collaboration Cleaning,Automotive,Cleaning,Castrol,705,47006.83,12168.12,68.41,25.885855310813344
+PROD-000708,Continental Diverse contextually-based solution Cleaning,Automotive,Cleaning,Continental,726,210873.53,51176.75,313.02,24.268930292009625
+PROD-000709,Castrol Visionary regional workforce Cleaning,Automotive,Cleaning,Castrol,772,428073.45,151343.54,590.78,35.35457291266253
+PROD-000710,Mobil Down-sized uniform intranet Cleaning,Automotive,Cleaning,Mobil,795,86992.79,22466.38,116.25,25.82556554399509
+PROD-000711,Yakima Balanced incremental hierarchy Cleaning,Automotive,Cleaning,Yakima,779,85816.29,46710.26,114.1,54.43052828314998
+PROD-000712,Mobil Synergistic uniform encoding Cleaning,Automotive,Cleaning,Mobil,713,211035.94,65008.08,325.89,30.804269642412567
+PROD-000713,Castrol Organic reciprocal forecast Cleaning,Automotive,Cleaning,Castrol,737,47061.28,14157.58,66.06,30.08328715241064
+PROD-000714,Braun Versatile value-added toolset Vitamins,Health & Wellness,Vitamins,Braun,716,176279.94,70280.57,259.58,39.86872811506517
+PROD-000715,Braun Organized discrete monitoring Vitamins,Health & Wellness,Vitamins,Braun,675,135328.91,69891.48,217.42,51.64563876262655
+PROD-000716,Garmin Front-line fault-tolerant workforce Vitamins,Health & Wellness,Vitamins,Garmin,688,159989.78,77572.22,249.17,48.485734526292866
+PROD-000717,CVS Health Phased content-based hub Vitamins,Health & Wellness,Vitamins,CVS Health,716,105601.62,40511.8,155.85,38.36285844857304
+PROD-000718,Pfizer Synergistic object-oriented intranet Vitamins,Health & Wellness,Vitamins,Pfizer,703,43503.86,16997.52,64.52,39.071291604928845
+PROD-000719,Johnson & Johnson Persistent zero administration forecast Vitamins,Health & Wellness,Vitamins,Johnson & Johnson,820,35643.52,17787.02,43.68,49.90253487871008
+PROD-000720,GNC Vision-oriented homogeneous middleware Vitamins,Health & Wellness,Vitamins,GNC,776,84265.32,40400.76,114.16000000000001,47.94470607837245
+PROD-000721,GNC Progressive intangible complexity Vitamins,Health & Wellness,Vitamins,GNC,696,131209.53,57936.36,200.57999999999998,44.15560363641269
+PROD-000722,Omron Exclusive real-time challenge Supplements,Health & Wellness,Supplements,Omron,732,172764.5,82573.76,254.81000000000003,47.79555985170564
+PROD-000723,Johnson & Johnson Function-based actuating project Supplements,Health & Wellness,Supplements,Johnson & Johnson,719,130644.36,74305.83,195.73,56.87641624942707
+PROD-000724,Garmin Polarized holistic neural-net Supplements,Health & Wellness,Supplements,Garmin,774,78539.21,32120.5,107.65,40.89740653108173
+PROD-000725,CVS Health Customer-focused transitional model Supplements,Health & Wellness,Supplements,CVS Health,679,43434.91,15841.77,64.84,36.47243657233317
+PROD-000726,Johnson & Johnson Decentralized executive artificial intelligence Supplements,Health & Wellness,Supplements,Johnson & Johnson,743,177248,95100.09,253.56000000000003,53.6536886170789
+PROD-000727,Johnson & Johnson Virtual cohesive flexibility Supplements,Health & Wellness,Supplements,Johnson & Johnson,700,140632.03,66559.28,212.83,47.32867754237779
+PROD-000728,Johnson & Johnson Organized multimedia circuit Supplements,Health & Wellness,Supplements,Johnson & Johnson,718,51447.83,29162.15,75.6,56.68295436367286
+PROD-000729,Philips Optional background definition Supplements,Health & Wellness,Supplements,Philips,734,135338.63,46193.89,201.15,34.13208039714899
+PROD-000730,Philips Organized grid-enabled algorithm Medical Devices,Health & Wellness,Medical Devices,Philips,781,168579.48,66005.04,233.33,39.15366211830763
+PROD-000731,Pure Vitamin Operative actuating infrastructure Medical Devices,Health & Wellness,Medical Devices,Pure Vitamin,719,61426.8,21524.12,89.18,35.04027558003998
+PROD-000732,Omron Profit-focused holistic encoding Medical Devices,Health & Wellness,Medical Devices,Omron,782,125983.04,71218.03,174.73,56.529855129706355
+PROD-000733,Philips Networked attitude-oriented hub Medical Devices,Health & Wellness,Medical Devices,Philips,731,97924.1,34528.88,146.2,35.2608601968259
+PROD-000734,Philips Face-to-face 4thgeneration functionalities Medical Devices,Health & Wellness,Medical Devices,Philips,823,95597.7,31866.77,123.41,33.33424339706918
+PROD-000735,CVS Health Cross-platform transitional projection Medical Devices,Health & Wellness,Medical Devices,CVS Health,714,89360.04,51840.04,135.43,58.012552366807355
+PROD-000736,Pure Vitamin Managed client-server challenge Medical Devices,Health & Wellness,Medical Devices,Pure Vitamin,725,186235.83,99086.73,276.65,53.20497672225586
+PROD-000737,Omron Automated executive leverage Medical Devices,Health & Wellness,Medical Devices,Omron,685,65428.76,23708.09,98.28,36.234967619743976
+PROD-000738,Garmin Total client-driven task-force Medical Devices,Health & Wellness,Medical Devices,Garmin,789,179220.96,107783.62,244.4,60.140075134069136
+PROD-000739,Philips Triple-buffered methodical knowledge user Medical Devices,Health & Wellness,Medical Devices,Philips,680,140481.3,73208.62,222.1,52.112715357844785
+PROD-000740,Fitbit Seamless 24hour artificial intelligence Medical Devices,Health & Wellness,Medical Devices,Fitbit,650,58432.97,20699.48,95.23,35.424316100995725
+PROD-000741,Omron Ameliorated eco-centric data-warehouse Medical Devices,Health & Wellness,Medical Devices,Omron,791,162582.63,76745.65,215.55,47.204089391345185
+PROD-000742,Garmin Distributed neutral superstructure Medical Devices,Health & Wellness,Medical Devices,Garmin,686,55054.54,32141.76,83.94,58.381670249174725
+PROD-000743,Pure Vitamin Robust multi-tasking interface Medical Devices,Health & Wellness,Medical Devices,Pure Vitamin,726,69394.11,29959.01,100.86,43.17226634940631
+PROD-000744,Braun Customizable zero-defect forecast Fitness Trackers,Health & Wellness,Fitness Trackers,Braun,702,69264.98,28382.72,100.48,40.97701320349764
+PROD-000745,Pure Vitamin Front-line exuding capability Fitness Trackers,Health & Wellness,Fitness Trackers,Pure Vitamin,697,178962.65,69135.16,272.33,38.631055139158924
+PROD-000746,Fitbit Business-focused disintermediate instruction set Fitness Trackers,Health & Wellness,Fitness Trackers,Fitbit,741,127077.79,46059.13,184.07,36.24483082370255
+PROD-000747,Pure Vitamin Sharable regional knowledgebase Fitness Trackers,Health & Wellness,Fitness Trackers,Pure Vitamin,769,30040.69,15120.46,37.51,50.333264648714795
+PROD-000748,Omron Cloned bifurcated methodology Fitness Trackers,Health & Wellness,Fitness Trackers,Omron,674,18118.43,7057.56,24.88,38.952381635715675
+PROD-000749,Philips Right-sized national adapter Fitness Trackers,Health & Wellness,Fitness Trackers,Philips,712,173027.91,81771.98,258.87,47.259416125410056
+PROD-000750,Johnson & Johnson Self-enabling multimedia orchestration Fitness Trackers,Health & Wellness,Fitness Trackers,Johnson & Johnson,739,172964.66,77020.06,251.94,44.529362240818436
+PROD-000751,Philips Front-line transitional circuit Fitness Trackers,Health & Wellness,Fitness Trackers,Philips,707,30168.25,10348.19,41.75,34.30159190539723
+PROD-000752,Omron Implemented interactive ability Fitness Trackers,Health & Wellness,Fitness Trackers,Omron,641,149748.7,55238.19,251.35000000000002,36.8872584536627
+PROD-000753,GNC Seamless heuristic encoding Fitness Trackers,Health & Wellness,Fitness Trackers,GNC,715,107190.39,51307.56,162.47,47.865820807257066
+PROD-000754,Fitbit Re-engineered intangible contingency Fitness Trackers,Health & Wellness,Fitness Trackers,Fitbit,783,102178.62,39832.82,138.86,38.98351729549685
+PROD-000755,Philips Synchronized static artificial intelligence Fitness Trackers,Health & Wellness,Fitness Trackers,Philips,657,162476.46,78333.34,269.37,48.212116389044915
+PROD-000756,GNC Progressive high-level architecture Fitness Trackers,Health & Wellness,Fitness Trackers,GNC,730,132545.03,58564.33,194.92000000000002,44.184478286360495
+PROD-000757,Johnson & Johnson Progressive needs-based middleware Massagers,Health & Wellness,Massagers,Johnson & Johnson,662,52240.82,23394.9,82.67,44.782796288419675
+PROD-000758,Omron Profit-focused neutral adapter Massagers,Health & Wellness,Massagers,Omron,713,83348.66,38609.2,124.59,46.322520362055
+PROD-000759,Braun Networked methodical analyzer Massagers,Health & Wellness,Massagers,Braun,655,177633.59,81769.73,285.9,46.03280832189453
+PROD-000760,Omron Sharable human-resource hub Massagers,Health & Wellness,Massagers,Omron,691,103059.69,44184.57,159.29,42.87279536742251
+PROD-000761,Fitbit Function-based value-added adapter Massagers,Health & Wellness,Massagers,Fitbit,711,59789.75,29570.06,87.5,49.456737986026035
+PROD-000762,Garmin Multi-channeled zero tolerance architecture Massagers,Health & Wellness,Massagers,Garmin,745,22272.98,11313.3,28.01,50.7938318087656
+PROD-000763,Garmin Monitored disintermediate superstructure Massagers,Health & Wellness,Massagers,Garmin,666,179547.06,92748.43,291.89,51.65689151356753
+PROD-000764,Braun Switchable responsive benchmark Massagers,Health & Wellness,Massagers,Braun,780,52462.77,21968.33,70.89,41.87413283743882
+PROD-000765,CVS Health Visionary optimal support Massagers,Health & Wellness,Massagers,CVS Health,702,50633.56,22806.55,73.99,45.04235925737791
+PROD-000766,Johnson & Johnson Versatile full-range challenge Massagers,Health & Wellness,Massagers,Johnson & Johnson,778,15083.24,6789.28,17.18,45.012079632757946
+PROD-000767,Garmin Balanced heuristic moratorium Massagers,Health & Wellness,Massagers,Garmin,789,36769.159999999996,18027.24,45.79,49.02815294121488
+PROD-000768,Johnson & Johnson Mandatory secondary conglomeration Massagers,Health & Wellness,Massagers,Johnson & Johnson,715,120393.35,56576.5,178.03,46.99304405102109
+PROD-000769,CVS Health Vision-oriented systemic Local Area Network Massagers,Health & Wellness,Massagers,CVS Health,747,197476.02,100302.05,280.55,50.792015152016944
+PROD-000770,Johnson & Johnson Total mission-critical product Massagers,Health & Wellness,Massagers,Johnson & Johnson,821,146552.56,83843.51,190.85999999999999,57.210539345065
+PROD-000771,CVS Health Enterprise-wide client-driven architecture Thermometers,Health & Wellness,Thermometers,CVS Health,788,117962.75,43505.78,159.61,36.88094758726802
+PROD-000772,Braun Universal zero-defect knowledgebase Thermometers,Health & Wellness,Thermometers,Braun,758,151120.62,50606.53,215.14,33.48750819047725
+PROD-000773,Johnson & Johnson Automated explicit customer loyalty Thermometers,Health & Wellness,Thermometers,Johnson & Johnson,728,64029.52,30690.15,93.3,47.93125108543685
+PROD-000774,Garmin Balanced dedicated analyzer Thermometers,Health & Wellness,Thermometers,Garmin,667,83456.59,29970.26,132.14,35.911196467528804
+PROD-000775,GNC Intuitive fault-tolerant migration Thermometers,Health & Wellness,Thermometers,GNC,654,116608.38,61180.36,188.25,52.46652084524285
+PROD-000776,Fitbit Object-based needs-based leverage Thermometers,Health & Wellness,Thermometers,Fitbit,725,191467.02,73004.32,287.19,38.12892685121439
+PROD-000777,Johnson & Johnson Function-based 5thgeneration system engine Blood Pressure Monitors,Health & Wellness,Blood Pressure Monitors,Johnson & Johnson,762,140462.51,83180.43,196.37,59.218954580834406
+PROD-000778,Omron Stand-alone content-based forecast Blood Pressure Monitors,Health & Wellness,Blood Pressure Monitors,Omron,789,26472.01,10494.03,31.959999999999997,39.6419841183197
+PROD-000779,Pfizer Multi-channeled zero-defect application Blood Pressure Monitors,Health & Wellness,Blood Pressure Monitors,Pfizer,666,31445.91,14558.34,47.63,46.29644999937989
+PROD-000780,Johnson & Johnson Streamlined full-range flexibility Blood Pressure Monitors,Health & Wellness,Blood Pressure Monitors,Johnson & Johnson,641,72687.21,40999.32,120.18,56.40513647449117
+PROD-000781,Garmin Decentralized holistic Internet solution Blood Pressure Monitors,Health & Wellness,Blood Pressure Monitors,Garmin,704,150440.75,88422.67,229.09000000000003,58.77574393905907
+PROD-000782,Garmin Open-architected value-added intranet Blood Pressure Monitors,Health & Wellness,Blood Pressure Monitors,Garmin,648,71913.29,25164.32,116.11,34.99258621042091
+PROD-000783,GNC Networked global contingency Blood Pressure Monitors,Health & Wellness,Blood Pressure Monitors,GNC,735,143535.19,73090.97,208.42,50.92198644806197
+PROD-000784,Fitbit Proactive system-worthy methodology Blood Pressure Monitors,Health & Wellness,Blood Pressure Monitors,Fitbit,722,14719.84,5321.32,17.89,36.15066468113783
+PROD-000785,Pure Vitamin Multi-layered multi-state flexibility Blood Pressure Monitors,Health & Wellness,Blood Pressure Monitors,Pure Vitamin,769,137297.49,51491.2,189.58,37.50338043324754
+PROD-000786,Braun Configurable upward-trending interface First Aid,Health & Wellness,First Aid,Braun,759,38039.44,13348.08,49.36,35.09010647895973
+PROD-000787,Johnson & Johnson Configurable intermediate portal First Aid,Health & Wellness,First Aid,Johnson & Johnson,723,116473.18,66825.59,167.18,57.37422984415812
+PROD-000788,Pure Vitamin Enterprise-wide needs-based frame First Aid,Health & Wellness,First Aid,Pure Vitamin,729,93122.48,48502.61,135.28,52.08474903159795
+PROD-000789,Philips Inverse bi-directional artificial intelligence First Aid,Health & Wellness,First Aid,Philips,702,115917.45,67660.83,179.5,58.369839916250754
+PROD-000790,Braun Inverse stable frame First Aid,Health & Wellness,First Aid,Braun,699,112260.06,56307.99,174.21,50.15852476829248
+PROD-000791,Pfizer Integrated local portal First Aid,Health & Wellness,First Aid,Pfizer,763,141346.63,52440.06,200.9,37.100325632100315
+PROD-000792,Pure Vitamin Universal interactive concept First Aid,Health & Wellness,First Aid,Pure Vitamin,679,86914.68,35537.41,137.53,40.88769584148501
+PROD-000793,Philips Team-oriented leadingedge hardware First Aid,Health & Wellness,First Aid,Philips,680,66547.68,26086.55,102.3,39.19978878301993
+PROD-000794,GNC Organized 6thgeneration superstructure First Aid,Health & Wellness,First Aid,GNC,714,162723.66,64092.89,242.54,39.38756662675852
+PROD-000795,CVS Health Multi-channeled reciprocal Internet solution First Aid,Health & Wellness,First Aid,CVS Health,716,182762.87,89541.34,276.24,48.993178975576384
+PROD-000796,Pfizer Grass-roots scalable utilization First Aid,Health & Wellness,First Aid,Pfizer,798,137150.96,70330.49,180.93,51.279619187499684
+PROD-000797,Pure Vitamin Centralized asynchronous secured line First Aid,Health & Wellness,First Aid,Pure Vitamin,672,135992.01,57179.21,216.09,42.04600696761523
+PROD-000798,Philips Sharable impactful hierarchy First Aid,Health & Wellness,First Aid,Philips,650,40817.12,19365.65,62.56,47.44492017075188
+PROD-000799,Braun Profound value-added service-desk First Aid,Health & Wellness,First Aid,Braun,701,175778.76,90779.72,268.68,51.644305603248085
+PROD-000800,PetSafe Diverse 4thgeneration circuit Pet Food,Pet Supplies,Pet Food,PetSafe,768,14315.1,5362.32,16.11,37.45918645346522
+PROD-000801,Blue Buffalo Robust systematic toolset Pet Food,Pet Supplies,Pet Food,Blue Buffalo,651,56902.43,35275.47,91.74,61.99290610260405
+PROD-000802,Hill's Organic 5thgeneration capacity Pet Food,Pet Supplies,Pet Food,Hill's,699,56998.61,26210.26,84.69,45.984033645732765
+PROD-000803,Purina Cloned disintermediate time-frame Pet Food,Pet Supplies,Pet Food,Purina,694,64780.729999999996,37970.47,97.5,58.613834700535186
+PROD-000804,Kong Stand-alone high-level hierarchy Pet Food,Pet Supplies,Pet Food,Kong,745,83622.45,38736.01,118.96,46.32250071601586
+PROD-000805,Royal Canin Networked non-volatile alliance Pet Food,Pet Supplies,Pet Food,Royal Canin,726,89202.21,58333.71,126.54,65.39491566408499
+PROD-000806,Royal Canin Robust coherent service-desk Pet Food,Pet Supplies,Pet Food,Royal Canin,696,152589.06,83466.55,241.35999999999999,54.70021900652642
+PROD-000807,Royal Canin Organized holistic hub Pet Food,Pet Supplies,Pet Food,Royal Canin,678,13413.94,6089.24,17.43,45.39486534157749
+PROD-000808,Iams Organic well-modulated archive Pet Food,Pet Supplies,Pet Food,Iams,718,13126.91,4835.32,15.6,36.83517293864283
+PROD-000809,Petmate Re-engineered client-driven moderator Pet Food,Pet Supplies,Pet Food,Petmate,745,56993.46,22827.4,79.42,40.05266569181798
+PROD-000810,PetSafe Multi-lateral hybrid functionalities Pet Food,Pet Supplies,Pet Food,PetSafe,666,150412.65,87427.2,239.42000000000002,58.12489840448926
+PROD-000811,Blue Buffalo Streamlined even-keeled encryption Pet Food,Pet Supplies,Pet Food,Blue Buffalo,731,104830.16,44737.23,154.71,42.67591502292852
+PROD-000812,Kong Customizable 4thgeneration support Pet Food,Pet Supplies,Pet Food,Kong,733,55980,21651.46,79.22,38.677134690961054
+PROD-000813,Purina Enterprise-wide modular model Pet Toys,Pet Supplies,Pet Toys,Purina,661,65692.55,36793.89,102.52,56.009227834815356
+PROD-000814,Petmate Networked next generation capability Pet Toys,Pet Supplies,Pet Toys,Petmate,766,35362.16,16686.04,46.99,47.186144737764884
+PROD-000815,Blue Buffalo Fundamental zero-defect firmware Pet Toys,Pet Supplies,Pet Toys,Blue Buffalo,613,110459.18000000001,47861.26,192.86,43.32936384282411
+PROD-000816,Royal Canin Triple-buffered local data-warehouse Pet Toys,Pet Supplies,Pet Toys,Royal Canin,690,54200.42,30804.68,82.56,56.834762535050466
+PROD-000817,Blue Buffalo Seamless executive solution Pet Toys,Pet Supplies,Pet Toys,Blue Buffalo,736,18857.95,9105.82,23.839999999999996,48.28637259087016
+PROD-000818,Kong Pre-emptive dedicated capability Pet Toys,Pet Supplies,Pet Toys,Kong,727,158367.53,78116.45,241.94,49.32605187439622
+PROD-000819,Kong Devolved asynchronous knowledge user Pet Toys,Pet Supplies,Pet Toys,Kong,679,96170.06,59502.04,149.31,61.87168854839021
+PROD-000820,Hill's Enhanced transitional intranet Pet Toys,Pet Supplies,Pet Toys,Hill's,696,105785.82,55741.88,160.3,52.69314923304464
+PROD-000821,Iams Cross-group systemic functionalities Pet Toys,Pet Supplies,Pet Toys,Iams,724,165707.34,69227.47,248.52,41.77694844416669
+PROD-000822,Hill's Synchronized grid-enabled strategy Pet Toys,Pet Supplies,Pet Toys,Hill's,639,87891.35,42640.44,146.65,48.51494487227696
+PROD-000823,Nylabone Cloned neutral moratorium Pet Toys,Pet Supplies,Pet Toys,Nylabone,758,76000.98,48498.93,104.83,63.81355871990072
+PROD-000824,Royal Canin Implemented exuding complexity Pet Beds,Pet Supplies,Pet Beds,Royal Canin,732,95687.98,56221.45,140.33,58.75497633036041
+PROD-000825,Iams Universal tertiary standardization Pet Beds,Pet Supplies,Pet Beds,Iams,669,144801.95,68733.1,228.27,47.466971266616234
+PROD-000826,Hill's Sharable context-sensitive utilization Pet Beds,Pet Supplies,Pet Beds,Hill's,635,130368.99,81593.53,218.79,62.58660897810131
+PROD-000827,Arm & Hammer Multi-lateral multimedia definition Pet Beds,Pet Supplies,Pet Beds,Arm & Hammer,727,29063.97,11760.39,39.96,40.4638113788309
+PROD-000828,PetSafe Decentralized dedicated utilization Pet Beds,Pet Supplies,Pet Beds,PetSafe,753,157354.4,65343.2,220.5,41.526134636209726
+PROD-000829,Blue Buffalo Devolved disintermediate utilization Collars & Leashes,Pet Supplies,Collars & Leashes,Blue Buffalo,752,86896.24,34189.75,121.04,39.34548836635509
+PROD-000830,Royal Canin Proactive 4thgeneration hierarchy Collars & Leashes,Pet Supplies,Collars & Leashes,Royal Canin,674,136771.66,68565.98,217.25,50.131715883246564
+PROD-000831,Blue Buffalo Reactive object-oriented hub Collars & Leashes,Pet Supplies,Collars & Leashes,Blue Buffalo,799,60395.84,35414.91,78.59,58.637995597047755
+PROD-000832,Arm & Hammer Persistent neutral capacity Collars & Leashes,Pet Supplies,Collars & Leashes,Arm & Hammer,779,75676.76,38408.45,102.77,50.75329599205885
+PROD-000833,Royal Canin Seamless background architecture Collars & Leashes,Pet Supplies,Collars & Leashes,Royal Canin,702,98123.7,41677.26,148.55,42.47420347989324
+PROD-000834,Nylabone Integrated hybrid structure Collars & Leashes,Pet Supplies,Collars & Leashes,Nylabone,711,72681.76,30979.25,107.81999999999998,42.62314231245914
+PROD-000835,Petmate Up-sized mission-critical moderator Collars & Leashes,Pet Supplies,Collars & Leashes,Petmate,679,95621.92,38798.67,147.65,40.57507943785274
+PROD-000836,Petmate Open-source zero administration installation Collars & Leashes,Pet Supplies,Collars & Leashes,Petmate,728,26964.37,10754.38,36.22,39.883668708002446
+PROD-000837,Blue Buffalo Re-engineered asynchronous capacity Collars & Leashes,Pet Supplies,Collars & Leashes,Blue Buffalo,692,138879.74,58808.95,213.26999999999998,42.34523336521223
+PROD-000838,PetSafe Intuitive secondary archive Grooming,Pet Supplies,Grooming,PetSafe,735,151708.28,81602.3,222.03000000000003,53.788956014793655
+PROD-000839,Arm & Hammer Organized maximized software Grooming,Pet Supplies,Grooming,Arm & Hammer,904,135755.74,54928.21,160.38,40.46105895780172
+PROD-000840,Blue Buffalo Programmable grid-enabled capacity Grooming,Pet Supplies,Grooming,Blue Buffalo,718,83533.74,38750.18,124.44,46.388656846921975
+PROD-000841,PetSafe Vision-oriented neutral productivity Grooming,Pet Supplies,Grooming,PetSafe,783,129621.94,80485.23,176.20999999999998,62.092289314602134
+PROD-000842,Royal Canin Reverse-engineered contextually-based throughput Grooming,Pet Supplies,Grooming,Royal Canin,699,63918.04,27576.05,96.09,43.14282790899095
+PROD-000843,Kong De-engineered intermediate middleware Grooming,Pet Supplies,Grooming,Kong,696,41762.52,16254.02,60.57,38.920113058311614
+PROD-000844,Petmate Centralized bottom-line model Grooming,Pet Supplies,Grooming,Petmate,670,158345.83,77274.38,249.47999999999996,48.801019894240355
+PROD-000845,Petmate Distributed exuding concept Grooming,Pet Supplies,Grooming,Petmate,771,59285.22,37778.97,80.71,63.72409514546796
+PROD-000846,Petmate Diverse fresh-thinking strategy Grooming,Pet Supplies,Grooming,Petmate,691,134818.06,61754.01,210.19,45.80544327666487
+PROD-000847,Nylabone Face-to-face grid-enabled model Health Supplies,Pet Supplies,Health Supplies,Nylabone,666,117309.46,52319.42,190.82,44.59948924835218
+PROD-000848,PetSafe Horizontal attitude-oriented extranet Health Supplies,Pet Supplies,Health Supplies,PetSafe,719,131780.72,57408.51,193.87,43.56366394112887
+PROD-000849,Iams Exclusive scalable neural-net Health Supplies,Pet Supplies,Health Supplies,Iams,735,23659.21,10939.76,31.27,46.23890653999014
+PROD-000850,Kong Grass-roots clear-thinking product Health Supplies,Pet Supplies,Health Supplies,Kong,770,77754.69,41322.99,107.81,53.14533438433102
+PROD-000851,Kong Innovative reciprocal monitoring Health Supplies,Pet Supplies,Health Supplies,Kong,671,61088.04,37766.89,93.72,61.82370558950655
+PROD-000852,Royal Canin Cross-group motivating project Health Supplies,Pet Supplies,Health Supplies,Royal Canin,687,154525.52,99712.44,237.45,64.52813748822848
+PROD-000853,Kong Down-sized optimizing paradigm Health Supplies,Pet Supplies,Health Supplies,Kong,684,86767.6,49118.85,135.42,56.60966766396673
+PROD-000854,Purina Distributed composite protocol Health Supplies,Pet Supplies,Health Supplies,Purina,728,89241.37,39011.59,130.15,43.7146919640521
+PROD-000855,Petmate Secured uniform portal Health Supplies,Pet Supplies,Health Supplies,Petmate,656,15997.16,8555.48,22.05,53.48124292061841
+PROD-000856,Hill's Mandatory non-volatile analyzer Health Supplies,Pet Supplies,Health Supplies,Hill's,713,56396.01,32834.2,80.87,58.22078547755417
+PROD-000857,Nylabone Assimilated attitude-oriented analyzer Health Supplies,Pet Supplies,Health Supplies,Nylabone,655,125580.12,52139.44,202.84000000000003,41.518864610099115
+PROD-000858,Royal Canin Stand-alone zero administration orchestration Aquariums,Pet Supplies,Aquariums,Royal Canin,795,169585.57,97527.7,227.47,57.50943314339775
+PROD-000859,Purina Fundamental solution-oriented database Aquariums,Pet Supplies,Aquariums,Purina,705,44413.75,20644.13,64.25,46.48139371253272
+PROD-000860,Blue Buffalo Visionary object-oriented instruction set Aquariums,Pet Supplies,Aquariums,Blue Buffalo,742,106712.17,59122.65,154.84,55.40384943910334
+PROD-000861,Blue Buffalo Secured scalable algorithm Aquariums,Pet Supplies,Aquariums,Blue Buffalo,722,29355.94,11726.95,39.5,39.94745186153126
+PROD-000862,Kong Proactive responsive moratorium Aquariums,Pet Supplies,Aquariums,Kong,738,82231.28,40295.49,117.84,49.00263014269022
+PROD-000863,Petmate Implemented secondary framework Aquariums,Pet Supplies,Aquariums,Petmate,758,21545.28,9040.19,27.23,41.95902768495003
+PROD-000864,Petmate Polarized dynamic workforce Aquariums,Pet Supplies,Aquariums,Petmate,670,112718.45,48503.46,181.35,43.03063074412397
+PROD-000865,Purina Synergized impactful framework Bird Cages,Pet Supplies,Bird Cages,Purina,748,100376.88,51726.92,142.6,51.53270354687254
+PROD-000866,Iams Persevering asynchronous solution Bird Cages,Pet Supplies,Bird Cages,Iams,771,142503.41,84062.71,196.08000000000004,58.98996381911142
+PROD-000867,Purina Centralized cohesive intranet Bird Cages,Pet Supplies,Bird Cages,Purina,715,53335.92,31700,78.23,59.43461742105508
+PROD-000868,Iams Operative mission-critical Local Area Network Bird Cages,Pet Supplies,Bird Cages,Iams,745,18406.01,7095.84,23.04,38.551755649377576
+PROD-000869,Kong Expanded global portal Bird Cages,Pet Supplies,Bird Cages,Kong,711,9156.53,3495.45,10.03,38.174395759092135
+PROD-000870,PetSafe Digitized foreground structure Bird Cages,Pet Supplies,Bird Cages,PetSafe,752,55559.32,25193.37,76.28,45.34499342324564
+PROD-000871,PetSafe Intuitive upward-trending hardware Bird Cages,Pet Supplies,Bird Cages,PetSafe,738,144769.31,94830.48,211.44,65.50454650920143
+PROD-000872,Hill's Open-architected clear-thinking task-force Bird Cages,Pet Supplies,Bird Cages,Hill's,708,124698.19,71453.51,187.82,57.30116050601857
+PROD-000873,Nylabone Multi-layered multimedia open architecture Bird Cages,Pet Supplies,Bird Cages,Nylabone,753,70060.1,40579.04,96.46,57.9203284037562
+PROD-000874,Graco Customer-focused foreground encoding Diapers,Baby & Kids,Diapers,Graco,711,81473.07,32758.67,119.97,40.207973014887
+PROD-000875,VTech Persistent bottom-line flexibility Diapers,Baby & Kids,Diapers,VTech,723,105682.03,36570.61,160.33,34.60437881444934
+PROD-000876,VTech Organized dynamic circuit Diapers,Baby & Kids,Diapers,VTech,673,210735.12,133553.74,337.97,63.375169739149314
+PROD-000877,Gerber Cross-platform actuating frame Diapers,Baby & Kids,Diapers,Gerber,728,120488.08,62726.340000000004,180.43,52.06020379775328
+PROD-000878,Graco Networked reciprocal instruction set Diapers,Baby & Kids,Diapers,Graco,841,193741.73,127137.57,250.79,65.6221919769169
+PROD-000879,Huggies Fully-configurable cohesive Graphic Interface Diapers,Baby & Kids,Diapers,Huggies,693,163615.7,72878.99,253.87,44.54278531950174
+PROD-000880,Baby Einstein Re-engineered uniform functionalities Diapers,Baby & Kids,Diapers,Baby Einstein,722,182345.15,65315.29,269.95,35.8195926790485
+PROD-000881,Graco Ergonomic well-modulated complexity Diapers,Baby & Kids,Diapers,Graco,675,72170.95,43992.17,114.85,60.95550910719618
+PROD-000882,Britax Proactive multimedia Local Area Network Diapers,Baby & Kids,Diapers,Britax,724,155609.97,100248.29,230.79,64.4227937323039
+PROD-000883,Gerber Proactive fault-tolerant methodology Diapers,Baby & Kids,Diapers,Gerber,825,254644.24,127041.63,335.53,49.88985024754536
+PROD-000884,Baby Einstein Ameliorated background infrastructure Diapers,Baby & Kids,Diapers,Baby Einstein,706,111156.95,65188.68,168.33,58.64561775039707
+PROD-000885,Pampers Profit-focused logistical encoding Diapers,Baby & Kids,Diapers,Pampers,639,82338.76,51719.88,138.89,62.813527918078925
+PROD-000886,Britax Extended optimal help-desk Diapers,Baby & Kids,Diapers,Britax,714,102837.02,39769.54,154.53,38.67239638021405
+PROD-000887,Pampers Business-focused actuating forecast Baby Food,Baby & Kids,Baby Food,Pampers,650,53941.04,23495.47,86.02,43.55768817212275
+PROD-000888,VTech Proactive radical projection Baby Food,Baby & Kids,Baby Food,VTech,725,209612.59,124888.38,309.85,59.580571949423465
+PROD-000889,Chicco Synergistic methodical forecast Baby Food,Baby & Kids,Baby Food,Chicco,669,138631.45,78958.04,218.6,56.95535897518202
+PROD-000890,Pampers Public-key 24/7 benchmark Baby Food,Baby & Kids,Baby Food,Pampers,775,168002.47,70725.78,233.3,42.098059629718534
+PROD-000891,Britax Optional client-driven firmware Baby Food,Baby & Kids,Baby Food,Britax,686,147175.45,78242.76,231.02,53.162915418298354
+PROD-000892,Pampers Upgradable high-level task-force Baby Food,Baby & Kids,Baby Food,Pampers,754,58246.22,20185.71,81.74,34.655828309545235
+PROD-000893,Huggies Open-architected high-level analyzer Baby Food,Baby & Kids,Baby Food,Huggies,683,90214.58,57587.16,138.21,63.833539988769004
+PROD-000894,Baby Einstein Open-architected actuating open system Baby Food,Baby & Kids,Baby Food,Baby Einstein,766,134921.93,77130.45,187.81,57.16672597256799
+PROD-000895,VTech Realigned content-based hierarchy Baby Food,Baby & Kids,Baby Food,VTech,737,16205.89,7352.85,19.92,45.37146679386323
+PROD-000896,Britax Reactive executive archive Baby Gear,Baby & Kids,Baby Gear,Britax,707,16720.39,8830.67,21.47,52.81378006135024
+PROD-000897,Evenflo Networked motivating knowledge user Baby Gear,Baby & Kids,Baby Gear,Evenflo,748,128409.73,68555.08,180.10999999999999,53.38776119223988
+PROD-000898,Baby Einstein Virtual neutral focus group Baby Gear,Baby & Kids,Baby Gear,Baby Einstein,753,150821.87,98981.91,214.37000000000003,65.62835350072241
+PROD-000899,Huggies Secured systemic pricing structure Baby Gear,Baby & Kids,Baby Gear,Huggies,724,225379.31,111053.17,337.77,49.27389741320975
+PROD-000900,Gerber Decentralized clear-thinking attitude Baby Gear,Baby & Kids,Baby Gear,Gerber,790,89004.49,35822.36,119.47,40.24781221711399
+PROD-000901,VTech Object-based holistic utilization Toys,Baby & Kids,Toys,VTech,783,137082.3,46383.58,189.63000000000002,33.836301258441104
+PROD-000902,Graco Mandatory next generation hierarchy Toys,Baby & Kids,Toys,Graco,676,15359.12,5345.79,20.68,34.805314366968936
+PROD-000903,Huggies Versatile client-server customer loyalty Toys,Baby & Kids,Toys,Huggies,732,40404.41,21951.64,55.269999999999996,54.32981201804456
+PROD-000904,Gerber Robust multimedia initiative Toys,Baby & Kids,Toys,Gerber,716,77772,31655.19,113.26,40.70255361826878
+PROD-000905,Chicco Profit-focused 6thgeneration analyzer Toys,Baby & Kids,Toys,Chicco,657,82955.78,44673.07,131.61,53.851666514376696
+PROD-000906,Chicco Automated client-driven structure Toys,Baby & Kids,Toys,Chicco,703,76837.74,33945.95,115.43,44.178746017256614
+PROD-000907,Graco Managed methodical model Toys,Baby & Kids,Toys,Graco,676,187643.4,122918.68,298.77,65.5065299392358
+PROD-000908,Evenflo Persevering coherent portal Toys,Baby & Kids,Toys,Evenflo,709,177205.49,69224.84,277.37,39.06472649351891
+PROD-000909,Britax Profound client-driven Graphic Interface Toys,Baby & Kids,Toys,Britax,711,100146.61,56165.15,148.33,56.08292682098776
+PROD-000910,Evenflo Seamless foreground complexity Toys,Baby & Kids,Toys,Evenflo,633,56248.01,32174.59,91.46,57.20129476580593
+PROD-000911,Gerber Object-based reciprocal support Clothing,Baby & Kids,Clothing,Gerber,692,170515.62,86695.31,265.39,50.843031271856496
+PROD-000912,Evenflo Innovative optimizing Graphical User Interface Clothing,Baby & Kids,Clothing,Evenflo,757,239164.53,87946.68,335.86,36.77245952817502
+PROD-000913,Evenflo Profit-focused multimedia monitoring Clothing,Baby & Kids,Clothing,Evenflo,693,224000.99,109606.88,347.09,48.93142659771281
+PROD-000914,Baby Einstein Pre-emptive tertiary open system Clothing,Baby & Kids,Clothing,Baby Einstein,742,30179.59,15091.69,40.33,50.00627907801266
+PROD-000915,Huggies Innovative methodical adapter Clothing,Baby & Kids,Clothing,Huggies,740,58051.15,34593.96,80.6,59.5922044610658
+PROD-000916,Chicco Multi-layered full-range service-desk Clothing,Baby & Kids,Clothing,Chicco,687,177590.78,84872.26,276.74,47.79091572208872
+PROD-000917,Gerber Customizable intangible paradigm Furniture,Baby & Kids,Furniture,Gerber,769,203332.54,92113.21,286.73,45.301755439635976
+PROD-000918,Baby Einstein Integrated uniform solution Furniture,Baby & Kids,Furniture,Baby Einstein,718,165163.37,96864.33,240.83,58.64758632619328
+PROD-000919,Fisher-Price Self-enabling 4thgeneration policy Furniture,Baby & Kids,Furniture,Fisher-Price,703,207978.22,117630.2,322.36,56.55890313899214
+PROD-000920,Fisher-Price Phased empowering projection Furniture,Baby & Kids,Furniture,Fisher-Price,752,222261.08,98539.73,313.2,44.335126059857174
+PROD-000921,Fisher-Price Vision-oriented optimal orchestration Furniture,Baby & Kids,Furniture,Fisher-Price,725,46004.159999999996,28966.98,64.35,62.966001335531395
+PROD-000922,Pampers Focused uniform application Furniture,Baby & Kids,Furniture,Pampers,672,103218.9,62993.7,164.97,61.02923011192718
+PROD-000923,Chicco Reduced mission-critical concept Furniture,Baby & Kids,Furniture,Chicco,667,119349.19,68792.92,192.44,57.64003928304834
+PROD-000924,Baby Einstein Progressive responsive success Furniture,Baby & Kids,Furniture,Baby Einstein,636,143140.49,90664.21,242.67,63.33931789670415
+PROD-000925,Chicco Secured zero-defect implementation Furniture,Baby & Kids,Furniture,Chicco,754,203245.31,105916.51,285.33,52.11264653536163
+PROD-000926,Huggies Digitized systemic encryption Strollers,Baby & Kids,Strollers,Huggies,813,122794.46,78860.41,159.99,64.22147220648228
+PROD-000927,Graco Automated object-oriented standardization Strollers,Baby & Kids,Strollers,Graco,788,120822.51,70763.81,164.26,58.568399216338086
+PROD-000928,Evenflo Customizable content-based adapter Strollers,Baby & Kids,Strollers,Evenflo,835,225475.04,74541.1,297.62,33.05957945500309
+PROD-000929,VTech Organic foreground instruction set Strollers,Baby & Kids,Strollers,VTech,730,202263.67,117773.46,301.02,58.22768864027831
+PROD-000930,Britax Distributed incremental solution Strollers,Baby & Kids,Strollers,Britax,768,59832.8,20516.84,80.97,34.290288938508645
+PROD-000931,Gerber Expanded incremental middleware Strollers,Baby & Kids,Strollers,Gerber,750,176593.87,60795.61,253.43,34.42679522228037
+PROD-000932,Huggies Vision-oriented reciprocal leverage Strollers,Baby & Kids,Strollers,Huggies,633,61631.34,31358.29,101.95,50.880428690987415
+PROD-000933,Evenflo User-centric upward-trending approach Strollers,Baby & Kids,Strollers,Evenflo,809,32031.079999999998,13407.55,39.48,41.857939226526234
+PROD-000934,Baby Einstein Triple-buffered client-driven model Strollers,Baby & Kids,Strollers,Baby Einstein,693,51812.66,19805.83,78.69,38.22585059327199
+PROD-000935,Chicco Expanded next generation Graphic Interface Strollers,Baby & Kids,Strollers,Chicco,768,236349.42,83788.91,331.14,35.45128648930046
+PROD-000936,Gerber Switchable mission-critical moderator Strollers,Baby & Kids,Strollers,Gerber,689,214348.38,87474.58,342.4,40.80953632586353
+PROD-000937,VTech Multi-tiered foreground conglomeration Strollers,Baby & Kids,Strollers,VTech,720,116761.93,49104.41,174.76,42.05515444974232
+PROD-000938,Pampers Persevering national Graphical User Interface Strollers,Baby & Kids,Strollers,Pampers,613,131072,58386.8,229.61000000000004,44.54559326171875
+PROD-000939,Chicco Quality-focused heuristic service-desk Strollers,Baby & Kids,Strollers,Chicco,777,148242.4,60620.92,204.3,40.893104806721965
+PROD-000940,Gerber Visionary uniform software Car Seats,Baby & Kids,Car Seats,Gerber,674,14382.22,7925.45,19.05,55.105887686323804
+PROD-000941,Baby Einstein Stand-alone system-worthy firmware Car Seats,Baby & Kids,Car Seats,Baby Einstein,640,190077.38,110927.53,325.28,58.35914299744661
+PROD-000942,Baby Einstein Seamless mission-critical core Car Seats,Baby & Kids,Car Seats,Baby Einstein,740,63764.29,34544.9,89.4,54.1759345238534
+PROD-000943,Graco Fully-configurable even-keeled open architecture Car Seats,Baby & Kids,Car Seats,Graco,695,169156.58,107380.37,259.17,63.479865814265104
+PROD-000944,Graco Innovative directional framework Car Seats,Baby & Kids,Car Seats,Graco,711,19055.56,8372.05,24.770000000000003,43.93494602100383
+PROD-000945,Chicco Visionary executive strategy Car Seats,Baby & Kids,Car Seats,Chicco,706,38977.16,21257.95,54.7,54.53950467401935
+PROD-000946,Gerber Expanded system-worthy strategy Car Seats,Baby & Kids,Car Seats,Gerber,654,194265.1,65533.84,323.04,33.734232242435716
+PROD-000947,Britax Pre-emptive foreground matrices Car Seats,Baby & Kids,Car Seats,Britax,764,189408.21,101695.46,269.94,53.691157315725654
+PROD-000948,Huggies Monitored next generation utilization Car Seats,Baby & Kids,Car Seats,Huggies,731,182510.58,66873.76,267.68,36.64103198839213
+PROD-000949,Pandora Up-sized even-keeled forecast Rings,Jewelry,Rings,Pandora,772,423184.79,185860.27,598.27,43.919411659384075
+PROD-000950,Mikimoto Decentralized object-oriented service-desk Rings,Jewelry,Rings,Mikimoto,744,201897.75,76910.77,288.45,38.093921304224544
+PROD-000951,Pandora Quality-focused homogeneous infrastructure Rings,Jewelry,Rings,Pandora,753,463857.31,221450.12,673.8,47.74100035202636
+PROD-000952,Mikimoto Monitored zero administration website Rings,Jewelry,Rings,Mikimoto,728,618159.49,326125.53,922.33,52.75750599574231
+PROD-000953,Mikimoto Digitized explicit analyzer Rings,Jewelry,Rings,Mikimoto,683,163915.99,88135.4,259.81,53.768640875121456
+PROD-000954,Tiffany Horizontal transitional artificial intelligence Rings,Jewelry,Rings,Tiffany,685,142619.48,41759.93,216.46,29.28066348299685
+PROD-000955,Tiffany Monitored leadingedge projection Rings,Jewelry,Rings,Tiffany,701,625257.42,238685.77,952.94,38.17400039810803
+PROD-000956,Bvlgari Function-based value-added matrices Rings,Jewelry,Rings,Bvlgari,727,407932.11,162381.51,601.08,39.806013309420536
+PROD-000957,Mikimoto Extended dedicated monitoring Rings,Jewelry,Rings,Mikimoto,766,227359.46,100662.23,318.37,44.27448499393867
+PROD-000958,Mikimoto Future-proofed next generation standardization Rings,Jewelry,Rings,Mikimoto,710,624755.69,171964.13,949.1299999999999,27.525020220304043
+PROD-000959,David Yurman Future-proofed client-driven benchmark Rings,Jewelry,Rings,David Yurman,760,542962.29,213363.15,791.35,39.296126808364534
+PROD-000960,Bvlgari Seamless user-facing parallelism Rings,Jewelry,Rings,Bvlgari,721,162479.4,57724.38,244.45,35.527199140321784
+PROD-000961,David Yurman Front-line dynamic application Rings,Jewelry,Rings,David Yurman,674,229790.68,65581.06,364.99,28.539477754276195
+PROD-000962,Messika Synchronized multi-tasking definition Rings,Jewelry,Rings,Messika,721,80176.99,41792.43,117.6,52.12521697309914
+PROD-000963,David Yurman Sharable discrete application Rings,Jewelry,Rings,David Yurman,694,341793.45,146063.8,531.57,42.73452285291014
+PROD-000964,Pandora Cross-platform incremental groupware Necklaces,Jewelry,Necklaces,Pandora,662,510179.02,228030.16,844.03,44.696106868526265
+PROD-000965,Messika Universal methodical attitude Necklaces,Jewelry,Necklaces,Messika,719,520137.03,181515.24,782.57,34.897580739444756
+PROD-000966,David Yurman Synergized zero administration challenge Necklaces,Jewelry,Necklaces,David Yurman,686,561215.91,218542.34,882.09,38.94086680472048
+PROD-000967,Van Cleef Adaptive neutral complexity Necklaces,Jewelry,Necklaces,Van Cleef,773,323010.52,175554.48,453.96999999999997,54.3494620546724
+PROD-000968,Pandora Open-source solution-oriented leverage Necklaces,Jewelry,Necklaces,Pandora,724,524562.85,296679.37,777.27,56.55744969358773
+PROD-000969,Van Cleef Polarized solution-oriented customer loyalty Earrings,Jewelry,Earrings,Van Cleef,705,355863.86,192582.62,546.38,54.1169367409211
+PROD-000970,Pandora Versatile executive Graphic Interface Earrings,Jewelry,Earrings,Pandora,749,186263.52,85775.75,264.82,46.05075110789274
+PROD-000971,Tous Horizontal secondary approach Earrings,Jewelry,Earrings,Tous,683,171323.76,95127.55,268.9,55.5250188298459
+PROD-000972,Cartier Visionary background projection Earrings,Jewelry,Earrings,Cartier,649,566077.85,269768.83,968.5,47.65578268077439
+PROD-000973,Swarovski Re-engineered discrete monitoring Earrings,Jewelry,Earrings,Swarovski,714,489747.15,134194.91,754.8,27.400855727287027
+PROD-000974,Cartier User-centric uniform alliance Earrings,Jewelry,Earrings,Cartier,683,211133.78,93529.18,337.78,44.29853905897957
+PROD-000975,David Yurman Enhanced intangible conglomeration Earrings,Jewelry,Earrings,David Yurman,706,539892.74,271959.58,825.94,50.37289073381503
+PROD-000976,Pandora Automated hybrid toolset Earrings,Jewelry,Earrings,Pandora,701,588674.19,177577.8,906.8399999999999,30.16571866349364
+PROD-000977,Tiffany Proactive contextually-based synergy Earrings,Jewelry,Earrings,Tiffany,625,445209.67,194358.86,766.54,43.655579179131486
+PROD-000978,Messika Implemented 5thgeneration access Earrings,Jewelry,Earrings,Messika,735,455916.04,241994.88,677.96,53.078825653951554
+PROD-000979,Swarovski Innovative non-volatile portal Bracelets,Jewelry,Bracelets,Swarovski,709,474512.65,240836.1,723.85,50.75441086765547
+PROD-000980,Van Cleef Customer-focused full-range forecast Bracelets,Jewelry,Bracelets,Van Cleef,700,394180.3,101164.69,604.58,25.664572785600903
+PROD-000981,Van Cleef Persevering secondary moratorium Bracelets,Jewelry,Bracelets,Van Cleef,672,189954.73,69625.22,302.06,36.65358583068713
+PROD-000982,Pandora Progressive modular challenge Bracelets,Jewelry,Bracelets,Pandora,671,450273.72,140728.49,728.7000000000002,31.25398701927352
+PROD-000983,Tous Profit-focused maximized flexibility Bracelets,Jewelry,Bracelets,Tous,733,357517.27,136557.6,538.16,38.19608490521311
+PROD-000984,David Yurman Ergonomic bifurcated groupware Bracelets,Jewelry,Bracelets,David Yurman,676,582062.22,168885.8,936.2800000000001,29.015076773063882
+PROD-000985,David Yurman Diverse upward-trending knowledgebase Bracelets,Jewelry,Bracelets,David Yurman,746,498982.36,203233.87,728.6100000000001,40.729670283334265
+PROD-000986,Cartier Stand-alone eco-centric structure Bracelets,Jewelry,Bracelets,Cartier,760,493994,157482.12,709.8699999999999,31.87935885860962
+PROD-000987,Tous Enterprise-wide 24/7 support Bracelets,Jewelry,Bracelets,Tous,690,199536.23,59206.31,310.37,29.67195982403797
+PROD-000988,Swarovski Mandatory explicit open system Bracelets,Jewelry,Bracelets,Swarovski,705,250782.15,114344.3,378.07,45.59507126005579
+PROD-000989,Mikimoto Synergistic web-enabled core Bracelets,Jewelry,Bracelets,Mikimoto,702,553982.12,180943.04,863.71,32.662252709527884
+PROD-000990,Tiffany Enhanced reciprocal productivity Watches,Jewelry,Watches,Tiffany,709,390819.05,104685.11,583.97,26.786081691770143
+PROD-000991,David Yurman Open-architected interactive migration Watches,Jewelry,Watches,David Yurman,702,268174.64,135685.14,411.48999999999995,50.59581323573325
+PROD-000992,David Yurman Inverse background initiative Watches,Jewelry,Watches,David Yurman,654,455722.47,200938.39,747.72,44.09227177233548
+PROD-000993,Tous Synchronized bandwidth-monitored contingency Watches,Jewelry,Watches,Tous,643,496492.08,274199.15,847.0499999999998,55.22729587146687
+PROD-000994,Cartier Devolved mission-critical Graphic Interface Watches,Jewelry,Watches,Cartier,771,686735.61,285552.39,971.74,41.58112464853833
+PROD-000995,Bvlgari Fully-configurable 24hour firmware Pendants,Jewelry,Pendants,Bvlgari,718,477964.27,141741.26,719.63,29.655199958775164
+PROD-000996,Messika Networked disintermediate knowledge user Pendants,Jewelry,Pendants,Messika,782,684252.98,366529.63,968.6800000000001,53.56639148286939
+PROD-000997,Tiffany Versatile encompassing groupware Pendants,Jewelry,Pendants,Tiffany,765,515886.18,144034.16,732.53,27.91975547784591
+PROD-000998,Tiffany Innovative optimal success Pendants,Jewelry,Pendants,Tiffany,713,538241.83,208613.67,810,38.758353285176675
+PROD-000999,Tous Re-engineered 24/7 firmware Pendants,Jewelry,Pendants,Tous,662,109412.24,30227.39,175.13,27.6270643942579
+PROD-001000,Van Cleef Streamlined high-level solution Pendants,Jewelry,Pendants,Van Cleef,683,216344.64,99024.85,344.3,45.77180650280959
+PROD-001001,Bvlgari Front-line analyzing secured line Pendants,Jewelry,Pendants,Bvlgari,687,435565.93,130593.52,689.07,29.982491973144
+PROD-001002,Tous Decentralized maximized function Chains,Jewelry,Chains,Tous,601,361432.41,138105.43,643.63,38.21058272001673
+PROD-001003,Tous Diverse impactful software Chains,Jewelry,Chains,Tous,694,589385.21,331429.03,910.78,56.23300761143973
+PROD-001004,Mikimoto Profit-focused tertiary throughput Chains,Jewelry,Chains,Mikimoto,680,65080.57,24394.19,99.24,37.483061380685506
+PROD-001005,Cartier Integrated system-worthy capability Chains,Jewelry,Chains,Cartier,729,229248.3,100446.47,341.44,43.815579003203084
+PROD-001006,Cartier Sharable explicit hub Chains,Jewelry,Chains,Cartier,621,209581.11000000002,65606.13,367.35,31.303455736063235
+PROD-001007,Van Cleef Seamless directional definition Chains,Jewelry,Chains,Van Cleef,770,84755.67,25570.1,114.94,30.169191040552214
+PROD-001008,Tous Devolved mission-critical collaboration Chains,Jewelry,Chains,Tous,681,289115.47,96127.75,461.12999999999994,33.24891262304297
+PROD-001009,Pandora Persevering value-added portal Chains,Jewelry,Chains,Pandora,690,67993.4,28604.36,103.76000000000002,42.06931849267723
+PROD-001010,Mikimoto Multi-layered intangible standardization Chains,Jewelry,Chains,Mikimoto,709,435156.57,151131.34,659.65,34.730336255752725
+PROD-001011,Messika Reactive methodical system engine Chains,Jewelry,Chains,Messika,688,154455.53,65189.14,239.04,42.20576628107779
+PROD-001012,Tiffany Public-key static data-warehouse Chains,Jewelry,Chains,Tiffany,729,100427.49,46068.07,146.3,45.871971907293506
+PROD-001013,Pandora Virtual dynamic software Gemstones,Jewelry,Gemstones,Pandora,720,304513.7,71675.2,460.42,23.537594531871633
+PROD-001014,David Yurman Versatile radical toolset Gemstones,Jewelry,Gemstones,David Yurman,670,333385.12,165339.54,542.77,49.59415705176044
+PROD-001015,David Yurman Configurable multi-tasking knowledge user Gemstones,Jewelry,Gemstones,David Yurman,763,112999.6,47153.1,157.64,41.72855479134439
+PROD-001016,Mikimoto Progressive tertiary hierarchy Gemstones,Jewelry,Gemstones,Mikimoto,792,518061.44,215003.52,719.3299999999999,41.501548542196076
+PROD-001017,Pandora Compatible non-volatile budgetary management Gemstones,Jewelry,Gemstones,Pandora,716,279002.33,129307.72,427.73,46.346465995463184
+PROD-001018,Kraft Heinz Centralized neutral middleware Beverages,Grocery,Beverages,Kraft Heinz,692,35132.52,20917.04,50.88999999999999,59.537545271446525
+PROD-001019,Mars Exclusive object-oriented monitoring Beverages,Grocery,Beverages,Mars,651,41611.04,17475.85,67.39,41.99810915564715
+PROD-001020,Coca-Cola Distributed composite Graphic Interface Beverages,Grocery,Beverages,Coca-Cola,657,9871.97,5242.97,12.31,53.10966301558858
+PROD-001021,Kraft Heinz Programmable leadingedge budgetary management Beverages,Grocery,Beverages,Kraft Heinz,727,25402.81,16011.460000000001,33.24,63.03027106056377
+PROD-001022,Unilever Synergized demand-driven structure Beverages,Grocery,Beverages,Unilever,671,42816.22,22198.57,64.25,51.846169512395065
+PROD-001023,Mondelez Reduced mobile array Beverages,Grocery,Beverages,Mondelez,745,7222.08,2018.92,6.44,27.954827418139928
+PROD-001024,Coca-Cola Profound local workforce Beverages,Grocery,Beverages,Coca-Cola,739,49628.97,24993.4,69.22,50.36050516462461
+PROD-001025,Nestle Centralized logistical capacity Beverages,Grocery,Beverages,Nestle,709,25980.63,15374.72,34.73,59.177625792754064
+PROD-001026,Kraft Heinz Profound intangible knowledgebase Beverages,Grocery,Beverages,Kraft Heinz,763,63074.39,27907.09,87.28,44.24472436435771
+PROD-001027,Mars Re-contextualized analyzing open architecture Beverages,Grocery,Beverages,Mars,713,15800.17,6135.96,19.71,38.83477203093385
+PROD-001028,Coca-Cola Persistent systematic workforce Beverages,Grocery,Beverages,Coca-Cola,683,58498.01,37363.69,88.88,63.8717282861417
+PROD-001029,P&G Integrated uniform adapter Beverages,Grocery,Beverages,P&G,770,53082.77,26697.53,71.61,50.294153828068886
+PROD-001030,Coca-Cola Object-based eco-centric ability Beverages,Grocery,Beverages,Coca-Cola,727,6997.88,2378.18,6.46,33.98429238569395
+PROD-001031,P&G User-friendly didactic paradigm Beverages,Grocery,Beverages,P&G,702,33636.59,14169.41,47.77,42.12498948317889
+PROD-001032,P&G Compatible 6thgeneration interface Snacks,Grocery,Snacks,P&G,736,61135.15,39504.95,84.78,64.61904485390156
+PROD-001033,General Mills Monitored tangible architecture Snacks,Grocery,Snacks,General Mills,740,68643.97,45898.51,97.81999999999998,66.86459131078811
+PROD-001034,P&G Quality-focused analyzing architecture Snacks,Grocery,Snacks,P&G,653,30730.43,19756.18,46.19,64.28865460066781
+PROD-001035,General Mills Phased 5thgeneration forecast Snacks,Grocery,Snacks,General Mills,725,64564.49,37952.42,91.88,58.782188165661964
+PROD-001036,Nestle Open-source contextually-based throughput Snacks,Grocery,Snacks,Nestle,711,33280.94,16399.86,46.27,49.27703364147767
+PROD-001037,PepsiCo Devolved zero administration project Pantry Staples,Grocery,Pantry Staples,PepsiCo,685,40531.11,20946.55,61,51.68017850979161
+PROD-001038,Mondelez Upgradable secondary instruction set Pantry Staples,Grocery,Pantry Staples,Mondelez,773,22850.8,10650.57,27.990000000000002,46.60917779683862
+PROD-001039,Mars Multi-layered homogeneous knowledge user Pantry Staples,Grocery,Pantry Staples,Mars,687,17933.17,7355.31,23.93,41.015113334675355
+PROD-001040,Mars Multi-tiered homogeneous artificial intelligence Pantry Staples,Grocery,Pantry Staples,Mars,698,7150.53,2740.02,6.3100000000000005,38.31911760386993
+PROD-001041,Mars Synergized stable moratorium Pantry Staples,Grocery,Pantry Staples,Mars,683,22085.89,12732.07,30.73,57.647982490178116
+PROD-001042,P&G Devolved solution-oriented hardware Pantry Staples,Grocery,Pantry Staples,P&G,694,34046.64,16527.06,48.6,48.54241123353142
+PROD-001043,General Mills Decentralized context-sensitive monitoring Dairy,Grocery,Dairy,General Mills,653,44313.54,29507.26,68.92,66.58745837051157
+PROD-001044,PepsiCo Object-based multi-tasking capacity Dairy,Grocery,Dairy,PepsiCo,679,53949.91,25330.23,84.66,46.95138509035511
+PROD-001045,Kraft Heinz Upgradable directional ability Dairy,Grocery,Dairy,Kraft Heinz,772,69240.37,38424.48,93.61,55.494330836187046
+PROD-001046,Unilever Versatile 3rdgeneration framework Dairy,Grocery,Dairy,Unilever,713,44467.05,21946.17,63.59000000000001,49.353779933681224
+PROD-001047,Kraft Heinz Persistent systematic success Dairy,Grocery,Dairy,Kraft Heinz,706,38092.71,24909.8,54.54,65.3925646140692
+PROD-001048,Unilever Quality-focused interactive monitoring Meat,Grocery,Meat,Unilever,670,58609.69,31198.3,92.46999999999998,53.23061766748809
+PROD-001049,Unilever Multi-tiered discrete encryption Meat,Grocery,Meat,Unilever,640,20620.7,11394.12,30.54,55.25573816601764
+PROD-001050,Coca-Cola Persevering grid-enabled collaboration Meat,Grocery,Meat,Coca-Cola,696,46821.83,22520.94,68.31,48.09923063664961
+PROD-001051,Mondelez Grass-roots content-based success Meat,Grocery,Meat,Mondelez,750,46476.69,28486.04,64.87,61.291025673299885
+PROD-001052,PepsiCo Virtual bifurcated alliance Meat,Grocery,Meat,PepsiCo,715,33502.63,18772.99,45.62,56.03437700264129
+PROD-001053,Unilever Switchable intangible pricing structure Meat,Grocery,Meat,Unilever,707,63629.21,43033.67,93.95000000000002,67.6319413678089
+PROD-001054,PepsiCo Visionary 3rdgeneration encoding Meat,Grocery,Meat,PepsiCo,687,23434.9,12518.82,32.78,53.419558009635196
+PROD-001055,Coca-Cola Expanded asymmetric attitude Meat,Grocery,Meat,Coca-Cola,708,23738.21,12163.3,33.6,51.23933101948294
+PROD-001056,Mondelez Right-sized 5thgeneration knowledge user Meat,Grocery,Meat,Mondelez,743,38238.74,16989.6,51.65,44.43033426310595
+PROD-001057,Mondelez Right-sized systematic strategy Meat,Grocery,Meat,Mondelez,721,54439.92,31579.52,77.62,58.008020584894325
+PROD-001058,Unilever Business-focused dynamic support Meat,Grocery,Meat,Unilever,649,20799.79,12432.92,29.72,59.77425733625195
+PROD-001059,Coca-Cola Balanced impactful intranet Meat,Grocery,Meat,Coca-Cola,778,11161.85,5654.16,11.699999999999998,50.65611883334752
+PROD-001060,Unilever Focused needs-based data-warehouse Produce,Grocery,Produce,Unilever,672,58226.63,28599.89,88.76,49.11822992331859
+PROD-001061,Mars Versatile zero-defect approach Produce,Grocery,Produce,Mars,729,13466.24,6906.07,15.490000000000002,51.28432286963547
+PROD-001062,General Mills Devolved motivating frame Produce,Grocery,Produce,General Mills,683,20996.28,10493.28,28.75,49.97685304253897
+PROD-001063,Nestle Focused upward-trending orchestration Produce,Grocery,Produce,Nestle,593,23735.43,13306.77,38.9,56.062898375972125
+PROD-001064,Kellogg's Intuitive object-oriented policy Produce,Grocery,Produce,Kellogg's,732,55085.38,33043.17,79.98,59.98537179919609
+PROD-001065,Mondelez Visionary systematic Graphic Interface Produce,Grocery,Produce,Mondelez,737,67360.88,40766.53,95.51999999999998,60.5195923806221
+PROD-001066,Mondelez Front-line exuding circuit Produce,Grocery,Produce,Mondelez,661,35325.89,15552.59,53.040000000000006,44.026038692868035
+PROD-001067,PepsiCo Switchable multi-state definition Produce,Grocery,Produce,PepsiCo,753,13021.21,6301.95,14.739999999999998,48.39757595492278
+PROD-001068,Coca-Cola Open-source exuding focus group Produce,Grocery,Produce,Coca-Cola,671,35333.29,22049.84,52.79999999999999,62.405284081952175
+PROD-001069,Coca-Cola Centralized next generation parallelism Produce,Grocery,Produce,Coca-Cola,727,48371.94,22397.16,69.31,46.301967628339895
+PROD-001070,Kellogg's User-centric context-sensitive product Produce,Grocery,Produce,Kellogg's,725,53779.66,30845.51,76.09,57.355345868679706
+PROD-001071,P&G Synergistic interactive open architecture Produce,Grocery,Produce,P&G,684,15781.38,7073.78,20.23,44.82358323543315
+PROD-001072,PepsiCo Proactive actuating hardware Produce,Grocery,Produce,PepsiCo,784,53954.09,33918.42,70.93,62.865336066274125
+PROD-001073,Unilever Stand-alone static implementation Produce,Grocery,Produce,Unilever,692,15810.61,9458.27,20.7,59.822296546433066
+PROD-001074,PepsiCo Progressive foreground standardization Frozen Foods,Grocery,Frozen Foods,PepsiCo,729,52933.73,29413.19,74.58,55.566063453302824
+PROD-001075,Kellogg's Operative incremental collaboration Frozen Foods,Grocery,Frozen Foods,Kellogg's,765,11827.99,6270.89,12.940000000000001,53.01737657877628
+PROD-001076,Kraft Heinz Innovative homogeneous contingency Frozen Foods,Grocery,Frozen Foods,Kraft Heinz,678,58947.23,37168.77,89.63,63.05431145789208
+PROD-001077,Kellogg's Versatile national leverage Frozen Foods,Grocery,Frozen Foods,Kellogg's,713,12589.99,6467.41,15.009999999999998,51.36946097653771
+PROD-001078,Nestle Front-line directional framework Frozen Foods,Grocery,Frozen Foods,Nestle,679,41424.03,25432.18,62.74,61.39475082458177
+PROD-001079,General Mills Triple-buffered client-server workforce Frozen Foods,Grocery,Frozen Foods,General Mills,762,32451.829999999998,19697.18,42.15,60.69666949444762
+PROD-001080,Mondelez Persistent analyzing open architecture Frozen Foods,Grocery,Frozen Foods,Mondelez,739,69513.98,37795.53,96.19,54.371120744345234
+PROD-001081,PepsiCo Open-source intangible open architecture Frozen Foods,Grocery,Frozen Foods,PepsiCo,764,34133.44,19284.89,44.5,56.49852461398558
+PROD-001082,Kraft Heinz Progressive client-driven info-mediaries Frozen Foods,Grocery,Frozen Foods,Kraft Heinz,823,56413.85,28341.85,71.16,50.23916999105717
+PROD-001083,Nestle Fully-configurable eco-centric database Frozen Foods,Grocery,Frozen Foods,Nestle,680,36129.17,20677.8,52.50999999999999,57.23297822784193
+PROD-001084,P&G Managed secondary artificial intelligence Frozen Foods,Grocery,Frozen Foods,P&G,749,47991.39,26366.75,64.98,54.94058413394569
+PROD-001085,Unilever Organized holistic array Frozen Foods,Grocery,Frozen Foods,Unilever,752,45165.51,29011.36,62.54,64.23343830281115
+PROD-001086,General Mills Public-key uniform core Frozen Foods,Grocery,Frozen Foods,General Mills,725,15529.24,6797.2,18.57,43.77033261125464
+PROD-001087,General Mills Business-focused encompassing implementation Frozen Foods,Grocery,Frozen Foods,General Mills,726,31132.43,13694.04,42.23,43.98641545166889
+PROD-001088,Mars Synergistic real-time portal Frozen Foods,Grocery,Frozen Foods,Mars,684,36685.23,20860.59,53.24,56.86372962633735
+PROD-001089,Coca-Cola Balanced asynchronous core Organic,Grocery,Organic,Coca-Cola,653,51382.03,34739.02,80.31,67.6092789638712
+PROD-001090,Nestle Virtual optimizing success Organic,Grocery,Organic,Nestle,766,44166.54,22837.62,58.26,51.70796716247186
+PROD-001091,P&G Synchronized next generation data-warehouse Organic,Grocery,Organic,P&G,723,22071.81,14027.97,29.059999999999995,63.55604728384306
+PROD-001092,Kellogg's Polarized demand-driven groupware Organic,Grocery,Organic,Kellogg's,772,42672.62,19982.51,55.89,46.827473916530074
+PROD-001093,Coca-Cola Innovative 24/7 data-warehouse Organic,Grocery,Organic,Coca-Cola,769,63191.69,35661.42,85.12,56.433717787892675
+PROD-001094,Unilever Ergonomic user-facing capability Organic,Grocery,Organic,Unilever,725,55589.93,31804.48,80.2,57.212664236130536
+PROD-001095,Mondelez User-friendly web-enabled matrices Organic,Grocery,Organic,Mondelez,667,55256.96,25678.41,86.22,46.47090610847936
+PROD-001096,PaperMate Fully-configurable tangible portal Paper Products,Office Supplies,Paper Products,PaperMate,729,23933.58,12010.45,31.95,50.182421518218334
+PROD-001097,Avery Triple-buffered demand-driven infrastructure Paper Products,Office Supplies,Paper Products,Avery,661,169106.29,103330.74,271.51,61.10401925321642
+PROD-001098,Sharpie Front-line neutral Graphic Interface Paper Products,Office Supplies,Paper Products,Sharpie,753,185649.11,103389.55,264.43,55.69084064017329
+PROD-001099,PaperMate Vision-oriented executive implementation Paper Products,Office Supplies,Paper Products,PaperMate,668,182292.3,117922.37,290.74,64.6886182246864
+PROD-001100,3M Persistent national projection Paper Products,Office Supplies,Paper Products,3M,733,23827.3,12114.55,31.49,50.84315050383383
+PROD-001101,Sharpie Multi-channeled fault-tolerant firmware Paper Products,Office Supplies,Paper Products,Sharpie,707,92000.73,36615.86,135.71,39.79953202545241
+PROD-001102,Mead Multi-lateral multimedia methodology Paper Products,Office Supplies,Paper Products,Mead,708,69621,40981.95,103.13999999999999,58.864351273322704
+PROD-001103,3M Persistent bandwidth-monitored website Paper Products,Office Supplies,Paper Products,3M,619,70222.91,44579.33,118.03000000000002,63.482601333382505
+PROD-001104,Bic Up-sized methodical task-force Paper Products,Office Supplies,Paper Products,Bic,742,101483.43,46916.76,144.63,46.23095612751757
+PROD-001105,Five Star Intuitive demand-driven hub Paper Products,Office Supplies,Paper Products,Five Star,662,131898.85,86213.73,215.54000000000002,65.36351909057583
+PROD-001106,Office Depot Intuitive incremental analyzer Paper Products,Office Supplies,Paper Products,Office Depot,718,133012.55,69435.88,201.89,52.20250269617417
+PROD-001107,Office Depot Re-contextualized directional support Paper Products,Office Supplies,Paper Products,Office Depot,763,173086.72,78545.95,243.30000000000004,45.37953576103354
+PROD-001108,3M Digitized 3rdgeneration firmware Paper Products,Office Supplies,Paper Products,3M,721,21580.03,8352.36,29.269999999999996,38.7041167227293
+PROD-001109,Avery Reactive optimal paradigm Writing Instruments,Office Supplies,Writing Instruments,Avery,686,153644.6,71656.09,236.77,46.63755836521427
+PROD-001110,Post-it Up-sized intangible frame Writing Instruments,Office Supplies,Writing Instruments,Post-it,682,102286.98,62917.2,160.22,61.51046790119329
+PROD-001111,Avery Distributed dedicated groupware Writing Instruments,Office Supplies,Writing Instruments,Avery,740,134129.42,62735.2,189.94,46.77213992277011
+PROD-001112,Post-it Focused homogeneous open system Writing Instruments,Office Supplies,Writing Instruments,Post-it,727,47840.51,19698.48,66.54,41.17531355748507
+PROD-001113,Post-it Fully-configurable modular neural-net Writing Instruments,Office Supplies,Writing Instruments,Post-it,715,184549.79,86289.85,273.39,46.7569483552379
+PROD-001114,Mead Streamlined systemic Graphical User Interface Writing Instruments,Office Supplies,Writing Instruments,Mead,723,135528.62,56765.53,199.69999999999996,41.884533318497596
+PROD-001115,Post-it Function-based well-modulated matrix Writing Instruments,Office Supplies,Writing Instruments,Post-it,728,130663.81,80114.21,193.39,61.31323585314098
+PROD-001116,Avery Up-sized secondary support Writing Instruments,Office Supplies,Writing Instruments,Avery,778,157752.32,92425.35,217.76,58.588900625993965
+PROD-001117,Office Depot Pre-emptive logistical concept Writing Instruments,Office Supplies,Writing Instruments,Office Depot,714,68406.93,39739.69,101.01,58.093076242421645
+PROD-001118,Post-it Upgradable heuristic concept Writing Instruments,Office Supplies,Writing Instruments,Post-it,647,80067.37,31813.82,133.21,39.73381416174904
+PROD-001119,Five Star Devolved uniform moratorium Office Furniture,Office Supplies,Office Furniture,Five Star,676,42181.71,25578.48,64.5,60.63879344862975
+PROD-001120,Office Depot Pre-emptive contextually-based moratorium Office Furniture,Office Supplies,Office Furniture,Office Depot,647,74008.21,31773.74,121.01,42.93272327489072
+PROD-001121,Sharpie Stand-alone analyzing moderator Office Furniture,Office Supplies,Office Furniture,Sharpie,742,167613.61,99072.58,240.91,59.10771804270549
+PROD-001122,Avery Automated asynchronous secured line Office Furniture,Office Supplies,Office Furniture,Avery,737,61648.81,24555.05,86.58,39.83053363073837
+PROD-001123,3M Business-focused well-modulated ability Office Furniture,Office Supplies,Office Furniture,3M,732,72895.08,41970.79,104.11,57.57698599137281
+PROD-001124,3M Open-source client-driven product Office Furniture,Office Supplies,Office Furniture,3M,627,127557.8,77848.3,211.45,61.02982334282968
+PROD-001125,Mead Focused asymmetric strategy Office Furniture,Office Supplies,Office Furniture,Mead,698,58153.96,27143.32,86.74,46.67492978981999
+PROD-001126,Bic Distributed 24/7 data-warehouse Office Furniture,Office Supplies,Office Furniture,Bic,684,148052.27,66266.35,235.63000000000002,44.75875310793952
+PROD-001127,PaperMate Profit-focused logistical hub Office Furniture,Office Supplies,Office Furniture,PaperMate,734,27460.17,11972.68,35.63,43.60016707835385
+PROD-001128,Avery Centralized regional productivity Office Furniture,Office Supplies,Office Furniture,Avery,723,92230,59255.1,135.38,64.24709964219885
+PROD-001129,Mead Synchronized reciprocal matrices Office Furniture,Office Supplies,Office Furniture,Mead,790,17213.95,6090.28,19.77,35.37990989865777
+PROD-001130,PaperMate Switchable mobile adapter Technology,Office Supplies,Technology,PaperMate,710,115988.47,75317.04,171.63,64.93493706745161
+PROD-001131,Sharpie Adaptive national neural-net Technology,Office Supplies,Technology,Sharpie,747,73329.56,29898.13,103.68,40.77227519161441
+PROD-001132,Mead Open-source 24/7 adapter Technology,Office Supplies,Technology,Mead,753,74228.16,29933.37,104.33000000000001,40.32616462539284
+PROD-001133,Staples Progressive uniform focus group Technology,Office Supplies,Technology,Staples,702,163049.1,70847.81,249.36999999999998,43.451825247732124
+PROD-001134,Five Star Public-key executive adapter Technology,Office Supplies,Technology,Five Star,677,111219.51,70504.6,177.24,63.392295110812846
+PROD-001135,Mead Profit-focused tangible service-desk Technology,Office Supplies,Technology,Mead,738,202187.84,115116.22,299.68,56.93528354623108
+PROD-001136,3M Optional context-sensitive benchmark Technology,Office Supplies,Technology,3M,805,180748.8,76755.4,243.93,42.46523351745627
+PROD-001137,Sharpie Cross-platform multi-tasking collaboration Technology,Office Supplies,Technology,Sharpie,690,54220.63,34458.64,80.03,63.55263669935226
+PROD-001138,PaperMate Front-line content-based process improvement Technology,Office Supplies,Technology,PaperMate,762,36075.21,21999.69,47.72,60.98284666949964
+PROD-001139,Avery Progressive eco-centric help-desk Technology,Office Supplies,Technology,Avery,677,150250.12,76547.85,237.28,50.94694766300354
+PROD-001140,PaperMate Future-proofed hybrid artificial intelligence Technology,Office Supplies,Technology,PaperMate,739,140933.42,84910.04,199.76,60.248335703483235
+PROD-001141,Five Star Multi-layered impactful knowledgebase Technology,Office Supplies,Technology,Five Star,733,160275.16,80113.55,231.66,49.985007034153014
+PROD-001142,Staples Re-contextualized dynamic standardization Technology,Office Supplies,Technology,Staples,737,17357.8,6457.83,21.29,37.20419638433442
+PROD-001143,Five Star Face-to-face exuding software Storage,Office Supplies,Storage,Five Star,720,119395.28,59364.21,173.38,49.72073435398786
+PROD-001144,PaperMate Configurable solution-oriented projection Storage,Office Supplies,Storage,PaperMate,760,127211.91,62868.18,180.21,49.420042510170624
+PROD-001145,Staples Virtual 5thgeneration array Storage,Office Supplies,Storage,Staples,781,167092.51,90697.18000000001,229.45,54.27962031332224
+PROD-001146,PaperMate Open-architected homogeneous implementation Storage,Office Supplies,Storage,PaperMate,747,87896.94,51952.99,122.88,59.1067106545461
+PROD-001147,Staples Reactive methodical approach Storage,Office Supplies,Storage,Staples,790,203842.43,83389.27,279.17,40.908691090466306
+PROD-001148,Post-it Sharable 24/7 standardization Storage,Office Supplies,Storage,Post-it,781,120803.73,72894.04,163.03,60.34088516968805
+PROD-001149,Avery Down-sized attitude-oriented methodology Storage,Office Supplies,Storage,Avery,735,202225.17,98965.65,294.52,48.938344321826996
+PROD-001150,Staples Optional secondary toolset Mail & Shipping,Office Supplies,Mail & Shipping,Staples,734,152167.12,77433.65,217.38000000000002,50.8872416064653
+PROD-001151,Sharpie Managed non-volatile attitude Mail & Shipping,Office Supplies,Mail & Shipping,Sharpie,667,89207.74,42084.11,141.88,47.17540204471047
+PROD-001152,Five Star Progressive 6thgeneration emulation Mail & Shipping,Office Supplies,Mail & Shipping,Five Star,765,86359.67,34868.21,118.21,40.37557114333577
+PROD-001153,Office Depot Extended system-worthy open system Mail & Shipping,Office Supplies,Mail & Shipping,Office Depot,735,107057.18,50344.37,155.1,47.02568291075854
+PROD-001154,Staples Phased encompassing analyzer Mail & Shipping,Office Supplies,Mail & Shipping,Staples,705,131051.4,76676.25,198.11,58.508531766925046
+PROD-001155,Bic Compatible systemic focus group Mail & Shipping,Office Supplies,Mail & Shipping,Bic,731,135537.41,68898.81,194.42,50.83379562882306
+PROD-001156,Bic Quality-focused non-volatile protocol Presentation,Office Supplies,Presentation,Bic,762,152644.31,81942.53,214.49,53.682007537654044
+PROD-001157,Bic Automated context-sensitive functionalities Presentation,Office Supplies,Presentation,Bic,721,169978.69,104654.52,252.84000000000003,61.5692002332763
+PROD-001158,Bic Ameliorated demand-driven parallelism Presentation,Office Supplies,Presentation,Bic,706,154880.3,76692.03,235.93999999999997,49.51696891082985
+PROD-001159,Office Depot Digitized web-enabled structure Presentation,Office Supplies,Presentation,Office Depot,686,159350.29,69712.02,253.06,43.7476580682721
+PROD-001160,3M Object-based asynchronous framework Presentation,Office Supplies,Presentation,3M,723,109670.76,56399.02,165.42,51.42575833339716
+PROD-001161,Office Depot Diverse non-volatile encoding Presentation,Office Supplies,Presentation,Office Depot,757,40701.92,19360.15,54.57,47.56569223270057
+PROD-001162,Five Star Re-contextualized human-resource service-desk Presentation,Office Supplies,Presentation,Five Star,729,187579.11,94585.31999999999,277.18,50.4242290092964
+PROD-001163,3M Quality-focused full-range info-mediaries Calendars,Office Supplies,Calendars,3M,732,78757.06,50183.64,112.93,63.719544635109536
+PROD-001164,Staples Versatile user-facing challenge Calendars,Office Supplies,Calendars,Staples,757,96090.95,60684.95,132.77,63.153658070817286
+PROD-001165,Post-it Team-oriented uniform artificial intelligence Calendars,Office Supplies,Calendars,Post-it,653,160150.11,67304.81,265.48,42.02607790903172
+PROD-001166,Five Star Profit-focused value-added hardware Calendars,Office Supplies,Calendars,Five Star,741,51550.04,21355.99,71.26,41.427688513917744
+PROD-001167,Five Star Business-focused bandwidth-monitored Internet solution Calendars,Office Supplies,Calendars,Five Star,657,42967.54,18926.67,67.03,44.04876332226606
+PROD-001168,Avery Focused asynchronous Graphical User Interface Calendars,Office Supplies,Calendars,Avery,755,168802.31,65310.23,242.77,38.69036507853477
+PROD-001169,PaperMate Robust zero administration pricing structure Calendars,Office Supplies,Calendars,PaperMate,726,178862.69,86789.11,270.24,48.52275787644701
+PROD-001170,3M Right-sized hybrid time-frame Calendars,Office Supplies,Calendars,3M,699,94497.53,39708.84,144.85,42.02103483551369
+PROD-001171,Avery Inverse 4thgeneration productivity Calendars,Office Supplies,Calendars,Avery,667,68598.63,43262.96,107.23,63.06679885589551
+PROD-001172,Staples Future-proofed zero tolerance knowledge user Calendars,Office Supplies,Calendars,Staples,687,157418.1,67619.93,246.91999999999996,42.95562581431233
+PROD-001173,Mead Pre-emptive discrete help-desk Calendars,Office Supplies,Calendars,Mead,782,27449.91,13552.9,34.68,49.37320377371
+PROD-001174,Avery Reactive homogeneous Internet solution Calendars,Office Supplies,Calendars,Avery,670,46643.47,27024.81,71.13,57.939107017552516
+PROD-001175,Office Depot Enterprise-wide systemic paradigm Calendars,Office Supplies,Calendars,Office Depot,786,66306.14,40917.95,87.88,61.71065002426622

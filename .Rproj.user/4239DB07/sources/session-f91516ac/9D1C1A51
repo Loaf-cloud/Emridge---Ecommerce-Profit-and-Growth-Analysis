@@ -1,0 +1,26 @@
+{
+    "id": "9D1C1A51",
+    "path": "~/Business/Data Analysis/RetailProject/03_Analysis/Phase 4 - Statistical Analysis/Model_1 - Discount By Category.R",
+    "project_path": "03_Analysis/Phase 4 - Statistical Analysis/Model_1 - Discount By Category.R",
+    "type": "r_source",
+    "hash": "0",
+    "contents": "",
+    "dirty": false,
+    "created": 1793662746500.0,
+    "source_on_save": false,
+    "relative_order": 1,
+    "properties": {
+        "source_window_id": "",
+        "Source": "Source",
+        "cursorPosition": "8,0",
+        "scrollLine": "4"
+    },
+    "folds": "398|60|399|44|\n579|60|642|2|\n",
+    "lastKnownWriteTime": 1796324681,
+    "encoding": "UTF-8",
+    "collab_server": "",
+    "source_window": "",
+    "last_content_update": 1796324681471,
+    "read_only": false,
+    "read_only_alternatives": []
+}
